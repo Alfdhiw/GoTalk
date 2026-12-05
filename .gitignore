@@ -1,0 +1,28 @@
+# Berkas lingkungan, kredensial, dan kunci
+.env
+.env.*
+!.env.example
+.envrc
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.*
+secrets.*
+
+# Pengaturan dan kredensial lokal
+.codex/
+.aws/
+
+# Berkas sementara dan log
+*.tmp
+*.temp
+*.log
+tmp/
+temp/
+logs/
+
+# Metadata sistem operasi
+.DS_Store
+Thumbs.db
+Desktop.ini
