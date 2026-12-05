@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-04
 title: Biaya AI & Model Bisnis — GoTalk
-version: 0.6.0
+version: 0.7.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-04
@@ -23,7 +23,7 @@ dependencies:
 
 ## 1. Tujuan dan status
 
-P01-04 dimulai atas instruksi Pemilik Produk pada 4 Desember 2026, dicatat sebagai PV-R11 di [Log Peninjauan](supporting/product-vision/Review-Log.md). Dokumen ini **Draf v0.6.0**, task **Dalam Proses**. Melalui PV-R12, Pemilik Produk memilih pendanaan oleh penyelenggara, batas gabungan sesi dan menit, prioritas langganan bulanan, serta menerima asumsi pemakaian dasar untuk perencanaan. Melalui PV-R13, Pemilik Produk menetapkan **10 pengguna awal per bulan**. PV-R14 menambahkan contoh domain, email, OCR, biaya kartu/kurs, tenaga kerja, dan keamanan. PV-R15 mengganti skala PV-R13. Penyelenggara GoTalk menanggung biaya uji coba terbatas dengan skala perencanaan 5 pengguna undangan per bulan. PV-R16 menetapkan batas kas bulanan pada COST-D02.
+P01-04 dimulai atas instruksi Pemilik Produk pada 4 Desember 2026, dicatat sebagai PV-R11 di [Log Peninjauan](supporting/product-vision/Review-Log.md). Dokumen ini **Draf v0.7.0**, task **Dalam Proses**. Melalui PV-R12, Pemilik Produk memilih pendanaan oleh penyelenggara, batas gabungan sesi dan menit, prioritas langganan bulanan, serta menerima asumsi pemakaian dasar untuk perencanaan. Melalui PV-R13, Pemilik Produk menetapkan **10 pengguna awal per bulan**. PV-R14 menambahkan contoh domain, email, OCR, biaya kartu/kurs, tenaga kerja, dan keamanan. PV-R15 mengganti skala PV-R13. Penyelenggara GoTalk menanggung biaya uji coba terbatas dengan skala perencanaan 5 pengguna undangan per bulan. PV-R16 menetapkan batas kas bulanan pada COST-D02.
 
 Acuan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Market-Competitor-Analysis.md), [Cakupan MVP yang disetujui](Product-Scope-MVP.md), serta [Daftar Asumsi](supporting/product-vision/Assumption-Register.md). Seluruh 16 hipotesis awal tetap belum divalidasi. Riset langsung dan pengujian kemauan membayar dilakukan setelah aplikasi tersedia; kelengkapan rencana dan persetujuan Pemilik Produk tetap diperlukan pada tahap perencanaan.
 
@@ -200,11 +200,11 @@ Pembayaran, checkout, dan penagihan ditunda dari MVP sesuai PV-R08. Perbandingan
 |---|---|---|---|
 | COST-D01 | Bagaimana membiayai penggunaan sebelum pembayaran tersedia? | Pemilik Produk bertanggung jawab sebagai penyelenggara untuk biaya penggunaan awal sesuai batas COST-D02 | Disetujui — 2026-12-04, PV-R12 |
 | COST-D02 | Berapa batas pengeluaran tunai bulanan untuk uji coba? | Penyelenggara menetapkan batas pengeluaran tunai Rp500.000 per bulan untuk uji coba terbatas dengan 5 pengguna undangan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian. | Disetujui — 2026-12-05, PV-R16 |
-| COST-D03 | Bagaimana membatasi pemakaian saat awal? | Gabungan batas jumlah sesi dan menit; angka, periode, pembagian per mode, serta perilaku saat batas tercapai masih terbuka | Jenis batas disetujui — 2026-12-04, PV-R12; rincian terbuka |
+| COST-D03 | Bagaimana membatasi pemakaian saat uji coba? | Kuota tiap peserta dihitung terpisah per mode per bulan: 1 sesi asistensi wawancara berizin maksimal 30 menit dan hingga 2 sesi latihan dengan total 20 menit yang dapat dibagi fleksibel. GoTalk menampilkan sisa sesi dan menit sebelum mulai. Saat menit habis, bantuan AI untuk mode tersebut berhenti dan panggilan wawancara tetap berjalan. Setelah batas sesi atau menit tercapai, sesi baru pada mode tersebut tersedia kembali pada awal periode bulanan berikutnya. Wawancara yang selesai setelah 15 menit tetap menghabiskan satu sesi. | Disetujui — 2026-12-05, PV-R17 |
 | COST-D04 | Model bisnis mana yang diprioritaskan untuk diuji setelah pembayaran tersedia? | Langganan bulanan menjadi prioritas; harga, paket, waktu penerapan, dan kemauan membayar belum ditentukan atau divalidasi | Disetujui untuk prioritas — 2026-12-04, PV-R12 |
 | COST-D05 | Berapa gambaran pemakaian untuk menghitung anggaran? | Asumsi 30 menit asistensi, 20 menit latihan, satu analisis dan satu PDF per pengguna/bulan sesuai sebagai dasar contoh; bukan kuota maupun bukti pemakaian aktual | Asumsi dasar disetujui — 2026-12-04, PV-R12 |
 
-Keputusan dapat direvisi atau ditolak per ID. Rincian batas pemakaian, penyedia AI, fitur suara latihan, harga jual, kuota final, rubrik, dan metode penyimpanan belum dipilih. Lima pengguna undangan per bulan adalah skala awal perencanaan, bukan kuota final. Persetujuan sebagian keputusan tidak sama dengan persetujuan seluruh dokumen atau penutupan P01-04.
+Keputusan dapat direvisi atau ditolak per ID. Penyedia AI, fitur suara latihan, harga jual, kuota komersial, rubrik, dan metode penyimpanan belum dipilih. Lima pengguna undangan per bulan adalah skala awal perencanaan, bukan kuota final. Persetujuan sebagian keputusan tidak sama dengan persetujuan seluruh dokumen atau penutupan P01-04.
 
 ## 8. Risiko dan tindak lanjut
 
@@ -236,3 +236,4 @@ Masukan P01-05: risiko biaya, kualitas, privasi, retensi, dan ketergantungan pen
 | 0.4.0 | 2026-12-05 | Tambahkan contoh domain, email, OCR, biaya kartu/kurs, nilai tenaga kerja, dan keamanan melalui PV-R14; anggaran dan pilihan teknis tetap terbuka | Draf |
 | 0.5.0 | 2026-12-05 | PV-R15 memperbarui skala uji coba dan simulasi bagian 5.4. COST-D02 tetap terbuka. | Draf |
 | 0.6.0 | 2026-12-05 | Catat persetujuan COST-D02 melalui PV-R16 dan arus kas bulan pembelian domain. | Draf |
+| 0.7.0 | 2026-12-05 | PV-R17 menetapkan kuota sesi dan menit uji coba serta perilaku saat batas tercapai. | Draf |

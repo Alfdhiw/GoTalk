@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.5.0
+version: 1.6.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -17,7 +17,7 @@ dependencies:
 
 Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan perencanaan yang terkait. Status Draf pada metadata berlaku untuk log yang terus diperbarui; status persetujuan tiap dokumen atau keputusan tercatat pada entri terkait.
 
-**Status terkini:** P01-01 sampai P01-03 selesai. P01-04 v0.6.0 dalam proses. Penyelenggara menetapkan batas pengeluaran tunai Rp500.000 per bulan untuk uji coba terbatas dengan 5 pengguna undangan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian. COST-D02 disetujui melalui PV-R16. Rincian COST-D03 masih terbuka.
+**Status terkini:** P01-01 sampai P01-03 selesai. P01-04 v0.7.0 dalam proses. Penyelenggara menetapkan batas pengeluaran tunai Rp500.000 per bulan untuk uji coba terbatas dengan 5 pengguna undangan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian. COST-D02 disetujui melalui PV-R16. COST-D03 disetujui melalui PV-R17.
 
 | ID Peninjauan | Tanggal peninjauan | Versi dokumen | Bagian yang ditinjau | Umpan balik | Perubahan yang diperlukan | Resolusi | Status persetujuan |
 |---|---|---|---|---|---|---|---|
@@ -37,6 +37,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R14 | 2026-12-05 | P01-04: 0.3.0 → 0.4.0 | Estimasi tambahan untuk 10 pengguna awal | Pemilik Produk meminta memasukkan domain, email, OCR PDF pindai, biaya kartu/kurs bank, tenaga kerja, dan keamanan tambahan | Tambahkan contoh harga bersumber, asumsi terpisah, pembulatan, biaya tahunan, dan perhitungan dengan/tanpa layanan keamanan berbayar | Contoh layanan dengan dana cadangan USD 61,46/bulan; nilai tenaga kerja dan kurs ilustratif dicatat terpisah. Nominal dan pilihan layanan tetap terbuka | Penyusunan rincian diotorisasi; biaya, penyedia, OCR, keamanan dan penutupan belum disetujui |
 | PV-R15 | 2026-12-05 | P01-04: 0.4.0 → 0.5.0 | Skala uji coba terbatas | Penyelenggara GoTalk menanggung biaya uji coba terbatas dengan skala perencanaan 5 pengguna undangan per bulan. Batas anggaran bulanan ditetapkan setelah simulasi biaya diperbarui. | Perbarui simulasi dan roadmap | Anggaran terbuka | Keputusan skala dan pendanaan disetujui |
 | PV-R16 | 2026-12-05 | P01-04: 0.5.0 → 0.6.0 | Anggaran tunai uji coba | Penyelenggara menetapkan batas pengeluaran tunai Rp500.000 per bulan untuk uji coba terbatas dengan 5 pengguna undangan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian. | Terapkan COST-D02 | Rincian COST-D03 masih terbuka | COST-D02 disetujui |
+| PV-R17 | 2026-12-05 | P01-04: 0.6.0 → 0.7.0 | Kuota uji coba | Kuota tiap peserta dihitung terpisah per mode per bulan: 1 sesi asistensi wawancara berizin maksimal 30 menit dan hingga 2 sesi latihan dengan total 20 menit yang dapat dibagi fleksibel. GoTalk menampilkan sisa sesi dan menit sebelum mulai. Saat menit habis, bantuan AI untuk mode tersebut berhenti dan panggilan wawancara tetap berjalan. Setelah batas sesi atau menit tercapai, sesi baru pada mode tersebut tersedia kembali pada awal periode bulanan berikutnya. Wawancara yang selesai setelah 15 menit tetap menghabiskan satu sesi. | Terapkan COST-D03 | Harga dan paket masih terbuka | COST-D03 disetujui |
 
 ## Rincian PV-R01
 
@@ -239,3 +240,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.3.0 | 2026-12-05 | Menambahkan PV-R14 untuk estimasi tambahan domain, email, OCR, kurs/kartu, tenaga kerja dan keamanan; anggaran dan penutupan tetap terbuka | Draf |
 | 1.4.0 | 2026-12-05 | Catat PV-R15 untuk lima pengguna undangan dan pendanaan penyelenggara. | Draf |
 | 1.5.0 | 2026-12-05 | Catat persetujuan COST-D02 melalui PV-R16. | Draf |
+| 1.6.0 | 2026-12-05 | Catat persetujuan COST-D03 melalui PV-R17. | Draf |
