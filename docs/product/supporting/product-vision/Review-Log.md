@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.8.0
+version: 1.9.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -17,7 +17,7 @@ dependencies:
 
 Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan perencanaan yang terkait. Status Draf pada metadata berlaku untuk log yang terus diperbarui; status persetujuan tiap dokumen atau keputusan tercatat pada entri terkait.
 
-**Status terkini:** P01-01 sampai P01-03 selesai. P01-04 v0.9.0 dalam proses. Penyelenggara menetapkan batas pengeluaran tunai Rp500.000 per bulan untuk uji coba terbatas dengan 5 pengguna undangan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian. COST-D02 disetujui melalui PV-R16. COST-D03 disetujui melalui PV-R17. Setelah uji coba gratis, harga yang disetujui untuk diuji adalah Rp50.000 sekali bayar untuk satu sesi asistensi wawancara berizin hingga 30 menit. Kemauan membayar belum tervalidasi. Langganan bulanan tetap menjadi prioritas pengujian, dengan harga dasar masih terbuka. Paket bulanan mencakup 2 sesi wawancara berizin hingga 60 menit per sesi dan 4 sesi latihan dengan total 80 menit. Batas mingguan kuota bawaan adalah 2 sesi per mode, dihitung terpisah. Pelanggan dapat membeli 1 sesi wawancara tambahan hingga 60 menit seharga Rp65.000 dan langsung menggunakannya pada minggu yang sama meski kedua sesi wawancara bawaan sudah terpakai. Harga dasar langganan masih terbuka.
+**Status terkini:** P01-01 sampai P01-03 selesai. P01-04 v0.10.0 dalam proses. Penyelenggara menetapkan batas pengeluaran tunai Rp500.000 per bulan untuk uji coba terbatas dengan 5 pengguna undangan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian. COST-D02 disetujui melalui PV-R16. COST-D03 disetujui melalui PV-R17. Setelah uji coba gratis, harga yang disetujui untuk diuji adalah Rp50.000 sekali bayar untuk satu sesi asistensi wawancara berizin hingga 30 menit. Kemauan membayar belum tervalidasi. Langganan bulanan tetap menjadi prioritas pengujian, sesuai PV-R20. Paket bulanan mencakup 2 sesi wawancara berizin hingga 60 menit per sesi dan 4 sesi latihan dengan total 80 menit. Batas mingguan kuota bawaan adalah 2 sesi per mode, dihitung terpisah. Pelanggan dapat membeli 1 sesi wawancara tambahan hingga 60 menit seharga Rp65.000 dan langsung menggunakannya pada minggu yang sama meski kedua sesi wawancara bawaan sudah terpakai. Setelah uji coba gratis, pengguna bebas membeli satu sesi wawancara hingga 30 menit seharga Rp50.000 (satu kali pembelian per akun) atau langsung berlangganan. Promo Rp75.000 berlaku sekali per akun pada bulan pertama langganan, termasuk bagi pengguna yang sebelumnya membeli sesi Rp50.000. Jika dilanjutkan, harga normal mulai bulan kedua adalah Rp100.000 per bulan.
 
 | ID Peninjauan | Tanggal peninjauan | Versi dokumen | Bagian yang ditinjau | Umpan balik | Perubahan yang diperlukan | Resolusi | Status persetujuan |
 |---|---|---|---|---|---|---|---|
@@ -40,6 +40,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R17 | 2026-12-05 | P01-04: 0.6.0 → 0.7.0 | Kuota uji coba | Kuota tiap peserta dihitung terpisah per mode per bulan: 1 sesi asistensi wawancara berizin maksimal 30 menit dan hingga 2 sesi latihan dengan total 20 menit yang dapat dibagi fleksibel. GoTalk menampilkan sisa sesi dan menit sebelum mulai. Saat menit habis, bantuan AI untuk mode tersebut berhenti dan panggilan wawancara tetap berjalan. Setelah batas sesi atau menit tercapai, sesi baru pada mode tersebut tersedia kembali pada awal periode bulanan berikutnya. Wawancara yang selesai setelah 15 menit tetap menghabiskan satu sesi. | Terapkan COST-D03 | Harga dan paket masih terbuka | COST-D03 disetujui |
 | PV-R18 | 2026-12-05 | P01-04: 0.7.0 → 0.8.0 | Harga uji per sesi | Setelah uji coba gratis, harga yang disetujui untuk diuji adalah Rp50.000 sekali bayar untuk satu sesi asistensi wawancara berizin hingga 30 menit. Kemauan membayar belum tervalidasi. Langganan bulanan tetap menjadi prioritas pengujian, dengan harga dan isi paket masih terbuka. | Perbarui COST-D04 | Harga langganan terbuka | Harga uji per sesi disetujui |
 | PV-R19 | 2026-12-05 | P01-04: 0.8.0 → 0.9.0 | Paket bulanan | Paket bulanan mencakup 2 sesi wawancara berizin hingga 60 menit per sesi dan 4 sesi latihan dengan total 80 menit. Batas mingguan kuota bawaan adalah 2 sesi per mode, dihitung terpisah. Pelanggan dapat membeli 1 sesi wawancara tambahan hingga 60 menit seharga Rp65.000 dan langsung menggunakannya pada minggu yang sama meski kedua sesi wawancara bawaan sudah terpakai. Harga dasar langganan masih terbuka. | Perbarui COST-D04 | Harga dasar terbuka | Kuota dan aturan tambahan disetujui |
+| PV-R20 | 2026-12-05 | P01-04: 0.9.0 → 0.10.0 | Promo langganan pertama | Setelah uji coba gratis, pengguna bebas membeli satu sesi wawancara hingga 30 menit seharga Rp50.000 (satu kali pembelian per akun) atau langsung berlangganan. Promo Rp75.000 berlaku sekali per akun pada bulan pertama langganan, termasuk bagi pengguna yang sebelumnya membeli sesi Rp50.000. Jika dilanjutkan, harga normal mulai bulan kedua adalah Rp100.000 per bulan. | Perbarui COST-D04 | Kemauan membayar perlu diuji | Harga uji dan syarat promo disetujui |
 
 ## Rincian PV-R01
 
@@ -245,3 +246,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.6.0 | 2026-12-05 | Catat persetujuan COST-D03 melalui PV-R17. | Draf |
 | 1.7.0 | 2026-12-05 | Catat harga uji per sesi melalui PV-R18. | Draf |
 | 1.8.0 | 2026-12-05 | Catat PV-R19. | Draf |
+| 1.9.0 | 2026-12-05 | Catat PV-R20. | Draf |
