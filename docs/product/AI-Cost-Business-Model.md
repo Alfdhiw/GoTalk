@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-04
 title: Biaya AI & Model Bisnis — GoTalk
-version: 0.4.0
+version: 0.5.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-04
@@ -23,7 +23,7 @@ dependencies:
 
 ## 1. Tujuan dan status
 
-P01-04 dimulai atas instruksi Pemilik Produk pada 4 Desember 2026, dicatat sebagai PV-R11 di [Log Peninjauan](supporting/product-vision/Review-Log.md). Dokumen ini **Draf v0.4.0**, task **Dalam Proses**. Melalui PV-R12, Pemilik Produk memilih pendanaan oleh penyelenggara, batas gabungan sesi dan menit, prioritas langganan bulanan, serta menerima asumsi pemakaian dasar untuk perencanaan. Melalui PV-R13, Pemilik Produk menetapkan **10 pengguna awal per bulan**. PV-R14 menambahkan contoh domain, email, OCR, biaya kartu/kurs, tenaga kerja, dan keamanan. Jumlah anggaran masih perlu dibahas; contoh biaya bukan harga jual, kuota final, pemilihan penyedia, atau persetujuan penutupan.
+P01-04 dimulai atas instruksi Pemilik Produk pada 4 Desember 2026, dicatat sebagai PV-R11 di [Log Peninjauan](supporting/product-vision/Review-Log.md). Dokumen ini **Draf v0.5.0**, task **Dalam Proses**. Melalui PV-R12, Pemilik Produk memilih pendanaan oleh penyelenggara, batas gabungan sesi dan menit, prioritas langganan bulanan, serta menerima asumsi pemakaian dasar untuk perencanaan. Melalui PV-R13, Pemilik Produk menetapkan **10 pengguna awal per bulan**. PV-R14 menambahkan contoh domain, email, OCR, biaya kartu/kurs, tenaga kerja, dan keamanan. PV-R15 mengganti skala PV-R13. Penyelenggara GoTalk menanggung biaya uji coba terbatas dengan skala perencanaan 5 pengguna undangan per bulan. Batas anggaran bulanan ditetapkan setelah simulasi biaya diperbarui. Jumlah anggaran masih perlu dibahas; contoh biaya bukan harga jual, kuota final, pemilihan penyedia, atau persetujuan penutupan.
 
 Acuan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Market-Competitor-Analysis.md), [Cakupan MVP yang disetujui](Product-Scope-MVP.md), serta [Daftar Asumsi](supporting/product-vision/Assumption-Register.md). Seluruh 16 hipotesis awal tetap belum divalidasi. Riset langsung dan pengujian kemauan membayar dilakukan setelah aplikasi tersedia; kelengkapan rencana dan persetujuan Pemilik Produk tetap diperlukan pada tahap perencanaan.
 
@@ -86,7 +86,7 @@ Pengali pecahan menyatakan **rata-rata populasi**; bukan setengah PDF untuk seti
 
 ### 5.1 Bahan membahas anggaran AI bulanan
 
-Sebagai titik awal, kalikan jumlah pengguna yang aktif dalam sebulan dengan biaya contoh dasar USD 0,8588 per pengguna. Angka berikut hanya mencakup komponen AI pada bagian 4, menggunakan asumsi setiap pengguna memiliki pola tersebut; belum mencakup seluruh biaya layanan, variasi pemakaian, pajak, kurs, atau cadangan. Pemilik Produk menetapkan 10 pengguna awal per bulan melalui PV-R13; jumlah lain hanya ilustrasi.
+Sebagai titik awal, kalikan jumlah pengguna yang aktif dalam sebulan dengan biaya contoh dasar USD 0,8588 per pengguna. Angka berikut hanya mencakup komponen AI pada bagian 4, menggunakan asumsi setiap pengguna memiliki pola tersebut; belum mencakup seluruh biaya layanan, variasi pemakaian, pajak, kurs, atau cadangan. Pemilik Produk menetapkan 5 pengguna undangan per bulan melalui PV-R15; jumlah lain hanya ilustrasi.
 
 | Pengguna aktif per bulan (contoh) | Perhitungan | Biaya AI sebagian per bulan |
 |---:|---:|---:|
@@ -97,7 +97,7 @@ Sebagai titik awal, kalikan jumlah pengguna yang aktif dalam sebulan dengan biay
 
 Untuk menentukan anggaran, Pemilik Produk perlu memilih jumlah pengeluaran bulanan yang nyaman ditanggung. Contoh komponen lain, pajak, dan cadangan tersedia pada bagian 5.2. Kurs contoh dan persentase cadangan di sana bukan keputusan yang disetujui; konversikan dengan kurs aktual saat penganggaran dan periksa kembali harga penyedia.
 
-### 5.2 Contoh rincian bulanan untuk 10 pengguna awal
+### 5.2 Arsip PV-R13 — Contoh rincian bulanan untuk 10 pengguna awal
 
 Skenario berikut dibuat untuk diskusi, menggunakan harga resmi yang diakses pada **4 Desember 2026**. Ini contoh sebelumnya; **bagian 5.3 menambahkan komponen yang diminta kemudian dan menjadi contoh anggaran yang lebih lengkap**. Penyedia, spesifikasi server, tambahan penyimpanan, backup, suara sintetis, dan cadangan ini adalah **asumsi ilustrasi**, bukan pilihan arsitektur, keputusan fitur, pembelian, tagihan, atau anggaran yang sudah disetujui. Setiap pengguna diasumsikan mengikuti pola dasar bagian 4; 10 orang per bulan bukan kuota teknis aplikasi.
 
@@ -123,7 +123,7 @@ Nilai dibulatkan ke dua desimal pada setiap baris. Sebagai gambaran semata, **ji
 - [DJP menjelaskan pajak digital](https://www.pajak.go.id/id/tentang-pajak/digital) dengan tarif 12% dan dasar pengenaan 11/12 untuk transaksi yang berlaku, menghasilkan ilustrasi efektif 11%. Penerapan aktual, pemungut, jenis transaksi, dan apakah harga sudah termasuk pajak perlu dicek per penyedia/invoice; tidak semua komponen pasti dikenai pajak dengan cara yang sama. Baris pajak adalah asumsi perencanaan, bukan kepastian pajak atau nasihat perpajakan.
 - Contoh bagian 5.2 tidak memasukkan layanan database terkelola, email, domain, OCR PDF, biaya jaringan melampaui jatah, biaya kartu/kurs, layanan keamanan tambahan, tenaga kerja, dukungan, atau pajak/biaya lain. Rincian tambahan dibahas pada bagian 5.3. Biaya dapat naik bila durasi tertagih lebih panjang, data makin besar, kapasitas server kurang, atau ada beberapa aliran audio. Estimasi bukan batas pengeluaran maksimum.
 
-### 5.3 Estimasi diperluas: domain, email, OCR, kurs, tenaga kerja, dan keamanan
+### 5.3 Arsip PV-R14 — Estimasi diperluas: domain, email, OCR, kurs, tenaga kerja, dan keamanan
 
 Perhitungan ini diminta Pemilik Produk melalui PV-R14 pada **5 Desember 2026**, untuk 10 pengguna awal per bulan. Harga tambahan bersumber dari laman resmi yang diakses pada tanggal tersebut; komponen awal memakai asumsi dan harga bertanggal 4 Desember pada bagian 5.2 dan harus diperiksa ulang sebelum pengadaan. Semua penyedia dan penggunaan berikut adalah **contoh perencanaan**, bukan keputusan pembelian, pilihan teknis, fitur yang disetujui, atau kepastian tagihan. USD 0,98 untuk domain adalah pembulatan USD 11,81 ÷ 12; tagihan domain dan email dibayar tahunan.
 
@@ -156,6 +156,26 @@ Nilai dibulatkan dua desimal pada setiap baris. Dengan kurs **ilustratif** USD 1
 - Asumsi pajak 11% tetap mengikuti batas penjelasan bagian 5.2 dan tidak memastikan seluruh tagihan dipungut dengan tarif atau mekanisme yang sama. Dana cadangan 20%, kurs Rp16.000/USD, biaya kartu 3%, nilai waktu 4 jam, dan Rp50.000/jam adalah **asumsi yang belum disetujui**. Variasi kurs, biaya kartu aktual, jumlah pengguna/sesi, pemakaian, pajak, dan biaya lain dapat mengubah hasil.
 - Biaya yang belum dicakup antara lain pembangunan awal, database terkelola, Cloud Storage OCR, email transaksi, layanan audit keamanan, jaringan di atas kuota, dukungan, biaya tetap transaksi dan pajak jasa tenaga kerja. Biaya pemrosesan suara dan OCR tidak otomatis sama dengan kebutuhan penyimpanan audio atau CV permanen.
 
+### 5.4 Simulasi aktif — 5 pengguna undangan per bulan (PV-R15)
+
+Pada pola dasar bagian 4, volume bulanan menjadi 150 menit asistensi, 100 menit latihan, 5 analisis, dan 5 PDF. Perhitungan memakai tarif ilustratif bagian 5.2–5.3, dibulatkan per baris dalam USD. Biaya tetap dipertahankan untuk kedua skenario.
+
+| Komponen per bulan | Keamanan gratis (USD) | Keamanan Pro (USD) |
+|---|---:|---:|
+| AI dasar (5 × 0,8588) | 4,29 | 4,29 |
+| Suara latihan (50.000 karakter) | 0,20 | 0,20 |
+| OCR (10 halaman × 0,0015) | 0,02 | 0,02 |
+| Server, volume, backup (6 + 1 + 1,80) | 8,80 | 8,80 |
+| Domain dan satu email (0,98 + 1) | 1,98 | 1,98 |
+| Layanan keamanan | 0,00 | 25,00 |
+| Subtotal | 15,29 | 40,29 |
+| Asumsi pajak 11% | 1,68 | 4,43 |
+| Biaya kartu 3% setelah pajak | 0,51 | 1,34 |
+| Cadangan 20% setelah biaya kartu | 3,50 | 9,21 |
+| **Total layanan dan cadangan** | **20,98** | **55,27** |
+
+Pada kurs ilustratif Rp16.000/USD, total masing-masing **Rp335.680** dan **Rp884.320** per bulan. Nilai waktu ilustratif Rp200.000 dihitung terpisah. Domain dan email diratakan per bulan meski ditagih tahunan. Asumsi biaya, pilihan layanan, dan nominal anggaran menunggu keputusan Pemilik Produk.
+
 ## 6. Alternatif model bisnis untuk ditinjau
 
 Pembayaran, checkout, dan penagihan ditunda dari MVP sesuai PV-R08. Perbandingan ini membahas arah **sesudahnya**, bukan instruksi membangun sistem pembayaran. Harga dan kemauan membayar belum tervalidasi; model B2C tetap menjadi acuan.
@@ -173,12 +193,12 @@ Pembayaran, checkout, dan penagihan ditunda dari MVP sesuai PV-R08. Perbandingan
 | ID | Pertanyaan | Keputusan atau hal yang masih perlu dibahas | Status |
 |---|---|---|---|
 | COST-D01 | Bagaimana membiayai penggunaan sebelum pembayaran tersedia? | Pemilik Produk bertanggung jawab sebagai penyelenggara untuk biaya penggunaan awal; nominal anggaran belum ditentukan | Disetujui — 2026-12-04, PV-R12 |
-| COST-D02 | Berapa batas anggaran AI per bulan dan mata uang acuan? | Pemilik Produk memilih 10 pengguna awal per bulan; nominal, mata uang acuan, kurs dan persentase cadangan belum ditentukan. Bagian 5.3 memuat contoh biaya operasional yang diperluas untuk dibahas | Terbuka — skala awal dicatat melalui PV-R13 |
+| COST-D02 | Berapa batas anggaran AI per bulan dan mata uang acuan? | Pemilik Produk memilih 5 pengguna undangan per bulan untuk uji coba terbatas; nominal, mata uang acuan, kurs dan persentase cadangan belum ditentukan. Bagian 5.4 memuat contoh biaya operasional yang diperluas untuk dibahas | Terbuka — skala diperbarui melalui PV-R15 |
 | COST-D03 | Bagaimana membatasi pemakaian saat awal? | Gabungan batas jumlah sesi dan menit; angka, periode, pembagian per mode, serta perilaku saat batas tercapai masih terbuka | Jenis batas disetujui — 2026-12-04, PV-R12; rincian terbuka |
 | COST-D04 | Model bisnis mana yang diprioritaskan untuk diuji setelah pembayaran tersedia? | Langganan bulanan menjadi prioritas; harga, paket, waktu penerapan, dan kemauan membayar belum ditentukan atau divalidasi | Disetujui untuk prioritas — 2026-12-04, PV-R12 |
 | COST-D05 | Berapa gambaran pemakaian untuk menghitung anggaran? | Asumsi 30 menit asistensi, 20 menit latihan, satu analisis dan satu PDF per pengguna/bulan sesuai sebagai dasar contoh; bukan kuota maupun bukti pemakaian aktual | Asumsi dasar disetujui — 2026-12-04, PV-R12 |
 
-Keputusan dapat direvisi atau ditolak per ID. Besar anggaran, rincian batas, penyedia AI, fitur suara latihan, harga jual, kuota final, rubrik, dan metode penyimpanan belum dipilih. Sepuluh pengguna per bulan adalah skala awal perencanaan, bukan kuota final. Persetujuan sebagian keputusan tidak sama dengan persetujuan seluruh dokumen atau penutupan P01-04.
+Keputusan dapat direvisi atau ditolak per ID. Besar anggaran, rincian batas, penyedia AI, fitur suara latihan, harga jual, kuota final, rubrik, dan metode penyimpanan belum dipilih. Lima pengguna undangan per bulan adalah skala awal perencanaan, bukan kuota final. Persetujuan sebagian keputusan tidak sama dengan persetujuan seluruh dokumen atau penutupan P01-04.
 
 ## 8. Risiko dan tindak lanjut
 
@@ -208,3 +228,4 @@ Masukan P01-05: risiko biaya, kualitas, privasi, retensi, dan ketergantungan pen
 | 0.2.0 | 2026-12-04 | Catat jawaban Pemilik Produk melalui PV-R12: pendanaan penyelenggara, gabungan batas sesi dan menit, prioritas langganan bulanan, serta asumsi pemakaian dasar; siapkan contoh pembahasan anggaran yang masih terbuka | Draf |
 | 0.3.0 | 2026-12-04 | Catat 10 pengguna awal per bulan melalui PV-R13 dan tambahkan contoh rincian server, penyimpanan, backup, suara, pajak, kurs ilustratif dan dana cadangan; nominal anggaran tetap terbuka | Draf |
 | 0.4.0 | 2026-12-05 | Tambahkan contoh domain, email, OCR, biaya kartu/kurs, nilai tenaga kerja, dan keamanan melalui PV-R14; anggaran dan pilihan teknis tetap terbuka | Draf |
+| 0.5.0 | 2026-12-05 | PV-R15 memperbarui skala uji coba dan simulasi bagian 5.4. COST-D02 tetap terbuka. | Draf |

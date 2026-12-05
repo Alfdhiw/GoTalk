@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.3.0
+version: 1.4.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -17,7 +17,7 @@ dependencies:
 
 Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan perencanaan yang terkait. Status Draf pada metadata berlaku untuk log yang terus diperbarui; status persetujuan tiap dokumen atau keputusan tercatat pada entri terkait.
 
-**Status terkini:** P01-01/P01-02 tetap Selesai pada 3 Desember 2026 dan P01-03 Selesai melalui PV-R10. [Dokumen biaya dan bisnis](../../AI-Cost-Business-Model.md) P01-04 v0.4.0 tetap Draf / Dalam Proses. PV-R12 mencatat keputusan pendanaan, jenis batas, prioritas langganan, dan asumsi dasar; PV-R13 mencatat 10 pengguna awal per bulan; PV-R14 menambahkan contoh enam kelompok biaya. Besar anggaran serta rincian batas masih terbuka. Visi Produk v1.3.3, Analisis Pasar v1.1.6 dan Cakupan MVP v1.0.1 tetap Disetujui. Seluruh 16 hipotesis tetap Belum Divalidasi dan fase P01 belum ditutup.
+**Status terkini:** P01-01/P01-02 tetap Selesai pada 3 Desember 2026 dan P01-03 Selesai melalui PV-R10. [Dokumen biaya dan bisnis](../../AI-Cost-Business-Model.md) P01-04 v0.5.0 tetap Draf / Dalam Proses. PV-R12 mencatat keputusan pendanaan, jenis batas, prioritas langganan, dan asumsi dasar; PV-R13 mencatat 10 pengguna awal per bulan; PV-R14 menambahkan contoh enam kelompok biaya. PV-R15 mengganti skala PV-R13. Penyelenggara GoTalk menanggung biaya uji coba terbatas dengan skala perencanaan 5 pengguna undangan per bulan. Batas anggaran bulanan ditetapkan setelah simulasi biaya diperbarui. Besar anggaran serta rincian batas masih terbuka. Visi Produk v1.3.3, Analisis Pasar v1.1.6 dan Cakupan MVP v1.0.1 tetap Disetujui. Seluruh 16 hipotesis tetap Belum Divalidasi dan fase P01 belum ditutup.
 
 | ID Peninjauan | Tanggal peninjauan | Versi dokumen | Bagian yang ditinjau | Umpan balik | Perubahan yang diperlukan | Resolusi | Status persetujuan |
 |---|---|---|---|---|---|---|---|
@@ -35,6 +35,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R12 | 2026-12-04 | P01-04: 0.1.0 → 0.2.0 | Jawaban COST-D01–COST-D05 | Pemilik Produk menyatakan bertanggung jawab sebagai penyelenggara; anggaran belum diketahui; memilih gabungan sesi dan menit, langganan bulanan, serta menyetujui gambaran pemakaian dasar | Catat keputusan dan rincian yang belum dipilih; siapkan contoh untuk pembahasan anggaran | Pendanaan awal, jenis batas, prioritas langganan, dan asumsi dasar dicatat; besar anggaran dan rincian batas tetap terbuka | Empat jawaban dicatat sesuai ruang lingkupnya; dokumen P01-04 dan penutupan belum disetujui |
 | PV-R13 | 2026-12-04 | P01-04: 0.2.0 → 0.3.0 | Jumlah pengguna awal dan rincian biaya | Pemilik Produk menetapkan 10 pengguna awal per bulan serta meminta rincian server, penyimpanan, pajak, biaya suara tambahan, dan cadangan | Catat skala awal; susun ilustrasi biaya dengan sumber, asumsi dan perhitungan yang dapat ditinjau | Sepuluh pengguna per bulan menjadi dasar awal; estimasi USD 23,70 termasuk asumsi pajak dan dana cadangan; harga dan keputusan teknis tetap terbuka | Skala awal dan penyusunan rincian diotorisasi; nominal anggaran, penyedia, fitur suara dan penutupan belum disetujui |
 | PV-R14 | 2026-12-05 | P01-04: 0.3.0 → 0.4.0 | Estimasi tambahan untuk 10 pengguna awal | Pemilik Produk meminta memasukkan domain, email, OCR PDF pindai, biaya kartu/kurs bank, tenaga kerja, dan keamanan tambahan | Tambahkan contoh harga bersumber, asumsi terpisah, pembulatan, biaya tahunan, dan perhitungan dengan/tanpa layanan keamanan berbayar | Contoh layanan dengan dana cadangan USD 61,46/bulan; nilai tenaga kerja dan kurs ilustratif dicatat terpisah. Nominal dan pilihan layanan tetap terbuka | Penyusunan rincian diotorisasi; biaya, penyedia, OCR, keamanan dan penutupan belum disetujui |
+| PV-R15 | 2026-12-05 | P01-04: 0.4.0 → 0.5.0 | Skala uji coba terbatas | Penyelenggara GoTalk menanggung biaya uji coba terbatas dengan skala perencanaan 5 pengguna undangan per bulan. Batas anggaran bulanan ditetapkan setelah simulasi biaya diperbarui. | Perbarui simulasi dan roadmap | Anggaran terbuka | Keputusan skala dan pendanaan disetujui |
 
 ## Rincian PV-R01
 
@@ -235,3 +236,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.1.0 | 2026-12-04 | Menambahkan PV-R12 untuk empat keputusan biaya/model bisnis dan anggaran yang masih perlu dibahas; P01-04 tetap Dalam Proses | Draf |
 | 1.2.0 | 2026-12-04 | Menambahkan PV-R13 untuk skala 10 pengguna awal per bulan dan rincian estimasi biaya; anggaran dan penutupan tetap terbuka | Draf |
 | 1.3.0 | 2026-12-05 | Menambahkan PV-R14 untuk estimasi tambahan domain, email, OCR, kurs/kartu, tenaga kerja dan keamanan; anggaran dan penutupan tetap terbuka | Draf |
+| 1.4.0 | 2026-12-05 | Catat PV-R15 untuk lima pengguna undangan dan pendanaan penyelenggara. | Draf |
