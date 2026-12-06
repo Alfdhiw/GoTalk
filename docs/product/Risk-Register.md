@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.3.0
+version: 0.4.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -30,7 +30,11 @@ Draf awal dimulai melalui PV-R33 setelah Pemilik Produk menyetujui penutupan P01
 
 ## RISK-02 — Retensi data wawancara langsung
 
-Dalam mode wawancara langsung, audio mentah digunakan sementara untuk transkripsi dan transkrip lengkap digunakan selama sesi sebagai konteks AI. Keduanya dihapus otomatis saat sesi berakhir. Jika riwayat sesi disimpan, isinya hanya tanggal dan durasi. Ketentuan retensi penyedia transkripsi perlu diperiksa sebelum penerapan. Aturan ini disetujui melalui PV-R35. Penanganan data CV masih perlu ditinjau.
+Dalam mode wawancara langsung, audio mentah digunakan sementara untuk transkripsi dan transkrip lengkap digunakan selama sesi sebagai konteks AI. Keduanya dihapus otomatis saat sesi berakhir. Jika riwayat sesi disimpan, isinya hanya tanggal dan durasi. Ketentuan retensi penyedia transkripsi perlu diperiksa sebelum penerapan. Aturan ini disetujui melalui PV-R35.
+
+## RISK-02 — Data CV
+
+File CV asli dihapus otomatis setelah informasi relevan berhasil diekstrak. Pengguna dapat meninjau, mengedit, dan menghapus profil hasil ekstraksi. Keputusan ini disetujui melalui PV-R36.
 
 ## Prioritas review
 
