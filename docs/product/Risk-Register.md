@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.8.0
+version: 0.9.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -56,7 +56,11 @@ Selama gelombang berbayar pertama 1 Month Pass, GoTalk memeriksa biaya AI aktual
 
 Saat penyedia AI mengalami gangguan, GoTalk menampilkan status bahwa layanan AI sedang tidak tersedia dan menghentikan saran sementara. Panggilan wawancara tetap berjalan. Disetujui melalui PV-R40.
 
-Uji dengan menyimulasikan penyedia AI tidak tersedia saat sesi berjalan. Pastikan status muncul, saran dihentikan sementara, dan panggilan tetap berjalan. Penanganan kebocoran kunci API masih perlu ditinjau.
+Uji dengan menyimulasikan penyedia AI tidak tersedia saat sesi berjalan. Pastikan status muncul, saran dihentikan sementara, dan panggilan tetap berjalan.
+
+## RISK-06 — Kunci API saat uji coba
+
+Untuk uji coba, kunci API utama GoTalk hanya dapat diakses oleh layanan server yang berwenang. Aplikasi desktop dapat menerima token sementara jika didukung penyedia. Jika kunci utama diduga bocor, segera cabut dan ganti sebelum layanan AI yang terdampak diaktifkan kembali. Pilihan produk penyimpanan kunci dan penyedia AI tetap terbuka. Disetujui melalui PV-R41.
 
 ## Prioritas review
 

@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.29.0
+version: 1.30.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -61,6 +61,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R38 | 2026-12-06 | P01-05: 0.5.0 → 0.6.0 | RISK-04 | Saat audio terputus atau pertanyaan tidak terbaca dengan jelas, GoTalk menampilkan status gangguan dan menahan saran jawaban sampai pertanyaan dapat dibaca kembali. Panggilan wawancara tetap berjalan. | Perbarui Daftar Risiko | Mitigasi disetujui | Disetujui |
 | PV-R39 | 2026-12-06 | P01-05: 0.6.0 → 0.7.0 | RISK-05 | Selama gelombang berbayar pertama 1 Month Pass, GoTalk memeriksa biaya AI aktual dan proyeksi biaya hingga akhir masa aktif setiap hari. Jika proyeksi melampaui dana tersedia, ikuti aturan penahanan pembelian dan perpanjangan PV-R32. | Perbarui Daftar Risiko | Pemantauan harian disetujui | Disetujui |
 | PV-R40 | 2026-12-06 | P01-05: 0.7.0 → 0.8.0 | RISK-06 | Saat penyedia AI mengalami gangguan, GoTalk menampilkan status bahwa layanan AI sedang tidak tersedia dan menghentikan saran sementara. Panggilan wawancara tetap berjalan. | Perbarui Daftar Risiko | Penanganan gangguan penyedia disetujui | Disetujui |
+| PV-R41 | 2026-12-06 | P01-05: 0.8.0 → 0.9.0 | RISK-06 kunci API | Untuk uji coba, kunci API utama GoTalk hanya dapat diakses oleh layanan server yang berwenang. Aplikasi desktop dapat menerima token sementara jika didukung penyedia. Jika kunci utama diduga bocor, segera cabut dan ganti sebelum layanan AI yang terdampak diaktifkan kembali. Pilihan produk penyimpanan kunci dan penyedia AI tetap terbuka. | Perbarui Daftar Risiko | Aturan uji coba disetujui | Disetujui |
 
 ## Rincian PV-R01
 
@@ -287,3 +288,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.27.0 | 2026-12-06 | Catat PV-R38. | Draf |
 | 1.28.0 | 2026-12-06 | Catat PV-R39. | Draf |
 | 1.29.0 | 2026-12-06 | Catat PV-R40. | Draf |
+| 1.30.0 | 2026-12-06 | Catat PV-R41. | Draf |
