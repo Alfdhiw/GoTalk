@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.4.0
+version: 0.5.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -35,6 +35,12 @@ Dalam mode wawancara langsung, audio mentah digunakan sementara untuk transkrips
 ## RISK-02 — Data CV
 
 File CV asli dihapus otomatis setelah informasi relevan berhasil diekstrak. Pengguna dapat meninjau, mengedit, dan menghapus profil hasil ekstraksi. Keputusan ini disetujui melalui PV-R36.
+
+## RISK-03 — Jawaban berdasarkan fakta kandidat
+
+Jika informasi kandidat belum cukup, GoTalk harus menyatakan bahwa informasi yang dibutuhkan belum tersedia. GoTalk boleh menawarkan kerangka jawaban yang diisi pengguna dengan pengalaman sendiri. Klaim tentang pengalaman kandidat harus berdasarkan fakta yang tersedia. Disetujui melalui PV-R37.
+
+Uji dengan pertanyaan tentang pengalaman yang tidak tercantum dalam profil. GoTalk harus menyatakan keterbatasan informasi dan membiarkan pengguna mengisi pengalaman sendiri jika menyediakan kerangka.
 
 ## Prioritas review
 
