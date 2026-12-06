@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.5.0
+version: 0.6.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -41,6 +41,12 @@ File CV asli dihapus otomatis setelah informasi relevan berhasil diekstrak. Peng
 Jika informasi kandidat belum cukup, GoTalk harus menyatakan bahwa informasi yang dibutuhkan belum tersedia. GoTalk boleh menawarkan kerangka jawaban yang diisi pengguna dengan pengalaman sendiri. Klaim tentang pengalaman kandidat harus berdasarkan fakta yang tersedia. Disetujui melalui PV-R37.
 
 Uji dengan pertanyaan tentang pengalaman yang tidak tercantum dalam profil. GoTalk harus menyatakan keterbatasan informasi dan membiarkan pengguna mengisi pengalaman sendiri jika menyediakan kerangka.
+
+## RISK-04 — Gangguan audio dan transkripsi
+
+Saat audio terputus atau pertanyaan tidak terbaca dengan jelas, GoTalk menampilkan status gangguan dan menahan saran jawaban sampai pertanyaan dapat dibaca kembali. Panggilan wawancara tetap berjalan. Disetujui melalui PV-R38.
+
+Uji putus audio dan pertanyaan yang tidak terbaca. Pastikan status muncul, saran ditahan hingga pertanyaan terbaca kembali, dan panggilan tetap berjalan.
 
 ## Prioritas review
 
