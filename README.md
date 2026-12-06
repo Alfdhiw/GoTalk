@@ -3,12 +3,12 @@
 GoTalk adalah Copilot Wawancara & Karier AI yang berada pada fase perencanaan produk.
 
 - **Fase saat ini:** P01 — Perencanaan Produk
-- **Task aktif:** [P01-04 — Biaya AI & Model Bisnis](docs/product/AI-Cost-Business-Model.md), Dalam Proses
-- **Task terakhir selesai:** P01-03 — Cakupan Produk MVP, Selesai pada 4 Desember 2026
-- **Task berikutnya:** P01-05 — Daftar Risiko, Direncanakan
+- **Task aktif:** [P01-05 — Daftar Risiko](docs/product/Risk-Register.md), Dalam Proses
+- **Task terakhir selesai:** P01-04 — Biaya AI & Model Bisnis, Selesai pada 6 Desember 2026
+- **Task berikutnya:** P01-06 — PRD Master GoTalk, Direncanakan
 - **Roadmap:** [Master Development Roadmap](https://app.notion.com/p/423fea28236f81a182e6e898b4c12d48)
 - **Dokumentasi:** [Indeks Dokumentasi](docs/INDEX.md)
-- **Status proyek:** Fase perencanaan berlanjut — P01-01, P01-02, dan P01-03 Selesai; P01-04 Dalam Proses
+- **Status proyek:** Fase perencanaan berlanjut — P01-01, P01-02, dan P01-03 Selesai; P01-04 Selesai; P01-05 Dalam Proses
 
 P01-01 telah ditutup atas instruksi Pemilik Produk melalui PV-R03 di [Log Peninjauan](docs/product/supporting/product-vision/Review-Log.md). [Visi Produk v1.3.3](docs/product/Product-Vision.md) tetap Disetujui; arah PV-D01–PV-D10 mengikuti persetujuan PV-R01 dan PV-R02, dengan penjabaran PV-D07 pada MVP-D02 melalui PV-R07. PV-D09 mengukur manfaat GoTalk setelah wawancara selesai, tanpa memasukkan hasil wawancara.
 
@@ -19,6 +19,8 @@ Urutan validasi diselaraskan melalui PV-R05: **perencanaan P01 dan persetujuan f
 [P01-03 — Cakupan Produk MVP](docs/product/Product-Scope-MVP.md) v1.0.1 Disetujui dan task Selesai pada 4 Desember 2026 berdasarkan persetujuan eksplisit Pemilik Produk melalui PV-R10. Empat belas kemampuan, enam keputusan cakupan, dan sepuluh aturan analitik tetap berlaku. [P01-04](docs/product/AI-Cost-Business-Model.md) dimulai melalui PV-R11; PV-R15 memperbarui skala perencanaan. Penyelenggara GoTalk menanggung biaya uji coba terbatas dengan skala perencanaan 5 pengguna undangan per bulan. PV-R16 menetapkan batas pengeluaran tunai Rp500.000 per bulan. PV-R17 menetapkan kuota uji coba per mode melalui COST-D03. PV-R18 mencatat harga uji Rp50.000 per sesi setelah uji coba gratis. PV-R19 menetapkan isi paket bulanan dan sesi wawancara tambahan Rp65.000. PV-R20 menetapkan promo langganan pertama Rp75.000 dan harga normal Rp100.000 per bulan. PV-R21 menetapkan 1 Month Pass khusus wawancara sebagai opsi tambahan. PV-R22 menetapkan harga uji 1 Month Pass sebesar Rp249.000 sekali bayar untuk 30 hari. Masa aktif 1 Month Pass dimulai saat pembayaran berhasil dan berakhir tepat 30 hari (720 jam) setelah waktu pembayaran tersebut. Fase P01 belum ditutup. Penjualan awal 1 Month Pass dibatasi maksimal 5 pembeli (PV-R24). PV-R25 mengatur sesi yang masih berlangsung saat pass kedaluwarsa. PV-R26 menetapkan aturan pembelian ulang pass. PV-R27 menetapkan evaluasi sebelum penjualan kepada pembeli keenam. PV-R28 menetapkan ambang biaya AI untuk penjualan lanjutan. PV-R29 menetapkan target gelombang kedua. PV-R30 menetapkan batas dana tambahan gelombang berbayar pertama. PV-R31 memungkinkan peninjauan ulang batas dana tersebut.
 
 [Daftar Asumsi](docs/product/supporting/product-vision/Assumption-Register.md) memuat 16 hipotesis awal yang seluruhnya Belum Divalidasi. Penutupan task tidak mengklaim riset langsung sudah selesai. Arsitektur teknis dan stack implementasi ditetapkan pada tahap terkait.
+
+PV-R33 menyetujui penutupan P01-04 dan memulai P01-05 dengan draf Daftar Risiko.
 
 ## Repository Git
 

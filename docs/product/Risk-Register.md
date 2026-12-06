@@ -1,0 +1,33 @@
+---
+document_id: GOTALK-P01-05
+title: Daftar Risiko — GoTalk
+version: 0.1.0
+status: Draf
+task_status: Dalam Proses
+started_at: 2026-12-06
+owner: Pemilik Produk
+dependencies:
+  - Product-Vision.md
+  - Market-Competitor-Analysis.md
+  - Product-Scope-MVP.md
+  - AI-Cost-Business-Model.md
+---
+
+# Daftar Risiko — GoTalk
+
+Draf awal dimulai melalui PV-R33 setelah Pemilik Produk menyetujui penutupan P01-04. Probabilitas dan dampak di bawah ini adalah penilaian awal. Pemilik Produk mengoordinasikan peninjauan dan menetapkan penanggung jawab tiap risiko saat review.
+
+| ID | Risiko | Probabilitas | Dampak | Mitigasi usulan | Kriteria evaluasi |
+|---|---|---|---|---|---|
+| RISK-01 | Asistensi dipakai tanpa izin wawancara | Sedang | Tinggi | Minta konfirmasi izin sebelum memulai dan sediakan mode latihan | Uji bahwa sesi langsung hanya dapat dimulai setelah pengguna mengonfirmasi izin |
+| RISK-02 | Audio atau data CV diproses di luar tujuan atau masa simpan yang disetujui | Sedang | Tinggi | Batasi data yang diproses dan tetapkan alur persetujuan, retensi serta penghapusan | Petakan aliran data dan uji penghapusan beserta batas retensinya |
+| RISK-03 | Jawaban AI mengarang pengalaman kandidat | Sedang | Tinggi | Dasarkan jawaban pada fakta kandidat dan tampilkan saat konteks tidak cukup | Uji pertanyaan yang membutuhkan pengalaman yang tidak tercantum |
+| RISK-04 | Latensi, audio perangkat, akurasi transkripsi atau deteksi pertanyaan mengganggu sesi | Tinggi | Tinggi | Uji audio, transkripsi dan deteksi pada perangkat serta kondisi jaringan yang berbeda | Catat latensi per tahap, pertanyaan terlewat dan saran keliru saat pilot |
+| RISK-05 | Pemakaian 1 Month Pass melebihi pendapatan dan dana tambahan | Sedang | Tinggi | Pantau biaya aktual dan proyeksi serta gunakan aturan penahanan PV-R32 | Tinjau biaya per pembeli dan evaluasi PV-R27–PV-R30 sebelum memperluas penjualan |
+| RISK-06 | Gangguan penyedia atau kebocoran kunci API menghentikan layanan atau memicu biaya tambahan | Sedang | Tinggi | Kelola kunci melalui layanan server dan siapkan prosedur pencabutan serta pemulihan | Uji pembatasan akses kunci dan simulasi gangguan penyedia |
+| RISK-07 | Pengguna enggan membayar atau memperpanjang | Sedang | Tinggi | Uji penawaran pada gelombang awal dan kumpulkan alasan pengguna | Catat pembelian pertama, perpanjangan dan alasan pengguna |
+| RISK-08 | Fitur komersial memperluas cakupan MVP sebelum pengalaman inti teruji | Sedang | Sedang | Tinjau perubahan terhadap cakupan yang disetujui dan lacak fitur lanjutan di roadmap | Cocokkan backlog MVP dengan dokumen cakupan saat review |
+
+## Prioritas review
+
+Tinjau izin wawancara, aliran data kandidat, dan pencegahan jawaban rekaan terlebih dahulu. Untuk setiap risiko berdampak tinggi, tetapkan penanggung jawab, tindakan saat risiko terjadi, dan bukti bahwa mitigasi bekerja.

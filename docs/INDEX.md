@@ -4,9 +4,9 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 
 **Bahasa dokumentasi default:** Bahasa Indonesia. Nama produk, ID, path, URL, dan istilah teknis standar dapat dipertahankan dalam bentuk aslinya.
 
-**Persetujuan dokumentasi:** Visi Produk v1.3.3, Analisis Pasar & Pesaing v1.1.6, dan [Cakupan Produk MVP v1.0.1](product/Product-Scope-MVP.md) tetap Disetujui. P01-03 Selesai melalui PV-R10; empat belas kemampuan dan aturan cakupan tetap berlaku. P01-04 dimulai melalui PV-R11 sebagai Draf / Dalam Proses. Seluruh 16 hipotesis tetap Belum Divalidasi. Riwayat tersedia pada [Log Peninjauan](product/supporting/product-vision/Review-Log.md).
+**Persetujuan dokumentasi:** Visi Produk v1.3.3, Analisis Pasar & Pesaing v1.1.6, dan [Cakupan Produk MVP v1.0.1](product/Product-Scope-MVP.md) tetap Disetujui. P01-03 Selesai melalui PV-R10; empat belas kemampuan dan aturan cakupan tetap berlaku. P01-04 disetujui dan ditutup melalui PV-R33. P01-05 dimulai sebagai draf. Seluruh 16 hipotesis tetap Belum Divalidasi. Riwayat tersedia pada [Log Peninjauan](product/supporting/product-vision/Review-Log.md).
 
-**Urutan validasi:** perencanaan dan persetujuan final P01 → pengembangan aplikasi → riset langsung setelah aplikasi tersedia. Bukti langsung pengguna bukan prasyarat penutupan P01; kelengkapan perencanaan dan persetujuan eksplisit tetap diperlukan. Lihat [Visi Produk bagian 13.1](product/Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi). P01-03 Selesai dan P01-04 Dalam Proses; fase P01 belum ditutup.
+**Urutan validasi:** perencanaan dan persetujuan final P01 → pengembangan aplikasi → riset langsung setelah aplikasi tersedia. Bukti langsung pengguna bukan prasyarat penutupan P01; kelengkapan perencanaan dan persetujuan eksplisit tetap diperlukan. Lihat [Visi Produk bagian 13.1](product/Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi). P01-04 Selesai dan P01-05 Dalam Proses; fase P01 belum ditutup.
 
 ## Status Task
 
@@ -15,7 +15,8 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 | P01-01 | Visi Produk | Selesai — 2026-12-03 | [Visi Produk v1.3.3](product/Product-Vision.md), Disetujui |
 | P01-02 | Analisis Pasar & Pesaing | Selesai — 2026-12-03 | [Analisis Pasar & Pesaing v1.1.6](product/Market-Competitor-Analysis.md), Disetujui |
 | P01-03 | Cakupan Produk MVP | Selesai — 2026-12-04 | [Cakupan Produk MVP v1.0.1](product/Product-Scope-MVP.md), Disetujui |
-| P01-04 | Biaya AI & Model Bisnis | Dalam Proses — mulai 2026-12-04 | [Biaya AI & Model Bisnis v0.22.0](product/AI-Cost-Business-Model.md), Draf |
+| P01-04 | Biaya AI & Model Bisnis | Selesai — 2026-12-06 | [Biaya AI & Model Bisnis v1.0.0](product/AI-Cost-Business-Model.md), Disetujui |
+| P01-05 | Daftar Risiko | Dalam Proses — mulai 2026-12-06 | [Daftar Risiko v0.1.0](product/Risk-Register.md), Draf |
 
 ## Daftar Dokumen
 
@@ -27,8 +28,9 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 | GOTALK-P01-01 | Visi Produk | [product/Product-Vision.md](product/Product-Vision.md) | 1.3.3 | Disetujui | P01 | [Daftar Keputusan](product/supporting/product-vision/Decision-Register.md); [Daftar Asumsi](product/supporting/product-vision/Assumption-Register.md); [Log Peninjauan](product/supporting/product-vision/Review-Log.md) |
 | GOTALK-P01-01-DECISIONS | Daftar Keputusan | [product/supporting/product-vision/Decision-Register.md](product/supporting/product-vision/Decision-Register.md) | 1.1.1 | Disetujui | P01 | [Visi Produk](product/Product-Vision.md) |
 | GOTALK-P01-01-ASSUMPTIONS | Daftar Asumsi | [product/supporting/product-vision/Assumption-Register.md](product/supporting/product-vision/Assumption-Register.md) | 0.4.6 | Draf | P01 | [Visi Produk](product/Product-Vision.md) |
-| GOTALK-P01-01-REVIEWS | Log Peninjauan | [product/supporting/product-vision/Review-Log.md](product/supporting/product-vision/Review-Log.md) | 1.21.0 | Draf | P01 | [Visi Produk](product/Product-Vision.md) |
+| GOTALK-P01-01-REVIEWS | Log Peninjauan | [product/supporting/product-vision/Review-Log.md](product/supporting/product-vision/Review-Log.md) | 1.22.0 | Draf | P01 | [Visi Produk](product/Product-Vision.md) |
 | GOTALK-DOC-TEMPLATE | Template Dokumen | [templates/Document-Template.md](templates/Document-Template.md) | 0.1.0 | Draf | P01 | Tidak ada |
 | GOTALK-P01-02 | Analisis Pasar & Pesaing | [product/Market-Competitor-Analysis.md](product/Market-Competitor-Analysis.md) | 1.1.6 | Disetujui | P01 | [Visi Produk](product/Product-Vision.md); [Daftar Keputusan](product/supporting/product-vision/Decision-Register.md); [Daftar Asumsi](product/supporting/product-vision/Assumption-Register.md) |
 | GOTALK-P01-03 | Cakupan Produk MVP | [product/Product-Scope-MVP.md](product/Product-Scope-MVP.md) | 1.0.1 | Disetujui | P01 | [Visi Produk](product/Product-Vision.md); [Analisis Pasar & Pesaing](product/Market-Competitor-Analysis.md); [Daftar Keputusan](product/supporting/product-vision/Decision-Register.md); [Daftar Asumsi](product/supporting/product-vision/Assumption-Register.md) |
-| GOTALK-P01-04 | Biaya AI & Model Bisnis | [product/AI-Cost-Business-Model.md](product/AI-Cost-Business-Model.md) | 0.22.0 | Draf | P01 | [Visi Produk](product/Product-Vision.md); [Analisis Pasar & Pesaing](product/Market-Competitor-Analysis.md); [Cakupan Produk MVP](product/Product-Scope-MVP.md); [Daftar Asumsi](product/supporting/product-vision/Assumption-Register.md); [Log Peninjauan](product/supporting/product-vision/Review-Log.md) |
+| GOTALK-P01-04 | Biaya AI & Model Bisnis | [product/AI-Cost-Business-Model.md](product/AI-Cost-Business-Model.md) | 1.0.0 | Disetujui | P01 | [Visi Produk](product/Product-Vision.md); [Analisis Pasar & Pesaing](product/Market-Competitor-Analysis.md); [Cakupan Produk MVP](product/Product-Scope-MVP.md); [Daftar Asumsi](product/supporting/product-vision/Assumption-Register.md); [Log Peninjauan](product/supporting/product-vision/Review-Log.md) |
+| GOTALK-P01-05 | Daftar Risiko | [product/Risk-Register.md](product/Risk-Register.md) | 0.1.0 | Draf | P01 | P01-01 hingga P01-04 |
