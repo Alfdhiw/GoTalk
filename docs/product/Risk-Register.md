@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.7.0
+version: 0.8.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -51,6 +51,12 @@ Uji putus audio dan pertanyaan yang tidak terbaca. Pastikan status muncul, saran
 ## RISK-05 — Pemantauan biaya 1 Month Pass
 
 Selama gelombang berbayar pertama 1 Month Pass, GoTalk memeriksa biaya AI aktual dan proyeksi biaya hingga akhir masa aktif setiap hari. Jika proyeksi melampaui dana tersedia, ikuti aturan penahanan pembelian dan perpanjangan PV-R32. Disetujui melalui PV-R39.
+
+## RISK-06 — Gangguan penyedia AI
+
+Saat penyedia AI mengalami gangguan, GoTalk menampilkan status bahwa layanan AI sedang tidak tersedia dan menghentikan saran sementara. Panggilan wawancara tetap berjalan. Disetujui melalui PV-R40.
+
+Uji dengan menyimulasikan penyedia AI tidak tersedia saat sesi berjalan. Pastikan status muncul, saran dihentikan sementara, dan panggilan tetap berjalan. Penanganan kebocoran kunci API masih perlu ditinjau.
 
 ## Prioritas review
 

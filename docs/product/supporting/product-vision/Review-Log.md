@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.28.0
+version: 1.29.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -60,6 +60,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R37 | 2026-12-06 | P01-05: 0.4.0 → 0.5.0 | RISK-03 | Jika informasi kandidat belum cukup, GoTalk harus menyatakan bahwa informasi yang dibutuhkan belum tersedia. GoTalk boleh menawarkan kerangka jawaban yang diisi pengguna dengan pengalaman sendiri. Klaim tentang pengalaman kandidat harus berdasarkan fakta yang tersedia. | Perbarui Daftar Risiko | Mitigasi disetujui | Disetujui |
 | PV-R38 | 2026-12-06 | P01-05: 0.5.0 → 0.6.0 | RISK-04 | Saat audio terputus atau pertanyaan tidak terbaca dengan jelas, GoTalk menampilkan status gangguan dan menahan saran jawaban sampai pertanyaan dapat dibaca kembali. Panggilan wawancara tetap berjalan. | Perbarui Daftar Risiko | Mitigasi disetujui | Disetujui |
 | PV-R39 | 2026-12-06 | P01-05: 0.6.0 → 0.7.0 | RISK-05 | Selama gelombang berbayar pertama 1 Month Pass, GoTalk memeriksa biaya AI aktual dan proyeksi biaya hingga akhir masa aktif setiap hari. Jika proyeksi melampaui dana tersedia, ikuti aturan penahanan pembelian dan perpanjangan PV-R32. | Perbarui Daftar Risiko | Pemantauan harian disetujui | Disetujui |
+| PV-R40 | 2026-12-06 | P01-05: 0.7.0 → 0.8.0 | RISK-06 | Saat penyedia AI mengalami gangguan, GoTalk menampilkan status bahwa layanan AI sedang tidak tersedia dan menghentikan saran sementara. Panggilan wawancara tetap berjalan. | Perbarui Daftar Risiko | Penanganan gangguan penyedia disetujui | Disetujui |
 
 ## Rincian PV-R01
 
@@ -285,3 +286,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.26.0 | 2026-12-06 | Catat PV-R37. | Draf |
 | 1.27.0 | 2026-12-06 | Catat PV-R38. | Draf |
 | 1.28.0 | 2026-12-06 | Catat PV-R39. | Draf |
+| 1.29.0 | 2026-12-06 | Catat PV-R40. | Draf |
