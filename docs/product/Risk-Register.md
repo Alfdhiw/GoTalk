@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.1.0
+version: 0.2.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -19,7 +19,7 @@ Draf awal dimulai melalui PV-R33 setelah Pemilik Produk menyetujui penutupan P01
 
 | ID | Risiko | Probabilitas | Dampak | Mitigasi usulan | Kriteria evaluasi |
 |---|---|---|---|---|---|
-| RISK-01 | Asistensi dipakai tanpa izin wawancara | Sedang | Tinggi | Minta konfirmasi izin sebelum memulai dan sediakan mode latihan | Uji bahwa sesi langsung hanya dapat dimulai setelah pengguna mengonfirmasi izin |
+| RISK-01 | Asistensi dipakai tanpa izin wawancara | Sedang | Tinggi | Sebelum setiap sesi wawancara langsung, pengguna wajib mengonfirmasi bahwa asistensi AI diizinkan untuk wawancara tersebut. Tanpa konfirmasi, sesi langsung tidak dapat dimulai dan mode latihan tetap tersedia. Disetujui melalui PV-R34. | Uji konfirmasi pada setiap sesi baru, pemblokiran sesi langsung tanpa konfirmasi, dan ketersediaan mode latihan |
 | RISK-02 | Audio atau data CV diproses di luar tujuan atau masa simpan yang disetujui | Sedang | Tinggi | Batasi data yang diproses dan tetapkan alur persetujuan, retensi serta penghapusan | Petakan aliran data dan uji penghapusan beserta batas retensinya |
 | RISK-03 | Jawaban AI mengarang pengalaman kandidat | Sedang | Tinggi | Dasarkan jawaban pada fakta kandidat dan tampilkan saat konteks tidak cukup | Uji pertanyaan yang membutuhkan pengalaman yang tidak tercantum |
 | RISK-04 | Latensi, audio perangkat, akurasi transkripsi atau deteksi pertanyaan mengganggu sesi | Tinggi | Tinggi | Uji audio, transkripsi dan deteksi pada perangkat serta kondisi jaringan yang berbeda | Catat latensi per tahap, pertanyaan terlewat dan saran keliru saat pilot |
