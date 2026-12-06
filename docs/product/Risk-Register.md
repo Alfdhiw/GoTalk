@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.6.0
+version: 0.7.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -47,6 +47,10 @@ Uji dengan pertanyaan tentang pengalaman yang tidak tercantum dalam profil. GoTa
 Saat audio terputus atau pertanyaan tidak terbaca dengan jelas, GoTalk menampilkan status gangguan dan menahan saran jawaban sampai pertanyaan dapat dibaca kembali. Panggilan wawancara tetap berjalan. Disetujui melalui PV-R38.
 
 Uji putus audio dan pertanyaan yang tidak terbaca. Pastikan status muncul, saran ditahan hingga pertanyaan terbaca kembali, dan panggilan tetap berjalan.
+
+## RISK-05 — Pemantauan biaya 1 Month Pass
+
+Selama gelombang berbayar pertama 1 Month Pass, GoTalk memeriksa biaya AI aktual dan proyeksi biaya hingga akhir masa aktif setiap hari. Jika proyeksi melampaui dana tersedia, ikuti aturan penahanan pembelian dan perpanjangan PV-R32. Disetujui melalui PV-R39.
 
 ## Prioritas review
 
