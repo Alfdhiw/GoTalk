@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.2.0
+version: 0.3.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -27,6 +27,10 @@ Draf awal dimulai melalui PV-R33 setelah Pemilik Produk menyetujui penutupan P01
 | RISK-06 | Gangguan penyedia atau kebocoran kunci API menghentikan layanan atau memicu biaya tambahan | Sedang | Tinggi | Kelola kunci melalui layanan server dan siapkan prosedur pencabutan serta pemulihan | Uji pembatasan akses kunci dan simulasi gangguan penyedia |
 | RISK-07 | Pengguna enggan membayar atau memperpanjang | Sedang | Tinggi | Uji penawaran pada gelombang awal dan kumpulkan alasan pengguna | Catat pembelian pertama, perpanjangan dan alasan pengguna |
 | RISK-08 | Fitur komersial memperluas cakupan MVP sebelum pengalaman inti teruji | Sedang | Sedang | Tinjau perubahan terhadap cakupan yang disetujui dan lacak fitur lanjutan di roadmap | Cocokkan backlog MVP dengan dokumen cakupan saat review |
+
+## RISK-02 — Retensi data wawancara langsung
+
+Dalam mode wawancara langsung, audio mentah digunakan sementara untuk transkripsi dan transkrip lengkap digunakan selama sesi sebagai konteks AI. Keduanya dihapus otomatis saat sesi berakhir. Jika riwayat sesi disimpan, isinya hanya tanggal dan durasi. Ketentuan retensi penyedia transkripsi perlu diperiksa sebelum penerapan. Aturan ini disetujui melalui PV-R35. Penanganan data CV masih perlu ditinjau.
 
 ## Prioritas review
 

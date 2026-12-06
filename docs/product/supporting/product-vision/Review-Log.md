@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.23.0
+version: 1.24.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -55,6 +55,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R32 | 2026-12-06 | P01-04: 0.21.0 → 0.22.0 | Penahanan penjualan sementara | Jika proyeksi biaya gelombang berbayar pertama melampaui pendapatan penjualan pass ditambah dana pribadi awal Rp500.000, GoTalk menahan pembelian baru dan perpanjangan sementara. Akses yang sudah dibayar tetap berlaku sesuai ketentuan pass. Penjualan dan perpanjangan dapat dibuka kembali setelah penyelenggara menilai dana untuk memenuhi akses pelanggan cukup. Penjualan kepada pembeli keenam juga mengikuti PV-R27 dan PV-R28. | Perbarui COST-D04 | Akses yang sudah dibayar dipenuhi | Disetujui |
 | PV-R33 | 2026-12-06 | P01-04: 0.22.0 → 1.0.0 dan P01-05: 0.1.0 | Penutupan P01-04 dan pembukaan P01-05 | Pemilik Produk menyetujui rangkuman keputusan sebagai dasar penutupan | Tutup P01-04 dan mulai Daftar Risiko | Harga dan biaya aktual diuji saat pilot | Disetujui |
 | PV-R34 | 2026-12-06 | P01-05: 0.1.0 → 0.2.0 | RISK-01 | Sebelum setiap sesi wawancara langsung, pengguna wajib mengonfirmasi bahwa asistensi AI diizinkan untuk wawancara tersebut. Tanpa konfirmasi, sesi langsung tidak dapat dimulai dan mode latihan tetap tersedia. | Perbarui Daftar Risiko | Mitigasi disetujui | Disetujui |
+| PV-R35 | 2026-12-06 | P01-05: 0.2.0 → 0.3.0 | RISK-02 | Dalam mode wawancara langsung, audio mentah digunakan sementara untuk transkripsi dan transkrip lengkap digunakan selama sesi sebagai konteks AI. Keduanya dihapus otomatis saat sesi berakhir. Jika riwayat sesi disimpan, isinya hanya tanggal dan durasi. Ketentuan retensi penyedia transkripsi perlu diperiksa sebelum penerapan. | Perbarui Daftar Risiko | Retensi wawancara langsung disetujui | Disetujui |
 
 ## Rincian PV-R01
 
@@ -275,3 +276,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.21.0 | 2026-12-06 | Catat PV-R32. | Draf |
 | 1.22.0 | 2026-12-06 | Catat PV-R33. | Draf |
 | 1.23.0 | 2026-12-06 | Catat PV-R34. | Draf |
+| 1.24.0 | 2026-12-06 | Catat PV-R35. | Draf |
