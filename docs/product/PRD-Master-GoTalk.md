@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 0.7.0
+version: 0.8.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -77,7 +77,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 
 | PRD-09 | Aktifkan kuota gratis saat pendaftaran berhasil (PV-R49). | Akun baru langsung memiliki kuota gratis dan dapat melihat sisa sesi serta menit. |
 
-| PRD-10 | Kendalikan sesi gratis saat pemakaian mendekati anggaran (PV-R50). | Jika pemakaian aktual mendekati anggaran uji coba Rp500.000 per bulan, GoTalk boleh menahan sementara sesi gratis baru. Sesi yang sedang berjalan dapat diselesaikan dan pendaftaran umum tetap terbuka. Tahan sesi gratis baru jika biaya yang sudah terpakai ditambah perkiraan biaya tersisa untuk menyelesaikan sesi aktif dan biaya sesi yang diminta melampaui Rp500.000 pada bulan berjalan. (PV-R51) |
+| PRD-10 | Kendalikan sesi gratis saat pemakaian mendekati anggaran (PV-R50). | Jika pemakaian aktual mendekati anggaran uji coba Rp500.000 per bulan, GoTalk boleh menahan sementara sesi gratis baru. Sesi yang sedang berjalan dapat diselesaikan dan pendaftaran umum tetap terbuka. Tahan sesi gratis baru jika biaya yang sudah terpakai ditambah perkiraan biaya tersisa untuk menyelesaikan sesi aktif dan biaya sesi yang diminta melampaui Rp500.000 pada bulan berjalan. (PV-R51) GoTalk memeriksa ulang anggaran berdasarkan PV-R51 setiap kali pengguna meminta sesi gratis baru. Sesi dapat dimulai kembali pada bulan yang sama jika anggaran mencukupi dan pengguna masih memiliki kuota. Jika anggaran belum cukup, tampilkan “Sesi gratis sementara tidak tersedia” dan pertahankan kuota karena sesi belum dimulai. (PV-R52) |
 
 ## Pengukuran dan keputusan terbuka
 
@@ -94,3 +94,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | 0.5.0 | 2026-12-07 | Catat aktivasi langsung kuota gratis melalui PV-R49. |
 | 0.6.0 | 2026-12-07 | Catat penahanan sementara sesi gratis baru (PV-R50). |
 | 0.7.0 | 2026-12-07 | PV-R51 menetapkan perhitungan sebelum menerima sesi gratis baru. |
+| 0.8.0 | 2026-12-07 | PV-R52 menetapkan pembukaan kembali sesi gratis dan perlindungan kuota. |
