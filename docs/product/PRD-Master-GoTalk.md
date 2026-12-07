@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 0.15.0
+version: 0.16.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -71,6 +71,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 | PRD-04 | Batasi akses kunci utama ke layanan server yang berwenang. Token sementara dapat dipakai jika didukung penyedia (RISK-06). | Periksa akses dan uji prosedur pencabutan serta penggantian kunci sebelum pemulihan layanan terdampak. |
 | PRD-06 | Proses analisis dari konteks sementara saat menutup sesi wawancara langsung (PV-R46). | Setelah sesi berakhir, hasil analitik yang tersedia dapat ditampilkan sesuai MVP-AN06. Audio mentah dan transkrip lengkap sudah dihapus. |
 | PRD-07 | Tangani kegagalan analisis saat menutup sesi (PV-R47). | Jika analisis gagal saat sesi ditutup, GoTalk tetap menghapus audio mentah dan transkrip lengkap ketika sesi berakhir, lalu menampilkan status “Analisis tidak tersedia”. |
+| PRD-11 | Tampilkan hasil latihan yang terputus berdasarkan jawaban yang telah diterima (PV-R60). | Jika latihan ditutup otomatis karena koneksi putus selama 5 menit, GoTalk menampilkan umpan balik dari jawaban yang sudah diterima jika datanya cukup, dengan label “Latihan terputus”. Jika datanya belum cukup, tampilkan “Analisis tidak tersedia”. |
 | PRD-05 | Terapkan aturan retensi sesi dan CV (RISK-02). | Periksa penghapusan audio dan transkrip saat sesi berakhir serta penghapusan CV setelah ekstraksi berhasil. Pengguna dapat menghapus profil hasil ekstraksi. |
 
 | PRD-08 | Sediakan pendaftaran umum dengan akun pribadi (PV-R48). | Peserta dapat mendaftar tanpa undangan. Kuota dihitung per akun dan akses ke profil atau analitik akun lain ditolak. |
@@ -102,3 +103,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | 0.13.0 | 2026-12-07 | PV-R57 menetapkan penghitungan kuota latihan gratis. |
 | 0.14.0 | 2026-12-07 | PV-R58 menetapkan penyambungan ulang latihan gratis. |
 | 0.15.0 | 2026-12-07 | PV-R59 menetapkan batas penyambungan ulang latihan gratis. |
+| 0.16.0 | 2026-12-07 | PV-R60 menetapkan umpan balik dan status analisis untuk latihan yang terputus. |
