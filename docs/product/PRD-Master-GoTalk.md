@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 0.4.0
+version: 0.5.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -58,7 +58,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 
 ## Aturan penggunaan dan bisnis
 
-- Pilot gratis menggunakan pendaftaran umum. Simulasi biaya P01-04 memakai lima peserta dengan batas biaya tunai Rp500.000 per bulan. Kuota bulanan per peserta adalah satu wawancara langsung maksimal 30 menit serta maksimal dua latihan dengan total 20 menit. Tampilkan sisa sesi dan menit sebelum mulai. Saat menit habis, asistensi berhenti dan panggilan tetap berjalan.
+- Pilot gratis menggunakan pendaftaran umum. Setiap akun yang berhasil didaftarkan melalui jalur umum langsung memperoleh kuota gratis tanpa aktivasi manual atau undangan. Disetujui melalui PV-R49. Simulasi biaya P01-04 memakai lima peserta dengan batas biaya tunai Rp500.000 per bulan. Kuota bulanan per peserta adalah satu wawancara langsung maksimal 30 menit serta maksimal dua latihan dengan total 20 menit. Tampilkan sisa sesi dan menit sebelum mulai. Saat menit habis, asistensi berhenti dan panggilan tetap berjalan.
 - Harga dan ketentuan eksperimen komersial mengikuti [Biaya AI & Model Bisnis](AI-Cost-Business-Model.md), termasuk sesi satuan Rp50.000 hingga 30 menit, langganan promo Rp75.000 lalu Rp100.000, sesi tambahan Rp65.000 hingga 60 menit, dan 1 Month Pass Rp249.000 untuk 30 hari. Pembayaran dan penagihan berada di luar cakupan MVP sesuai PV-R08.
 
 ## Perilaku AI, keamanan, dan keandalan
@@ -75,6 +75,8 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 
 | PRD-08 | Sediakan pendaftaran umum dengan akun pribadi (PV-R48). | Peserta dapat mendaftar tanpa undangan. Kuota dihitung per akun dan akses ke profil atau analitik akun lain ditolak. |
 
+| PRD-09 | Aktifkan kuota gratis saat pendaftaran berhasil (PV-R49). | Akun baru langsung memiliki kuota gratis dan dapat melihat sisa sesi serta menit. |
+
 ## Pengukuran dan keputusan terbuka
 
 Ukur manfaat yang dilaporkan setelah wawancara sesuai PV-D09, kualitas dan latensi saran, pertanyaan terlewat, serta biaya aktual. Target angka, metode pengukuran, detail autentikasi, rubrik analitik, penyedia AI, dan pilihan teknis dirinci saat review. Catat keputusan baru sebelum mengubah cakupan yang disetujui.
@@ -87,3 +89,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | 0.2.0 | 2026-12-07 | PV-R46 menetapkan alur analisis dan penghapusan data wawancara langsung. |
 | 0.3.0 | 2026-12-07 | PV-R47 menetapkan penanganan kegagalan analisis saat sesi ditutup. |
 | 0.4.0 | 2026-12-07 | PV-R48 menetapkan akun pribadi dan pendaftaran umum sejak tahap awal. |
+| 0.5.0 | 2026-12-07 | Catat aktivasi langsung kuota gratis melalui PV-R49. |
