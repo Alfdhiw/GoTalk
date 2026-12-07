@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.47.0
+version: 1.48.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -79,6 +79,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R56 | 2026-12-07 | P01-06 v0.12.0 | Penyambungan ulang | Jika koneksi putus setelah asistensi wawancara gratis dimulai, pengguna dapat menyambung kembali ke sesi yang sama tanpa memakai jatah tambahan, selama 30 menit sejak asistensi pertama dimulai belum habis. Waktu tetap berjalan saat koneksi putus. | Perbarui PRD | Sesi dan batas waktu yang sama | Disetujui |
 | PV-R57 | 2026-12-07 | P01-06 v0.13.0 | Kuota latihan gratis | Jatah satu sesi latihan gratis terpakai saat latihan berhasil dimulai. Jatah menit berkurang sesuai waktu latihan aktif. Jika latihan gagal dimulai, jatah sesi dan menit tetap utuh. | Perbarui PRD | Penghitungan sesi dan menit | Disetujui |
 | PV-R58 | 2026-12-07 | P01-06 v0.14.0 | Penyambungan latihan gratis | Jika koneksi putus saat latihan gratis berlangsung, pengguna dapat menyambung kembali ke sesi yang sama tanpa memakai jatah sesi tambahan. Penghitungan menit dijeda saat koneksi putus dan diteruskan saat latihan kembali aktif. | Perbarui PRD | Hitung menit aktif | Disetujui |
+| PV-R59 | 2026-12-07 | P01-06 v0.15.0 | Batas penyambungan ulang latihan | Latihan gratis dapat disambung kembali dalam 5 menit sejak koneksi putus. Jika jangka waktu tersebut habis, sesi ditutup otomatis. Sisa menit tetap tersedia untuk latihan berikutnya selama pengguna masih memiliki jatah sesi. | Perbarui PRD | Batas 5 menit | Disetujui |
 
 ## Rincian PV-R01
 
@@ -323,3 +324,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.45.0 | 2026-12-07 | Catat PV-R56. | Draf |
 | 1.46.0 | 2026-12-07 | Catat PV-R57. | Draf |
 | 1.47.0 | 2026-12-07 | Catat PV-R58. | Draf |
+| 1.48.0 | 2026-12-07 | Catat PV-R59. | Draf |
