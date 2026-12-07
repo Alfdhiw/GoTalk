@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.56.0
+version: 1.57.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -88,6 +88,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R65 | 2026-12-07 | P01-07 v0.2.0 | Urutan pilot gratis dan uji penjualan berbayar | Pilot gratis dibuka setelah fitur wawancara, latihan, akun, kuota, dan kendali anggaran siap. Pemilik Produk menggunakan hasil pilot untuk memutuskan kapan uji penjualan berbayar dapat dimulai. | Perbarui Product Roadmap | Tinjau dasar evaluasi hasil pilot pada P01-07 | Disetujui |
 | PV-R66 | 2026-12-07 | P01-07 v0.3.0 | Evaluasi kesiapan uji penjualan berbayar | Pemilik Produk menilai kesiapan uji penjualan berbayar dari manfaat yang dirasakan peserta saat wawancara dan latihan, perbaikan dan pengujian ulang gangguan yang membuat sesi gagal, serta biaya aktual per mode yang diproyeksikan terhadap harga uji. Target angka ditetapkan setelah data pilot terkumpul. | Perbarui Product Roadmap | Kumpulkan data pilot dan gunakan hasilnya untuk meninjau kesiapan uji penjualan | Disetujui |
 | PV-R67 | 2026-12-07 | P01-07 v0.4.0 | Penempatan pilot gratis dan rilis umum | Pilot gratis dibuka setelah fitur inti M2–M4 siap dan peserta dapat memasang versi uji Windows. M5 menggunakan hasil pilot untuk menyiapkan rilis umum. | Perbarui Product Roadmap dan checklist Notion | Tinjau persetujuan roadmap P01-07 | Disetujui |
+| PV-R68 | 2026-12-07 | P01-07 v1.0.0 dan P01-08 v0.1.0 | Penutupan Product Roadmap dan pembukaan peninjauan baseline | Pemilik Produk menyetujui Product Roadmap v1.0.0 dan menutup P01-07. Checklist M3 di Notion diselaraskan dengan PV-R35 dan PV-R46. P01-08 dimulai dengan draf persetujuan perencanaan v0.1.0. | Terbitkan roadmap yang disetujui dan draf P01-Approval | Tinjau versi baseline, penyelarasan aturan, dan keputusan terbuka | Disetujui untuk P01-07 |
 
 ## Rincian PV-R01
 
@@ -341,3 +342,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.54.0 | 2026-12-07 | Catat PV-R65. | Draf |
 | 1.55.0 | 2026-12-07 | Catat PV-R66. | Draf |
 | 1.56.0 | 2026-12-07 | Catat PV-R67. | Draf |
+| 1.57.0 | 2026-12-07 | Catat PV-R68. | Draf |

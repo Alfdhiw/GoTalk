@@ -1,20 +1,22 @@
 ---
 document_id: GOTALK-P01-07
 title: Product Roadmap GoTalk
-version: 0.4.0
-status: Draf
-task_status: Dalam Proses
+version: 1.0.0
+status: Disetujui
+task_status: Selesai
+approved_at: 2026-12-07
+completed_at: 2026-12-07
 started_at: 2026-12-07
 owner: Pemilik Produk
 ---
 
 # Product Roadmap GoTalk
 
-GoTalk memprioritaskan pengalaman wawancara dan latihan di desktop Windows. Roadmap ini menerjemahkan [PRD Master v1.0.0](PRD-Master-GoTalk.md) ke urutan pengembangan dan kriteria keluar tiap fase. Kriteria keluar dan pembagian pekerjaan sedang ditinjau pada P01-07. Tanggal rilis mengikuti kesiapan setiap fase.
+GoTalk memprioritaskan pengalaman wawancara dan latihan di desktop Windows. Roadmap ini menerjemahkan [PRD Master v1.0.0](PRD-Master-GoTalk.md) ke urutan pengembangan dan kriteria keluar tiap fase. Pemilik Produk menyetujui roadmap melalui PV-R68 pada 7 Desember 2026. Tanggal rilis mengikuti kesiapan setiap fase.
 
 ## Fase dan kriteria keluar
 
-| Fase | Dependensi | Hasil dan cakupan | Kriteria keluar usulan |
+| Fase | Dependensi | Hasil dan cakupan | Kriteria keluar |
 |---|---|---|---|
 | P01 — Product Planning | — | Visi, riset pasar, cakupan, biaya, risiko, PRD Master, roadmap dan catatan persetujuan | Baseline dan risiko terbuka ditinjau pada P01-08 serta disetujui Pemilik Produk. |
 | P02 — Architecture Decision Records | P01 | ADR untuk desktop, audio, layanan AI, data, identitas, keamanan, biaya dan operasional | Pilihan dan konsekuensi teknis yang diperlukan untuk M0 terdokumentasi. |
@@ -50,10 +52,10 @@ PV-R66 menetapkan dasar evaluasi hasil pilot gratis.
 
 Pemilik Produk meninjau ketiga dasar evaluasi untuk memutuskan kesiapan uji penjualan berbayar. Target angka ditetapkan setelah data pilot terkumpul.
 
-## Penyelarasan yang perlu ditinjau
+## Penyelarasan dan tindak lanjut
 
-- Checklist pengembangan di Notion masih mencantumkan riwayat transkrip opsional pada M3. Selaraskan rincian itu dengan PV-R35 dan PV-R46 ketika roadmap disetujui. Audio dan transkrip lengkap wawancara langsung dihapus saat sesi berakhir. Riwayat dan analitik mengikuti aturan data dalam PRD Master.
-- P01-08 meninjau kelengkapan dan persetujuan baseline P01. Validasi langsung dan target berbasis data mengikuti hasil pilot sebagaimana diatur dalam [Visi Produk](Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi).
+- Checklist M3 di [Notion](https://app.notion.com/p/423fea28236f81a182e6e898b4c12d48) mengikuti PV-R35 dan PV-R46. Audio mentah dan transkrip lengkap wawancara langsung dihapus saat sesi berakhir. Riwayat dan analitik mengikuti aturan data dalam [PRD Master](PRD-Master-GoTalk.md#analitik-dan-siklus-hidup-data).
+- [P01-08](P01-Approval.md) meninjau kelengkapan dan persetujuan baseline P01. Validasi langsung dan target berbasis data mengikuti hasil pilot sebagaimana diatur dalam [Visi Produk](Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi).
 
 | Versi | Tanggal | Perubahan |
 |---|---|---|
@@ -61,3 +63,4 @@ Pemilik Produk meninjau ketiga dasar evaluasi untuk memutuskan kesiapan uji penj
 | 0.2.0 | 2026-12-07 | Catat persetujuan urutan pilot gratis dan uji penjualan berbayar melalui PV-R65. |
 | 0.3.0 | 2026-12-07 | Catat dasar evaluasi kesiapan uji penjualan berbayar melalui PV-R66. |
 | 0.4.0 | 2026-12-07 | Catat penempatan pilot gratis dan penggunaan hasilnya pada M5 melalui PV-R67. |
+| 1.0.0 | 2026-12-07 | Setujui Product Roadmap, selaraskan checklist M3 di Notion, dan tutup P01-07 melalui PV-R68. |
