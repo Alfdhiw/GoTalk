@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.10.0
+version: 0.11.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -65,6 +65,10 @@ Untuk uji coba, kunci API utama GoTalk hanya dapat diakses oleh layanan server y
 ## RISK-07 — Minat membeli dan memperpanjang
 
 Peserta yang memilih tidak membeli atau tidak memperpanjang dapat memberikan satu alasan singkat secara opsional. Gunakan jawaban untuk memahami apakah keputusan mereka dipengaruhi harga, manfaat produk, atau berakhirnya proses rekrutmen. Disetujui melalui PV-R42.
+
+## RISK-08 — Perluasan cakupan MVP
+
+Fitur komersial baru masuk backlog setelah uji coba pengalaman inti GoTalk, kecuali Pemilik Produk menyetujui perubahan cakupan MVP secara eksplisit. Disetujui melalui PV-R43.
 
 ## Prioritas review
 
