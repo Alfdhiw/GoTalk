@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 0.1.0
+version: 0.2.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -54,7 +54,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 
 - Dalam wawancara langsung, gunakan audio mentah untuk transkripsi dan transkrip lengkap sebagai konteks selama sesi. Hapus keduanya otomatis saat sesi berakhir. Riwayat penggunaan, jika disimpan, hanya berisi tanggal dan durasi. Hasil analitik mengikuti MVP-AN06. Periksa retensi penyedia sebelum penerapan.
 - Hapus file CV asli setelah informasi relevan berhasil diekstrak. Pengguna dapat meninjau, mengedit, dan menghapus profil hasil ekstraksi.
-- Perlu diputuskan bagaimana menghasilkan analisis pascasesi tanpa menyimpan transkrip lengkap melewati akhir sesi, sesuai PV-R35. Ketersediaan analisis ulang mengikuti aturan sumber data pada cakupan MVP.
+- Saat menutup sesi wawancara langsung, GoTalk menghentikan pengambilan audio dan memproses analisis dari konteks sementara yang tersedia secara sah. Audio mentah dan transkrip lengkap dihapus otomatis ketika sesi berakhir. Pengguna hanya dapat melihat hasil analitik setelah sesi, sesuai MVP-AN06. Disetujui melalui PV-R46. Ketersediaan analisis ulang mengikuti aturan sumber data pada cakupan MVP.
 
 ## Aturan penggunaan dan bisnis
 
@@ -69,6 +69,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 | PRD-02 | Dasarkan klaim pada fakta kandidat (RISK-03). Saat informasi kurang, nyatakan keterbatasannya dan tawarkan kerangka bila berguna. | Pertanyaan tentang pengalaman yang tidak tercantum tidak menghasilkan klaim baru. |
 | PRD-03 | Tampilkan gangguan audio, pertanyaan tidak jelas, atau layanan AI tidak tersedia (RISK-04 dan RISK-06). | Dalam simulasi gangguan, tahan saran tanpa menutup panggilan. Saran dapat dilanjutkan setelah pertanyaan kembali terbaca dan layanan tersedia. |
 | PRD-04 | Batasi akses kunci utama ke layanan server yang berwenang. Token sementara dapat dipakai jika didukung penyedia (RISK-06). | Periksa akses dan uji prosedur pencabutan serta penggantian kunci sebelum pemulihan layanan terdampak. |
+| PRD-06 | Proses analisis dari konteks sementara saat menutup sesi wawancara langsung (PV-R46). | Setelah sesi berakhir, hasil analitik yang tersedia dapat ditampilkan sesuai MVP-AN06. Audio mentah dan transkrip lengkap sudah dihapus. |
 | PRD-05 | Terapkan aturan retensi sesi dan CV (RISK-02). | Periksa penghapusan audio dan transkrip saat sesi berakhir serta penghapusan CV setelah ekstraksi berhasil. Pengguna dapat menghapus profil hasil ekstraksi. |
 
 ## Pengukuran dan keputusan terbuka
@@ -80,3 +81,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | Versi | Tanggal | Perubahan |
 |---|---|---|
 | 0.1.0 | 2026-12-07 | Draf awal melalui PV-R45. |
+| 0.2.0 | 2026-12-07 | PV-R46 menetapkan alur analisis dan penghapusan data wawancara langsung. |

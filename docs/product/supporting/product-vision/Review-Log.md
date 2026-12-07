@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.34.0
+version: 1.35.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -66,6 +66,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R43 | 2026-12-07 | P01-05: 0.10.0 → 0.11.0 | RISK-08 | Fitur komersial baru masuk backlog setelah uji coba pengalaman inti GoTalk, kecuali Pemilik Produk menyetujui perubahan cakupan MVP secara eksplisit. | Perbarui Daftar Risiko | Mitigasi disetujui | Disetujui |
 | PV-R44 | 2026-12-07 | P01-05: 0.11.0 → 0.12.0 | Penanggung jawab | Pemilik Produk menjadi penanggung jawab awal RISK-01 hingga RISK-08 selama uji coba GoTalk, termasuk pemantauan dan tindak lanjut. | Perbarui Daftar Risiko | Penanggung jawab ditetapkan | Disetujui |
 | PV-R45 | 2026-12-07 | P01-05: 0.12.0 → 1.0.0 dan P01-06: 0.1.0 | Persetujuan Daftar Risiko | Pemilik Produk menyetujui Daftar Risiko dan menutup P01-05. P01-06 dimulai dengan draf PRD Master GoTalk v0.1.0. | Buka PRD Master | Validasi mitigasi saat implementasi dan uji coba | Disetujui |
+| PV-R46 | 2026-12-07 | P01-06: 0.1.0 → 0.2.0 | Analisis saat penutupan sesi | Saat menutup sesi wawancara langsung, GoTalk menghentikan pengambilan audio dan memproses analisis dari konteks sementara yang tersedia secara sah. Audio mentah dan transkrip lengkap dihapus otomatis ketika sesi berakhir. Pengguna hanya dapat melihat hasil analitik setelah sesi, sesuai MVP-AN06. | Perbarui PRD Master | Analisis dan retensi disetujui | Disetujui |
 
 ## Rincian PV-R01
 
@@ -297,3 +298,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.32.0 | 2026-12-07 | Catat PV-R43. | Draf |
 | 1.33.0 | 2026-12-07 | Catat PV-R44. | Draf |
 | 1.34.0 | 2026-12-07 | Catat PV-R45. | Draf |
+| 1.35.0 | 2026-12-07 | Catat PV-R46. | Draf |
