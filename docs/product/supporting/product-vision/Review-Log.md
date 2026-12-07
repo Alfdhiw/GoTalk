@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.50.0
+version: 1.51.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -82,6 +82,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R59 | 2026-12-07 | P01-06 v0.15.0 | Batas penyambungan ulang latihan | Latihan gratis dapat disambung kembali dalam 5 menit sejak koneksi putus. Jika jangka waktu tersebut habis, sesi ditutup otomatis. Sisa menit tetap tersedia untuk latihan berikutnya selama pengguna masih memiliki jatah sesi. | Perbarui PRD | Batas 5 menit | Disetujui |
 | PV-R60 | 2026-12-07 | P01-06 v0.16.0 | Umpan balik latihan terputus | Jika latihan ditutup otomatis karena koneksi putus selama 5 menit, GoTalk menampilkan umpan balik dari jawaban yang sudah diterima jika datanya cukup, dengan label “Latihan terputus”. Jika datanya belum cukup, tampilkan “Analisis tidak tersedia”. | Perbarui PRD | Umpan balik bersyarat | Disetujui |
 | PV-R61 | 2026-12-07 | P01-06 v0.17.0 | Pendaftaran dan autentikasi | Pengguna mendaftar dan masuk dengan email dan kata sandi. GoTalk mengirim tautan verifikasi ke email yang didaftarkan. Pendaftaran selesai saat verifikasi email berhasil dan kuota gratis langsung aktif. | Perbarui PRD | Metode pendaftaran dan masuk ditetapkan | Disetujui |
+| PV-R62 | 2026-12-07 | P01-06 v0.18.0 | Lupa Kata Sandi | Fitur Lupa Kata Sandi tersedia sejak uji coba. Pengguna dapat membuat kata sandi baru melalui tautan yang dikirim ke email terverifikasi miliknya. | Perbarui PRD | Pemulihan kata sandi tersedia sejak uji coba | Disetujui |
 
 ## Rincian PV-R01
 
@@ -329,3 +330,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.48.0 | 2026-12-07 | Catat PV-R59. | Draf |
 | 1.49.0 | 2026-12-07 | Catat PV-R60. | Draf |
 | 1.50.0 | 2026-12-07 | Catat PV-R61. | Draf |
+| 1.51.0 | 2026-12-07 | Catat PV-R62. | Draf |
