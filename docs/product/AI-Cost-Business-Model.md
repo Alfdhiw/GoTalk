@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-04
 title: Biaya AI & Model Bisnis — GoTalk
-version: 1.0.0
+version: 1.1.0
 status: Disetujui
 task_status: Selesai
 completed_at: 2026-12-06
@@ -9,14 +9,15 @@ started_at: 2026-12-04
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
 created_at: 2026-12-04
-updated_at: 2026-12-06
+updated_at: 2026-12-07
 language: id
-approved_at: 2026-12-06
+approved_at: 2026-12-07
 approved_by: Pemilik Produk
 dependencies:
   - Product-Vision.md
   - Market-Competitor-Analysis.md
   - Product-Scope-MVP.md
+  - PRD-Master-GoTalk.md
   - supporting/product-vision/Assumption-Register.md
   - supporting/product-vision/Review-Log.md
 ---
@@ -25,7 +26,7 @@ dependencies:
 
 ## 1. Tujuan dan status
 
-P01-04 dimulai atas instruksi Pemilik Produk pada 4 Desember 2026, dicatat sebagai PV-R11 di [Log Peninjauan](supporting/product-vision/Review-Log.md). Pemilik Produk menyetujui dokumen v1.0.0 dan menutup P01-04 melalui PV-R33 pada 6 Desember 2026. Harga dan biaya aktual tetap diuji saat pilot. P01-05 dimulai dengan [Daftar Risiko](Risk-Register.md). Melalui PV-R12, Pemilik Produk memilih pendanaan oleh penyelenggara, batas gabungan sesi dan menit, prioritas langganan bulanan, serta menerima asumsi pemakaian dasar untuk perencanaan. Melalui PV-R13, Pemilik Produk menetapkan **10 pengguna awal per bulan**. PV-R14 menambahkan contoh domain, email, OCR, biaya kartu/kurs, tenaga kerja, dan keamanan. PV-R15 mengganti skala PV-R13. Penyelenggara GoTalk menanggung biaya uji coba terbatas dengan skala perencanaan 5 pengguna undangan per bulan. PV-R16 menetapkan batas kas bulanan pada COST-D02.
+P01-04 ditutup melalui PV-R33 pada 6 Desember 2026 dengan persetujuan versi 1.0.0. Versi 1.1.0 menyelaraskan aturan pilot dari COST-D02 dan COST-D03 dengan [PRD Master](PRD-Master-GoTalk.md#aturan-penggunaan-dan-bisnis) melalui PV-R69. Penyelenggara GoTalk menanggung biaya pilot dengan anggaran tunai Rp500.000 per bulan. Lima pengguna aktif per bulan menjadi skenario simulasi biaya. Harga dan biaya aktual dievaluasi setelah aplikasi tersedia sesuai urutan di [Product Roadmap](Product-Roadmap.md). Riwayat keputusan tersedia di [Log Peninjauan](supporting/product-vision/Review-Log.md).
 
 Acuan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Market-Competitor-Analysis.md), [Cakupan MVP yang disetujui](Product-Scope-MVP.md), serta [Daftar Asumsi](supporting/product-vision/Assumption-Register.md). Seluruh 16 hipotesis awal tetap belum divalidasi. Riset langsung dan pengujian kemauan membayar dilakukan setelah aplikasi tersedia; kelengkapan rencana dan persetujuan Pemilik Produk tetap diperlukan pada tahap perencanaan.
 
@@ -88,7 +89,7 @@ Pengali pecahan menyatakan **rata-rata populasi**; bukan setengah PDF untuk seti
 
 ### 5.1 Bahan membahas anggaran AI bulanan
 
-Sebagai titik awal, kalikan jumlah pengguna yang aktif dalam sebulan dengan biaya contoh dasar USD 0,8588 per pengguna. Angka berikut hanya mencakup komponen AI pada bagian 4, menggunakan asumsi setiap pengguna memiliki pola tersebut; belum mencakup seluruh biaya layanan, variasi pemakaian, pajak, kurs, atau cadangan. Pemilik Produk menetapkan 5 pengguna undangan per bulan melalui PV-R15; jumlah lain hanya ilustrasi.
+Sebagai titik awal, kalikan jumlah pengguna yang aktif dalam sebulan dengan biaya contoh dasar USD 0,8588 per pengguna. Angka berikut hanya mencakup komponen AI pada bagian 4, menggunakan asumsi setiap pengguna memiliki pola tersebut; belum mencakup seluruh biaya layanan, variasi pemakaian, pajak, kurs, atau cadangan. Skenario utama menggunakan lima pengguna aktif per bulan sesuai PV-R69. Jumlah lain menunjukkan dampak asumsi volume terhadap biaya AI.
 
 | Pengguna aktif per bulan (contoh) | Perhitungan | Biaya AI sebagian per bulan |
 |---:|---:|---:|
@@ -158,9 +159,9 @@ Nilai dibulatkan dua desimal pada setiap baris. Dengan kurs **ilustratif** USD 1
 - Asumsi pajak 11% tetap mengikuti batas penjelasan bagian 5.2 dan tidak memastikan seluruh tagihan dipungut dengan tarif atau mekanisme yang sama. Dana cadangan 20%, kurs Rp16.000/USD, biaya kartu 3%, nilai waktu 4 jam, dan Rp50.000/jam adalah **asumsi yang belum disetujui**. Variasi kurs, biaya kartu aktual, jumlah pengguna/sesi, pemakaian, pajak, dan biaya lain dapat mengubah hasil.
 - Biaya yang belum dicakup antara lain pembangunan awal, database terkelola, Cloud Storage OCR, email transaksi, layanan audit keamanan, jaringan di atas kuota, dukungan, biaya tetap transaksi dan pajak jasa tenaga kerja. Biaya pemrosesan suara dan OCR tidak otomatis sama dengan kebutuhan penyimpanan audio atau CV permanen.
 
-### 5.4 Simulasi PV-R15 — 5 pengguna undangan per bulan (PV-R15)
+### 5.4 Simulasi biaya untuk lima pengguna aktif per bulan
 
-Pada pola dasar bagian 4, volume bulanan menjadi 150 menit asistensi, 100 menit latihan, 5 analisis, dan 5 PDF. Perhitungan memakai tarif ilustratif bagian 5.2–5.3, dibulatkan per baris dalam USD. Biaya tetap dipertahankan untuk kedua skenario.
+Jika lima pengguna aktif memakai pola dasar bagian 4 pada bulan yang sama, volume ilustratifnya adalah 150 menit asistensi, 100 menit latihan, 5 analisis, dan 5 PDF. Perhitungan memakai tarif ilustratif bagian 5.2–5.3, dibulatkan per baris dalam USD. Biaya tetap dipertahankan untuk kedua skenario.
 
 | Komponen per bulan | Keamanan gratis (USD) | Keamanan Pro (USD) |
 |---|---:|---:|
@@ -176,11 +177,13 @@ Pada pola dasar bagian 4, volume bulanan menjadi 150 menit asistensi, 100 menit 
 | Cadangan 20% setelah biaya kartu | 3,50 | 9,21 |
 | **Total layanan dan cadangan** | **20,98** | **55,27** |
 
-Pada kurs ilustratif Rp16.000/USD, total masing-masing **Rp335.680** dan **Rp884.320** per bulan. Nilai waktu ilustratif Rp200.000 dihitung terpisah. Domain dan email diratakan per bulan meski ditagih tahunan. Asumsi biaya, pilihan layanan, dan nominal anggaran menunggu keputusan Pemilik Produk.
+Pada kurs ilustratif Rp16.000/USD, total masing-masing **Rp335.680** dan **Rp884.320** per bulan. Nilai waktu ilustratif Rp200.000 dihitung terpisah. Domain dan email diratakan per bulan meski ditagih tahunan. Tarif dan pilihan layanan pada simulasi tetap bersifat ilustratif. Batas kas uji coba tercantum pada bagian 5.5.
 
 ### 5.5 Anggaran tunai uji coba (PV-R16)
 
-Penyelenggara menetapkan batas pengeluaran tunai Rp500.000 per bulan untuk uji coba terbatas dengan 5 pengguna undangan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian.
+Penyelenggara menetapkan batas pengeluaran tunai pilot gratis Rp500.000 per bulan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian.
+
+Pada setiap permintaan sesi gratis baru, jumlahkan biaya yang sudah terpakai, perkiraan biaya tersisa untuk menyelesaikan sesi aktif, dan perkiraan biaya sesi yang diminta. Jika totalnya melampaui Rp500.000 pada bulan berjalan, tunda sesi baru dan tampilkan “Sesi gratis sementara tidak tersedia”. Pendaftaran umum tetap terbuka, sesi aktif dapat diselesaikan, dan kuota yang belum dipakai tetap tersedia. Sesi dapat dimulai ketika pemeriksaan ulang menunjukkan anggaran mencukupi dan pengguna masih memiliki kuota. Lihat PRD-10 dan PV-R50–PV-R52.
 
 Dengan asumsi ilustratif bagian 5.4 untuk opsi keamanan gratis, biaya email tambahan USD 0 dan domain USD 11,81 per tahun, kebutuhan rata-rata sekitar Rp314.000 per bulan termasuk cadangan. Pada bulan pembelian domain, perkiraan arus kas keluar sekitar Rp459.000 sebelum cadangan, menyisakan sekitar Rp41.000. Kurs, cadangan, harga domain, dan pilihan penyedia tetap asumsi simulasi.
 
@@ -221,19 +224,19 @@ Pembayaran, checkout, dan penagihan ditunda dari MVP sesuai PV-R08. Perbandingan
 | ID | Pertanyaan | Keputusan atau hal yang masih perlu dibahas | Status |
 |---|---|---|---|
 | COST-D01 | Bagaimana membiayai penggunaan sebelum pembayaran tersedia? | Pemilik Produk bertanggung jawab sebagai penyelenggara untuk biaya penggunaan awal sesuai batas COST-D02 | Disetujui — 2026-12-04, PV-R12 |
-| COST-D02 | Berapa batas pengeluaran tunai bulanan untuk uji coba? | Penyelenggara menetapkan batas pengeluaran tunai Rp500.000 per bulan untuk uji coba terbatas dengan 5 pengguna undangan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian. | Disetujui — 2026-12-05, PV-R16 |
-| COST-D03 | Bagaimana membatasi pemakaian saat uji coba? | Kuota tiap peserta dihitung terpisah per mode per bulan: 1 sesi asistensi wawancara berizin maksimal 30 menit dan hingga 2 sesi latihan dengan total 20 menit yang dapat dibagi fleksibel. GoTalk menampilkan sisa sesi dan menit sebelum mulai. Saat menit habis, bantuan AI untuk mode tersebut berhenti dan panggilan wawancara tetap berjalan. Setelah batas sesi atau menit tercapai, sesi baru pada mode tersebut tersedia kembali pada awal periode bulanan berikutnya. Wawancara yang selesai setelah 15 menit tetap menghabiskan satu sesi. | Disetujui — 2026-12-05, PV-R17 |
+| COST-D02 | Berapa batas pengeluaran tunai bulanan untuk uji coba? | Penyelenggara menetapkan batas pengeluaran tunai pilot gratis Rp500.000 per bulan. Seluruh pekerjaan ditangani sendiri dengan biaya tenaga kerja tunai Rp0. GoTalk direncanakan menggunakan domain sendiri dan email yang sudah dimiliki. Pembayaran domain tahunan diperhitungkan penuh pada bulan pembelian. Lima pengguna aktif per bulan digunakan pada simulasi. Pemeriksaan sesi baru mengikuti PRD-10 dan bagian 5.5. | Disetujui melalui PV-R16 dan diselaraskan melalui PV-R69. Kendali sesi mengikuti PV-R50–PV-R52. |
+| COST-D03 | Bagaimana membatasi pemakaian saat uji coba? | Pilot memakai pendaftaran umum. Setelah email terverifikasi, akun memperoleh satu jatah wawancara langsung berizin maksimal 30 menit dan hingga dua latihan dengan total 20 menit. Kuota diberikan sekali dan berlaku sampai habis. Pengguna dapat melihat sisa sesi dan menit. Jatah sesi terpakai saat asistensi atau latihan berhasil dimulai. Saat batas menit wawancara tercapai, asistensi berhenti dan panggilan tetap berjalan. Penghitungan menit dan penyambungan ulang mengikuti PRD-09. | Disetujui melalui PV-R17 dan diselaraskan melalui PV-R69. Ketentuan akun dan kuota mengikuti PV-R48, PV-R49, PV-R53–PV-R59, dan PV-R61. |
 | COST-D04 | Model dan harga apa yang akan diuji? | Setelah uji coba gratis, harga yang disetujui untuk diuji adalah Rp50.000 sekali bayar untuk satu sesi asistensi wawancara berizin hingga 30 menit. Kemauan membayar belum tervalidasi. Langganan bulanan tetap menjadi prioritas pengujian. Paket bulanan mencakup 2 sesi wawancara berizin hingga 60 menit per sesi dan 4 sesi latihan dengan total 80 menit. Batas mingguan kuota bawaan adalah 2 sesi per mode, dihitung terpisah. Pelanggan dapat membeli 1 sesi wawancara tambahan hingga 60 menit seharga Rp65.000 dan langsung menggunakannya pada minggu yang sama meski kedua sesi wawancara bawaan sudah terpakai. Setelah uji coba gratis, pengguna bebas membeli satu sesi wawancara hingga 30 menit seharga Rp50.000 (satu kali pembelian per akun) atau langsung berlangganan. Promo Rp75.000 berlaku sekali per akun pada bulan pertama langganan, termasuk bagi pengguna yang sebelumnya membeli sesi Rp50.000. Jika dilanjutkan, harga normal mulai bulan kedua adalah Rp100.000 per bulan. | Prioritas bulanan: PV-R12. Harga uji per sesi: PV-R18. Kuota dan sesi tambahan: PV-R19. Harga langganan dan promo: PV-R20. 1 Month Pass: PV-R21, harga uji Rp249.000 per 30 hari melalui PV-R22. Masa aktif mengikuti PV-R23. Maksimal 5 pembeli pada penjualan awal (PV-R24). Sesi berjalan mengikuti PV-R25. Pembelian ulang mengikuti PV-R26. Pembukaan penjualan setelah lima pembeli mengikuti PV-R27 dan PV-R28. Target gelombang kedua mengikuti PV-R29. Batas dana tambahan mengikuti PV-R30 dan PV-R31. Penahanan penjualan mengikuti PV-R32. |
 | COST-D05 | Berapa gambaran pemakaian untuk menghitung anggaran? | Asumsi 30 menit asistensi, 20 menit latihan, satu analisis dan satu PDF per pengguna/bulan sesuai sebagai dasar contoh; bukan kuota maupun bukti pemakaian aktual | Asumsi dasar disetujui — 2026-12-04, PV-R12 |
 
-Keputusan dapat direvisi atau ditolak per ID. Penyedia AI, fitur suara latihan, rubrik, dan metode penyimpanan belum dipilih. Lima pengguna undangan per bulan adalah skala awal perencanaan, bukan kuota final. PV-R33 mencatat persetujuan perencanaan dan penutupan P01-04.
+Keputusan dapat direvisi atau ditolak per ID. Penyedia AI, fitur suara latihan, rubrik, dan metode penyimpanan belum dipilih. PV-R33 mencatat persetujuan dan penutupan P01-04. PV-R69 mencatat penyelarasan aturan pilot dengan PRD Master saat P01-08.
 
 ## 8. Risiko dan tindak lanjut
 
 | Risiko | Dampak dan tindak lanjut yang perlu direncanakan |
 |---|---|
-| Sesi panjang atau pemakaian melebihi asumsi | Bandingkan volume aktual dengan biaya per mode dan tentukan batas anggaran serta pengalaman pengguna saat batas tercapai |
-| Biaya yang belum masuk simulasi | Lengkapi estimasi infrastruktur, penyimpanan jangka panjang, suara, OCR, pajak, kurs, dan operasional sebelum menetapkan pendanaan |
+| Sesi panjang atau pemakaian melebihi asumsi | Bandingkan volume aktual dengan biaya per mode dan jalankan pemeriksaan anggaran sebelum sesi gratis baru sesuai PRD-10 |
+| Biaya yang belum masuk simulasi | Lengkapi estimasi infrastruktur, penyimpanan jangka panjang, suara, OCR, pajak, kurs, dan operasional sebelum pengadaan |
 | Data analitik bertambah sampai dihapus | Perkirakan penyimpanan, cadangan, akses dan penghapusan sesuai retensi yang telah disetujui; jangan menyamakan retensi jawaban dengan analitik |
 | Mutu atau keterlambatan layanan | Uji bahasa, ketepatan, latensi, kegagalan, dan harga dengan skenario sah setelah implementasi tersedia |
 | Model bisnis dan kebutuhan pengguna belum terbukti | Lakukan riset setelah aplikasi tersedia sesuai rencana P01-02; bedakan minat dan transaksi aktual, lalu tinjau ulang harga serta asumsi |
@@ -245,8 +248,8 @@ Masukan P01-05: risiko biaya, kualitas, privasi, retensi, dan ketergantungan pen
 
 - [x] Cakupan biaya MVP, sumber resmi, rumus, asumsi contoh, dan biaya yang belum diketahui dicatat.
 - [x] Model bisnis alternatif dan keputusan terbuka disajikan untuk peninjauan.
-- [ ] Pemilik Produk meninjau dan memberikan keputusan atas pertanyaan yang relevan.
-- [ ] Hasil akhir P01-04 disetujui dan penutupan task diotorisasi Pemilik Produk.
+- [x] Pemilik Produk meninjau dan memberikan keputusan atas pertanyaan yang relevan.
+- [x] Pemilik Produk menyetujui P01-04 dan menutup tugas melalui PV-R33. Penyelarasan aturan pilot disetujui melalui PV-R69.
 
 ## 10. Riwayat perubahan
 
@@ -275,3 +278,4 @@ Masukan P01-05: risiko biaya, kualitas, privasi, retensi, dan ketergantungan pen
 | 0.21.0 | 2026-12-06 | PV-R31 memperjelas bahwa batas dana tambahan dapat ditinjau ulang. | Draf |
 | 0.22.0 | 2026-12-06 | PV-R32 menetapkan penahanan pembelian saat proyeksi biaya melampaui dana tersedia. | Draf |
 | 1.0.0 | 2026-12-06 | Tutup P01-04 melalui PV-R33 dan mulai P01-05. | Disetujui |
+| 1.1.0 | 2026-12-07 | Selaraskan skenario biaya, pendaftaran umum, kuota gratis, dan kendali anggaran pilot dengan PRD Master melalui PV-R69. | Disetujui |

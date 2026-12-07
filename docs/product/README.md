@@ -7,11 +7,11 @@ Direktori ini memuat dokumentasi perencanaan produk GoTalk pada fase P01. Alur d
 1. **P01-01 — Visi Produk** — **Selesai** pada 3 Desember 2026; [Visi Produk](Product-Vision.md) v1.3.3 tetap Disetujui
 2. **P01-02 — Analisis Pasar & Pesaing** — **Selesai** pada 3 Desember 2026; [dokumen riset](Market-Competitor-Analysis.md) v1.1.6 Disetujui
 3. **P01-03 — Cakupan Produk MVP** — **Selesai** pada 4 Desember 2026; [dokumen cakupan](Product-Scope-MVP.md) v1.0.1 Disetujui
-4. **P01-04 — Biaya AI & Model Bisnis** — **Selesai** melalui PV-R33. [Dokumen v1.0.0](AI-Cost-Business-Model.md) disetujui.
+4. **P01-04 — Biaya AI & Model Bisnis** — **Selesai** melalui PV-R33. [Versi 1.1.0](AI-Cost-Business-Model.md) disetujui melalui PV-R69.
 5. **P01-05 — Daftar Risiko** — **Selesai**. [Versi 1.0.0](Risk-Register.md) disetujui melalui PV-R45.
 6. **P01-06 — PRD Induk GoTalk** — **Selesai**. [Versi 1.0.0](PRD-Master-GoTalk.md) disetujui melalui PV-R64.
 7. **P01-07 — Roadmap Produk** — **Selesai** melalui PV-R68. [Versi 1.0.0](Product-Roadmap.md) disetujui.
-8. **P01-08 — Persetujuan Perencanaan Produk** — **Dalam Proses**. [Draf v0.1.0](P01-Approval.md).
+8. **P01-08 — Persetujuan Perencanaan Produk** — **Dalam Proses**. [Draf v0.2.0](P01-Approval.md).
 
 P01-01/P01-02 tetap Selesai berdasarkan PV-R03/PV-R04 pada 3 Desember 2026 dalam [Log Peninjauan](supporting/product-vision/Review-Log.md). Seluruh [Cakupan Produk MVP](Product-Scope-MVP.md) Disetujui dan P01-03 Selesai melalui PV-R10. P01-04 dimulai melalui PV-R11. Cakupan PV-R07/PV-R08 dan sepuluh aturan analitik PV-R09 tidak berubah. Arah PV-D01–PV-D10, definisi PV-D09, serta urutan validasi PV-R05 tetap berlaku; skala/bobot dan rincian teknis yang belum dipilih tetap menjadi tindak lanjut PRD/ADR. Penutupan dokumentasi tidak memvalidasi hipotesis atau menjadi persetujuan implementasi/rilis.
 
