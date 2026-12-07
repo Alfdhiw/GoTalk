@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-07
 title: Product Roadmap GoTalk
-version: 0.2.0
+version: 0.3.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -35,8 +35,18 @@ Pilot gratis dibuka setelah fitur wawancara, latihan, akun, kuota, dan kendali a
 
 1. Selesaikan persetujuan P01, lalu uji kelayakan teknis pada M0. Gunakan hasil pengukuran untuk mematangkan desain dan rencana implementasi.
 2. Bangun alur wawancara dan latihan serta analitiknya. Sebelum pilot gratis dibuka, siapkan pendaftaran umum, verifikasi email, pemulihan kata sandi, pemisahan akses akun, kuota satu kali, pemeriksaan anggaran bulanan, dan distribusi build yang dapat dipakai peserta.
-3. Buka pilot gratis dan lakukan riset langsung setelah aplikasi tersedia. Pantau manfaat wawancara, respons penilaian, kualitas saran, gangguan, serta biaya aktual. Gunakan temuan sebagai dasar penetapan target dan kesiapan uji komersial.
+3. Buka pilot gratis dan lakukan riset langsung setelah aplikasi tersedia. Pantau respons penilaian, kualitas saran, gangguan, dan biaya aktual. Tinjau ketiga dasar evaluasi kesiapan penjualan di bawah.
 4. Uji penawaran berbayar setelah pengalaman inti diuji, dengan aturan evaluasi gelombang awal 1 Month Pass dan penahanan penjualan dari [Biaya AI & Model Bisnis](AI-Cost-Business-Model.md). Pembayaran dan penagihan masuk pekerjaan komersialisasi sesuai PV-R08. Perubahan cakupan MVP mengikuti PV-R43.
+
+## Evaluasi kesiapan uji penjualan berbayar
+
+PV-R66 menetapkan dasar evaluasi hasil pilot gratis.
+
+- **Manfaat bagi pengguna** diukur dari apakah peserta merasa terbantu saat wawancara dan latihan.
+- **Keandalan aplikasi** ditinjau dari perbaikan dan hasil pengujian ulang gangguan yang membuat sesi gagal.
+- **Biaya aktual** dihitung per sesi wawancara dan latihan, lalu diproyeksikan terhadap harga uji yang disepakati.
+
+Pemilik Produk meninjau ketiga dasar evaluasi untuk memutuskan kesiapan uji penjualan berbayar. Target angka ditetapkan setelah data pilot terkumpul.
 
 ## Penyelarasan yang perlu ditinjau
 
@@ -47,3 +57,4 @@ Pilot gratis dibuka setelah fitur wawancara, latihan, akun, kuota, dan kendali a
 |---|---|---|
 | 0.1.0 | 2026-12-07 | Draf awal fase, dependensi, prioritas, dan kriteria keluar melalui PV-R64. |
 | 0.2.0 | 2026-12-07 | Catat persetujuan urutan pilot gratis dan uji penjualan berbayar melalui PV-R65. |
+| 0.3.0 | 2026-12-07 | Catat dasar evaluasi kesiapan uji penjualan berbayar melalui PV-R66. |
