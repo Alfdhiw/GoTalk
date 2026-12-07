@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.36.0
+version: 1.37.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -68,6 +68,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R45 | 2026-12-07 | P01-05: 0.12.0 → 1.0.0 dan P01-06: 0.1.0 | Persetujuan Daftar Risiko | Pemilik Produk menyetujui Daftar Risiko dan menutup P01-05. P01-06 dimulai dengan draf PRD Master GoTalk v0.1.0. | Buka PRD Master | Validasi mitigasi saat implementasi dan uji coba | Disetujui |
 | PV-R46 | 2026-12-07 | P01-06: 0.1.0 → 0.2.0 | Analisis saat penutupan sesi | Saat menutup sesi wawancara langsung, GoTalk menghentikan pengambilan audio dan memproses analisis dari konteks sementara yang tersedia secara sah. Audio mentah dan transkrip lengkap dihapus otomatis ketika sesi berakhir. Pengguna hanya dapat melihat hasil analitik setelah sesi, sesuai MVP-AN06. | Perbarui PRD Master | Analisis dan retensi disetujui | Disetujui |
 | PV-R47 | 2026-12-07 | P01-06: 0.2.0 → 0.3.0 | Kegagalan analisis | Jika analisis gagal saat sesi ditutup, GoTalk tetap menghapus audio mentah dan transkrip lengkap ketika sesi berakhir, lalu menampilkan status “Analisis tidak tersedia”. | Perbarui PRD Master | Penanganan kegagalan disetujui | Disetujui |
+| PV-R48 | 2026-12-07 | P01-06: 0.3.0 → 0.4.0 | Akses tahap awal | Sejak tahap awal, setiap peserta wajib memiliki akun GoTalk sendiri dan dapat mendaftar melalui jalur umum tanpa undangan. Kuota berlaku per akun dan peserta hanya dapat mengakses profil serta hasil analitik miliknya. | Perbarui PRD Master | Pendaftaran umum disetujui | Disetujui |
 
 ## Rincian PV-R01
 
@@ -301,3 +302,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.34.0 | 2026-12-07 | Catat PV-R45. | Draf |
 | 1.35.0 | 2026-12-07 | Catat PV-R46. | Draf |
 | 1.36.0 | 2026-12-07 | Catat PV-R47. | Draf |
+| 1.37.0 | 2026-12-07 | Catat PV-R48. | Draf |
