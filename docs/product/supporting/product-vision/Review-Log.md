@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.38.0
+version: 1.39.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -70,6 +70,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R47 | 2026-12-07 | P01-06: 0.2.0 → 0.3.0 | Kegagalan analisis | Jika analisis gagal saat sesi ditutup, GoTalk tetap menghapus audio mentah dan transkrip lengkap ketika sesi berakhir, lalu menampilkan status “Analisis tidak tersedia”. | Perbarui PRD Master | Penanganan kegagalan disetujui | Disetujui |
 | PV-R48 | 2026-12-07 | P01-06: 0.3.0 → 0.4.0 | Akses tahap awal | Sejak tahap awal, setiap peserta wajib memiliki akun GoTalk sendiri dan dapat mendaftar melalui jalur umum tanpa undangan. Kuota berlaku per akun dan peserta hanya dapat mengakses profil serta hasil analitik miliknya. | Perbarui PRD Master | Pendaftaran umum disetujui | Disetujui |
 | PV-R49 | 2026-12-07 | P01-06: 0.4.0 → 0.5.0 | Aktivasi kuota gratis | Setiap akun yang berhasil didaftarkan melalui jalur umum langsung memperoleh kuota gratis tanpa aktivasi manual atau undangan. | Perbarui PRD Master | Aktivasi langsung | Disetujui |
+| PV-R50 | 2026-12-07 | P01-06 v0.6.0 | Kendali anggaran | Jika pemakaian aktual mendekati anggaran uji coba Rp500.000 per bulan, GoTalk boleh menahan sementara sesi gratis baru. Sesi yang sedang berjalan dapat diselesaikan dan pendaftaran umum tetap terbuka. | Perbarui PRD | Penahanan sesi baru | Disetujui |
 
 ## Rincian PV-R01
 
@@ -305,3 +306,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.36.0 | 2026-12-07 | Catat PV-R47. | Draf |
 | 1.37.0 | 2026-12-07 | Catat PV-R48. | Draf |
 | 1.38.0 | 2026-12-07 | Catat PV-R49. | Draf |
+| 1.39.0 | 2026-12-07 | Catat PV-R50. | Draf |
