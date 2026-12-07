@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 0.17.0
+version: 0.18.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -77,10 +77,11 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 | PRD-09 | Aktifkan kuota gratis saat pendaftaran berhasil (PV-R49 dan PV-R61). | Setelah verifikasi email berhasil, akun baru langsung memiliki kuota gratis dan dapat melihat sisa sesi serta menit. Pergantian bulan tidak menambah kuota gratis (PV-R53). Sisa kuota gratis berlaku sampai habis tanpa tanggal kedaluwarsa. Pemeriksaan anggaran bulanan tetap berlaku saat pengguna meminta sesi baru. (PV-R54) Jatah satu sesi wawancara gratis terpakai saat GoTalk berhasil memulai asistensi. Jika koneksi gagal sebelum asistensi dimulai, jatah tetap utuh. Setelah asistensi dimulai, sesi tetap terhitung meskipun pengguna mengakhirinya sebelum batas 30 menit. (PV-R55) Jika koneksi putus setelah asistensi wawancara gratis dimulai, pengguna dapat menyambung kembali ke sesi yang sama tanpa memakai jatah tambahan, selama 30 menit sejak asistensi pertama dimulai belum habis. Waktu tetap berjalan saat koneksi putus. (PV-R56) Jatah satu sesi latihan gratis terpakai saat latihan berhasil dimulai. Jatah menit berkurang sesuai waktu latihan aktif. Jika latihan gagal dimulai, jatah sesi dan menit tetap utuh. (PV-R57) Jika koneksi putus saat latihan gratis berlangsung, pengguna dapat menyambung kembali ke sesi yang sama tanpa memakai jatah sesi tambahan. Penghitungan menit dijeda saat koneksi putus dan diteruskan saat latihan kembali aktif. (PV-R58) Latihan gratis dapat disambung kembali dalam 5 menit sejak koneksi putus. Jika jangka waktu tersebut habis, sesi ditutup otomatis. Sisa menit tetap tersedia untuk latihan berikutnya selama pengguna masih memiliki jatah sesi. (PV-R59) |
 | PRD-10 | Kendalikan sesi gratis saat pemakaian mendekati anggaran (PV-R50). | Jika pemakaian aktual mendekati anggaran uji coba Rp500.000 per bulan, GoTalk boleh menahan sementara sesi gratis baru. Sesi yang sedang berjalan dapat diselesaikan dan pendaftaran umum tetap terbuka. Tahan sesi gratis baru jika biaya yang sudah terpakai ditambah perkiraan biaya tersisa untuk menyelesaikan sesi aktif dan biaya sesi yang diminta melampaui Rp500.000 pada bulan berjalan. (PV-R51) GoTalk memeriksa ulang anggaran berdasarkan PV-R51 setiap kali pengguna meminta sesi gratis baru. Sesi dapat dimulai kembali pada bulan yang sama jika anggaran mencukupi dan pengguna masih memiliki kuota. Jika anggaran belum cukup, tampilkan “Sesi gratis sementara tidak tersedia” dan pertahankan kuota karena sesi belum dimulai. (PV-R52) |
 | PRD-12 | Dukung pendaftaran dan masuk dengan email dan kata sandi serta verifikasi melalui tautan email (PV-R61). | Setelah mendaftar, pengguna menerima tautan verifikasi. Verifikasi yang berhasil menyelesaikan pendaftaran dan memicu aktivasi satu kali kuota gratis. Setelah verifikasi, pengguna dapat masuk dengan email dan kata sandinya. |
+| PRD-13 | Fitur Lupa Kata Sandi tersedia sejak uji coba. Pengguna dapat membuat kata sandi baru melalui tautan yang dikirim ke email terverifikasi miliknya. (PV-R62) | Pemilik akun yang lupa kata sandinya dapat meminta tautan melalui email terverifikasi, menetapkan kata sandi baru, dan masuk dengan kata sandi baru. |
 
 ## Pengukuran dan keputusan terbuka
 
-Ukur manfaat yang dilaporkan setelah wawancara sesuai PV-D09, kualitas dan latensi saran, pertanyaan terlewat, serta biaya aktual. Target angka, metode pengukuran, pemulihan akun, rubrik analitik, penyedia AI, dan pilihan teknis dirinci saat review. Catat keputusan baru sebelum mengubah cakupan yang disetujui.
+Ukur manfaat yang dilaporkan setelah wawancara sesuai PV-D09, kualitas dan latensi saran, pertanyaan terlewat, serta biaya aktual. Target angka, metode pengukuran, rubrik analitik, penyedia AI, dan pilihan teknis dirinci saat review. Catat keputusan baru sebelum mengubah cakupan yang disetujui.
 
 Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Market-Competitor-Analysis.md), [Daftar Risiko](Risk-Register.md), dan [Log Peninjauan](supporting/product-vision/Review-Log.md).
 
@@ -103,3 +104,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | 0.15.0 | 2026-12-07 | PV-R59 menetapkan batas penyambungan ulang latihan gratis. |
 | 0.16.0 | 2026-12-07 | PV-R60 menetapkan umpan balik dan status analisis untuk latihan yang terputus. |
 | 0.17.0 | 2026-12-07 | PV-R61 menetapkan email dan kata sandi serta verifikasi melalui tautan. |
+| 0.18.0 | 2026-12-07 | PV-R62 menetapkan fitur Lupa Kata Sandi melalui email terverifikasi. |
