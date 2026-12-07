@@ -1,0 +1,47 @@
+---
+document_id: GOTALK-P01-07
+title: Product Roadmap GoTalk
+version: 0.1.0
+status: Draf
+task_status: Dalam Proses
+started_at: 2026-12-07
+owner: Pemilik Produk
+---
+
+# Product Roadmap GoTalk
+
+GoTalk memprioritaskan pengalaman wawancara dan latihan di desktop Windows. Roadmap ini menerjemahkan [PRD Master v1.0.0](PRD-Master-GoTalk.md) ke urutan pengembangan dan kriteria keluar tiap fase. Urutan dan pembagian pekerjaan di bawah ini merupakan draf untuk persetujuan P01-07. Tanggal rilis mengikuti kesiapan setiap fase.
+
+## Fase dan kriteria keluar
+
+| Fase | Dependensi | Hasil dan cakupan | Kriteria keluar usulan |
+|---|---|---|---|
+| P01 — Product Planning | — | Visi, riset pasar, cakupan, biaya, risiko, PRD Master, roadmap dan catatan persetujuan | Baseline dan risiko terbuka ditinjau pada P01-08 serta disetujui Pemilik Produk. |
+| P02 — Architecture Decision Records | P01 | ADR untuk desktop, audio, layanan AI, data, identitas, keamanan, biaya dan operasional | Pilihan dan konsekuensi teknis yang diperlukan untuk M0 terdokumentasi. |
+| P03 — UX Awal & PRD Modul Inti | P01, P02 | Alur dan wireframe inti, spesifikasi modul wawancara dan akun, serta rencana uji | Alur mulai hingga akhir sesi, izin, aksesibilitas, status gagal dan sumber acuan kebutuhan dapat ditelusuri. |
+| P04 — Repository & Engineering Governance | P02, P03 | Aturan pengerjaan, pemeriksaan kualitas, CI, pengelolaan rahasia, dan dokumen M0 | Pemeriksaan proyek dan matriks pengujian M0 siap digunakan. |
+| M0 — Technical Proof of Concept | P01–P04 | Prototipe audio → transkripsi → pertanyaan → saran dari fakta kandidat | Hasil uji kualitas, latensi, biaya, kondisi gagal, dan retensi tercatat. Tetapkan batas penerimaan teknis dari bukti sebelum M1. |
+| P05 — Finalisasi UI/UX | M0 | Prototipe dan spesifikasi UI desktop yang sesuai kemampuan teknis | Tampilan wawancara, latihan, izin, gangguan dan kontrol sesi dapat diuji dari desain. |
+| M1 — Desktop Application Core | M0, P05 | Build Windows, navigasi, pengaturan audio, pengelolaan sesi dan penanganan koneksi | Alur dasar desktop stabil pada perangkat dan kondisi uji yang dipilih. |
+| M2 — AI Interview Copilot | M1 | Profil dan CV, persiapan, wawancara langsung berizin, Jawaban Hibrida dan penilaian manfaat | Alur wawancara lulus uji dari konfirmasi izin sampai akhir sesi, termasuk batas penggunaan dan penghapusan audio serta transkrip lengkap. |
+| M3 — Interview Practice & Analytics | M2 | Latihan AI, umpan balik, rubrik, dan analitik yang memisahkan sesi latihan dari wawancara langsung | Uji latihan, penyambungan ulang, analisis, penghapusan, dan akses data milik sendiri. Penjelasan skor tersedia untuk hasil yang memenuhi syarat. |
+| M4 — Cloud Backend & Monetization | M2 untuk integrasi awal, M3 untuk pilot lengkap | Akun, email verifikasi dan pemulihan, kredensial penyedia, kuota, anggaran, statistik pilot, dan kesiapan transaksi | Layanan inti pilot dapat digunakan dengan pendaftaran umum dan pembatasan anggaran. Pembukaan penjualan mengikuti hasil validasi dan aturan bisnis. |
+| M5 — Production & Distribution | M1–M4 | Distribusi Windows, dukungan, keamanan, monitoring dan pemulihan rilis | Distribusi, privasi, dukungan dan pemulihan siap. Temuan pilot yang menghalangi rilis ditangani. |
+| M6 — Advanced Development | M5, validasi pasar | Evaluasi usulan platform tambahan, perluasan AI, dan opsi bisnis lanjutan dalam backlog | Prioritas ditetapkan berdasarkan bukti penggunaan, kebutuhan dan biaya. |
+
+## Prioritas dan urutan uji coba
+
+1. Selesaikan persetujuan P01, lalu uji kelayakan teknis pada M0. Gunakan hasil pengukuran untuk mematangkan desain dan rencana implementasi.
+2. Bangun alur wawancara dan latihan serta analitiknya. Sebelum pilot gratis dibuka, siapkan pendaftaran umum, verifikasi email, pemulihan kata sandi, pemisahan akses akun, kuota satu kali, pemeriksaan anggaran bulanan, dan distribusi build yang dapat dipakai peserta.
+3. Buka pilot gratis dan lakukan riset langsung setelah aplikasi tersedia. Pantau manfaat wawancara, respons penilaian, kualitas saran, gangguan, serta biaya aktual. Gunakan temuan sebagai dasar penetapan target dan kesiapan uji komersial.
+4. Uji penawaran berbayar setelah pengalaman inti diuji, dengan aturan evaluasi gelombang awal 1 Month Pass dan penahanan penjualan dari [Biaya AI & Model Bisnis](AI-Cost-Business-Model.md). Pembayaran dan penagihan masuk pekerjaan komersialisasi sesuai PV-R08. Perubahan cakupan MVP mengikuti PV-R43.
+
+## Penyelarasan yang perlu ditinjau
+
+- Draf mengusulkan kemampuan akun, kuota, anggaran, statistik, dan distribusi minimum tersedia sebelum pilot gratis. Integrasi pembayaran dan perluasan distribusi diprioritaskan sesuai hasil uji.
+- Checklist pengembangan di Notion masih mencantumkan riwayat transkrip opsional pada M3. Selaraskan rincian itu dengan PV-R35 dan PV-R46 ketika roadmap disetujui. Audio dan transkrip lengkap wawancara langsung dihapus saat sesi berakhir. Riwayat dan analitik mengikuti aturan data dalam PRD Master.
+- P01-08 meninjau kelengkapan dan persetujuan baseline P01. Validasi langsung dan target berbasis data mengikuti hasil pilot sebagaimana diatur dalam [Visi Produk](Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi).
+
+| Versi | Tanggal | Perubahan |
+|---|---|---|
+| 0.1.0 | 2026-12-07 | Draf awal fase, dependensi, prioritas, dan kriteria keluar melalui PV-R64. |

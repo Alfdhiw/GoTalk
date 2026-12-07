@@ -1,16 +1,18 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 0.19.0
-status: Draf
-task_status: Dalam Proses
+version: 1.0.0
+status: Disetujui
+task_status: Selesai
+approved_at: 2026-12-07
+completed_at: 2026-12-07
 started_at: 2026-12-07
 owner: Pemilik Produk
 ---
 
 # PRD Master GoTalk
 
-GoTalk adalah aplikasi desktop Windows untuk persiapan, latihan, dan asistensi wawancara kerja dengan AI ketika diizinkan. Target riset langsung awal adalah lulusan baru perguruan tinggi di Indonesia yang belum pernah mengikuti wawancara kerja. Peserta mengelola fakta profil dan menjalankan sesi. Pemilik Produk mengoordinasikan pilot, biaya, dan tindak lanjut risiko. Sejak tahap awal, setiap peserta wajib memiliki akun GoTalk sendiri dan dapat mendaftar melalui jalur umum tanpa undangan. Kuota berlaku per akun dan peserta hanya dapat mengakses profil serta hasil analitik miliknya. Disetujui melalui PV-R48. Pengguna mendaftar dan masuk dengan email dan kata sandi. GoTalk mengirim tautan verifikasi ke email yang didaftarkan. Pendaftaran selesai saat verifikasi email berhasil dan kuota gratis langsung aktif. Metode ini tercatat pada PV-R61. Hak akses peran lain dibahas saat review.
+GoTalk adalah aplikasi desktop Windows untuk persiapan, latihan, dan asistensi wawancara kerja dengan AI ketika diizinkan. Target riset langsung awal adalah lulusan baru perguruan tinggi di Indonesia yang belum pernah mengikuti wawancara kerja. Peserta mengelola fakta profil dan menjalankan sesi. Pemilik Produk mengoordinasikan pilot, biaya, dan tindak lanjut risiko. Sejak tahap awal, setiap peserta wajib memiliki akun GoTalk sendiri dan dapat mendaftar melalui jalur umum tanpa undangan. Kuota berlaku per akun dan peserta hanya dapat mengakses profil serta hasil analitik miliknya. Disetujui melalui PV-R48. Pengguna mendaftar dan masuk dengan email dan kata sandi. GoTalk mengirim tautan verifikasi ke email yang didaftarkan. Pendaftaran selesai saat verifikasi email berhasil dan kuota gratis langsung aktif. Metode ini tercatat pada PV-R61. Akses pengelola pilot terbatas pada statistik penggunaan, biaya, dan gangguan. Profil dan hasil analitik pribadi hanya dapat diakses oleh pemilik akun (PV-R64).
 
 ## Alur pengguna
 
@@ -29,7 +31,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 | MVP-F05 | Pemahaman pertanyaan dan konteks jawaban sesi | Pertanyaan serta jawaban kandidat yang diperlukan untuk analisis berasal dari data sesi yang tersedia secara sah dan dapat ditinjau. Sumber serta cara memperolehnya ditentukan dalam PRD/ADR; tidak berarti menyimpan audio mentah secara bawaan. Ketidakpastian ditampilkan; saran AI bukan bukti jawaban yang benar-benar diucapkan | MVP-D04; PV-D02, PV-D05; PV-A01, PV-A04 |
 | MVP-F06 | Saran yang didasarkan pada fakta | Saran memakai fakta kandidat yang telah dikonfirmasi dan konteks pekerjaan. Jika fakta tidak cukup atau relevansi meragukan, tampilkan keterbatasan, bukan pengalaman, angka pencapaian, atau kualifikasi rekaan | PV-D01, PV-D02; PP-02, PP-03, PP-09; PV-A06, PV-A07 |
 | MVP-F07 | Jawaban Hibrida yang mudah dibaca | Jawaban ringkas menjadi tampilan utama; jawaban panjang tersedia hanya ketika pengguna membutuhkan. Rincian tidak menutupi kontrol sesi atau menjadi respons lisan otomatis. Pada wawancara langsung, tampilkan maksimal tiga poin inti secara default dan sediakan tombol **Lihat detail** untuk penjelasan yang lebih lengkap (PV-R63) | MVP-D02; PV-D07; PP-04; PV-A09, PV-A15 |
-| MVP-F08 | Akhir sesi dan penilaian manfaat | Setelah wawancara berakhir, tawarkan penilaian manfaat satu kali per sesi. Kaitkan pengguna, sesi, dan penilaiannya secara konsisten agar pengguna unik mingguan tidak dihitung ganda. Belum menilai berbeda dari tidak terbantu; tidak ada penilaian awal bulan atau ukuran kelulusan. Mekanisme identitas dan periode respons dirinci dalam PRD | PV-D09; PV-A08, PV-A16 |
+| MVP-F08 | Akhir sesi dan penilaian manfaat | Setelah wawancara berakhir, tawarkan penilaian manfaat satu kali per sesi. Kaitkan pengguna, sesi, dan penilaiannya secara konsisten agar pengguna unik mingguan tidak dihitung ganda. Belum menilai berbeda dari tidak terbantu; tidak ada penilaian awal bulan atau ukuran kelulusan. Tampilkan pertanyaan “Apakah GoTalk membantumu dalam wawancara ini?” dengan pilihan **Ya**, **Tidak**, dan **Lewati**. **Lewati** berarti belum menilai. Hanya jawaban **Ya** berkontribusi pada jumlah pengguna unik yang terbantu per minggu (PV-R64). | PV-D09; PV-A08, PV-A16 |
 | MVP-F09 | Kendali dan minimisasi data | Jelaskan data yang diproses dan hindari penyimpanan audio mentah secara bawaan. Data analitik mengikuti empat kelompok data pada MVP-AN06, disimpan sampai pengguna menghapus, dengan penghapusan per sesi atau seluruh riwayat. Kebijakan profil, PDF, transkrip, data jawaban, dan penilaian manfaat tidak otomatis mengikuti retensi analitik; dirinci dalam PRD | MVP-D06, MVP-AN06–MVP-AN08; PP-01, PP-05, PP-06; PV-A13, PV-A14 |
 | MVP-F10 | Kegagalan yang jelas dan batas penggunaan | Koneksi/layanan gagal atau batas penggunaan tercapai ditampilkan secara jelas; jangan menyajikan saran lama sebagai jawaban baru. Kontrol berhenti tetap berfungsi. Jenis batas dan angkanya menunggu P01-04; tidak ada janji penggunaan tanpa batas | PP-07, PP-08, PP-09; PV-D10; PV-A09 |
 | MVP-F11 | Unggah CV PDF sebagai pelengkap | Hanya format PDF masuk cakupan unggah; hasil baca ditinjau sebelum menjadi fakta profil. Kegagalan, hasil kosong, atau konflik dengan profil tidak menyebabkan pengarang data atau penimpaan tanpa konfirmasi. Pengisian profil tetap dapat digunakan tanpa unggahan. Batas ukuran/halaman serta penanganan PDF hasil pindai atau terlindungi belum ditetapkan; DOCX tidak termasuk | MVP-D03; PP-02, PP-03, PP-06; PV-A06, PV-A07 |
@@ -43,7 +45,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 |---|---|---|---|
 | MVP-AN01 | Sumber dan tampilan | Latihan dan wawancara nyata masuk analitik dengan tampilan yang dipisahkan; keduanya tidak digabung sebagai satu jenis sesi | Disetujui |
 | MVP-AN02 | Aspek penilaian | Relevansi terhadap pertanyaan, struktur jawaban, dan kejelasan penjelasan. Indikator lain tidak otomatis ditambahkan | Disetujui |
-| MVP-AN03 | Bentuk hasil | Skor angka disertai penjelasan; skala angka, bobot antaraspek, agregasi, dan rubrik rinci belum dipilih | Disetujui |
+| MVP-AN03 | Bentuk hasil | Skor angka disertai penjelasan; skala dan bobot dirinci di PRD modul analitik. Agregasi dan rubrik rinci dibahas di modul tersebut (PV-R64) | Disetujui |
 | MVP-AN04 | Kelompok pembanding | Gabungan jenis/kategori pertanyaan, posisi pekerjaan, dan bahasa yang sama, dengan latihan/nyata tetap dipisahkan sesuai MVP-AN01 | Disetujui |
 | MVP-AN05 | Rentang tampilan | Per sesi; ringkasan mingguan, bulanan, atau rentang bebas tidak otomatis menjadi cakupan tambahan | Disetujui |
 | MVP-AN06 | Data analitik yang disimpan | Cukup tanggal, jenis sesi, konteks pekerjaan, dan hasil analisis. Ini bukan persetujuan menyimpan teks pertanyaan, jawaban lengkap, atau audio mentah sebagai riwayat analitik | Disetujui |
@@ -79,10 +81,13 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 | PRD-12 | Dukung pendaftaran dan masuk dengan email dan kata sandi serta verifikasi melalui tautan email (PV-R61). | Setelah mendaftar, pengguna menerima tautan verifikasi. Verifikasi yang berhasil menyelesaikan pendaftaran dan memicu aktivasi satu kali kuota gratis. Setelah verifikasi, pengguna dapat masuk dengan email dan kata sandinya. |
 | PRD-13 | Fitur Lupa Kata Sandi tersedia sejak uji coba. Pengguna dapat membuat kata sandi baru melalui tautan yang dikirim ke email terverifikasi miliknya. (PV-R62) | Pemilik akun yang lupa kata sandinya dapat meminta tautan melalui email terverifikasi, menetapkan kata sandi baru, dan masuk dengan kata sandi baru. |
 | PRD-14 | Saat wawancara langsung, saran GoTalk menampilkan maksimal tiga poin inti secara default. Tombol **Lihat detail** membuka penjelasan yang lebih lengkap. (PV-R63, MVP-F07) | Setiap saran menampilkan maksimal tiga poin inti pada tampilan awal. Penjelasan terbuka saat pengguna memilih **Lihat detail**, dengan kontrol sesi tetap dapat dijangkau. |
+| PRD-15 | Tanyakan manfaat satu kali setelah sesi wawancara langsung yang berizin selesai (MVP-F08, PV-D09, PV-R64). | **Ya** memenuhi kondisi penilaian manfaat untuk pengguna unik mingguan. Beberapa jawaban **Ya** dari akun yang sama pada minggu yang sama dihitung satu kali. **Tidak** disimpan sebagai penilaian negatif dan **Lewati** sebagai belum menilai. |
+| PRD-16 | Nilai relevansi, struktur, dan kejelasan jawaban (MVP-AN02, MVP-AN03, PV-R64). | Hasil yang tersedia mencakup skor dan penjelasan untuk ketiga aspek. Skala dan bobot ditetapkan di modul analitik. |
+| PRD-17 | Batasi akses pengelola pilot pada statistik penggunaan, biaya, dan gangguan (PV-R64). | Pengelola dapat melihat statistik pilot. Akses profil dan hasil analitik pribadi hanya diberikan kepada pemilik akun. |
 
 ## Pengukuran dan keputusan terbuka
 
-Ukur manfaat yang dilaporkan setelah wawancara sesuai PV-D09, kualitas dan latensi saran, pertanyaan terlewat, serta biaya aktual. Target angka, metode pengukuran, rubrik analitik, penyedia AI, dan pilihan teknis dirinci saat review. Catat keputusan baru sebelum mengubah cakupan yang disetujui.
+Ukur manfaat yang dilaporkan setelah wawancara sesuai PV-D09, kualitas dan latensi saran, pertanyaan terlewat, serta biaya aktual. Tetapkan target angka setelah bukti uji coba tersedia sesuai PV-D10. Rinci metode pengukuran, rubrik analitik, penyedia AI, dan pilihan teknis pada dokumen modul atau ADR yang sesuai. Catat keputusan baru sebelum mengubah cakupan yang disetujui.
 
 Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Market-Competitor-Analysis.md), [Daftar Risiko](Risk-Register.md), dan [Log Peninjauan](supporting/product-vision/Review-Log.md).
 
@@ -107,3 +112,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | 0.17.0 | 2026-12-07 | PV-R61 menetapkan email dan kata sandi serta verifikasi melalui tautan. |
 | 0.18.0 | 2026-12-07 | PV-R62 menetapkan fitur Lupa Kata Sandi melalui email terverifikasi. |
 | 0.19.0 | 2026-12-07 | PV-R63 menetapkan tampilan ringkas saran dan akses ke detail. |
+| 1.0.0 | 2026-12-07 | PV-R64 menetapkan penilaian manfaat, arah rubrik, dan batas akses pengelola pilot serta menutup P01-06. |

@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.52.0
+version: 1.53.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -84,6 +84,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R61 | 2026-12-07 | P01-06 v0.17.0 | Pendaftaran dan autentikasi | Pengguna mendaftar dan masuk dengan email dan kata sandi. GoTalk mengirim tautan verifikasi ke email yang didaftarkan. Pendaftaran selesai saat verifikasi email berhasil dan kuota gratis langsung aktif. | Perbarui PRD | Metode pendaftaran dan masuk ditetapkan | Disetujui |
 | PV-R62 | 2026-12-07 | P01-06 v0.18.0 | Lupa Kata Sandi | Fitur Lupa Kata Sandi tersedia sejak uji coba. Pengguna dapat membuat kata sandi baru melalui tautan yang dikirim ke email terverifikasi miliknya. | Perbarui PRD | Pemulihan kata sandi tersedia sejak uji coba | Disetujui |
 | PV-R63 | 2026-12-07 | P01-06 v0.19.0 | Tampilan Jawaban Hibrida | Saat wawancara langsung, saran GoTalk menampilkan maksimal tiga poin inti secara default. Tombol **Lihat detail** membuka penjelasan yang lebih lengkap. | Perbarui PRD | Maksimal tiga poin inti dan detail sesuai permintaan | Disetujui |
+| PV-R64 | 2026-12-07 | P01-06 v1.0.0 dan P01-07 v0.1.0 | Penutupan PRD Master dan pembukaan Product Roadmap | Pemilik Produk menyetujui format Ya, Tidak, atau Lewati untuk penilaian manfaat setelah wawancara. Rubrik mempertahankan relevansi, struktur, dan kejelasan, dengan skala dan bobot dirinci di modul analitik. Akses pengelola pilot terbatas pada statistik penggunaan, biaya, dan gangguan. Profil dan hasil analitik pribadi hanya dapat diakses oleh pemilik akun. P01-06 ditutup dan P01-07 dimulai. | Perbarui PRD dan susun draf roadmap | Rinci skala dan bobot pada modul analitik | Disetujui |
 
 ## Rincian PV-R01
 
@@ -333,3 +334,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.50.0 | 2026-12-07 | Catat PV-R61. | Draf |
 | 1.51.0 | 2026-12-07 | Catat PV-R62. | Draf |
 | 1.52.0 | 2026-12-07 | Catat PV-R63. | Draf |
+| 1.53.0 | 2026-12-07 | Catat PV-R64. | Draf |

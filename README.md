@@ -3,12 +3,12 @@
 GoTalk adalah Copilot Wawancara & Karier AI yang berada pada fase perencanaan produk.
 
 - **Fase saat ini:** P01 — Perencanaan Produk
-- **Task aktif:** [P01-06 — PRD Master GoTalk](docs/product/PRD-Master-GoTalk.md), Dalam Proses
-- **Task terakhir selesai:** P01-05 — Daftar Risiko, Selesai pada 7 Desember 2026
-- **Task berikutnya:** P01-07 — Product Roadmap, Direncanakan
+- **Task aktif:** [P01-07 — Product Roadmap](docs/product/Product-Roadmap.md), Dalam Proses
+- **Task terakhir selesai:** P01-06 — PRD Master GoTalk, Selesai pada 7 Desember 2026
+- **Task berikutnya:** P01-08 — Persetujuan Perencanaan Produk, Direncanakan
 - **Roadmap:** [Master Development Roadmap](https://app.notion.com/p/423fea28236f81a182e6e898b4c12d48)
 - **Dokumentasi:** [Indeks Dokumentasi](docs/INDEX.md)
-- **Status proyek:** Fase perencanaan berlanjut — P01-01, P01-02, dan P01-03 Selesai; P01-04 Selesai; P01-05 Selesai; P01-06 Dalam Proses
+- **Status proyek:** P01-01 hingga P01-06 Selesai, P01-07 Dalam Proses
 
 P01-01 telah ditutup atas instruksi Pemilik Produk melalui PV-R03 di [Log Peninjauan](docs/product/supporting/product-vision/Review-Log.md). [Visi Produk v1.3.3](docs/product/Product-Vision.md) tetap Disetujui; arah PV-D01–PV-D10 mengikuti persetujuan PV-R01 dan PV-R02, dengan penjabaran PV-D07 pada MVP-D02 melalui PV-R07. PV-D09 mengukur manfaat GoTalk setelah wawancara selesai, tanpa memasukkan hasil wawancara.
 
