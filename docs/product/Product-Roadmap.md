@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-07
 title: Product Roadmap GoTalk
-version: 0.1.0
+version: 0.2.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -10,7 +10,7 @@ owner: Pemilik Produk
 
 # Product Roadmap GoTalk
 
-GoTalk memprioritaskan pengalaman wawancara dan latihan di desktop Windows. Roadmap ini menerjemahkan [PRD Master v1.0.0](PRD-Master-GoTalk.md) ke urutan pengembangan dan kriteria keluar tiap fase. Urutan dan pembagian pekerjaan di bawah ini merupakan draf untuk persetujuan P01-07. Tanggal rilis mengikuti kesiapan setiap fase.
+GoTalk memprioritaskan pengalaman wawancara dan latihan di desktop Windows. Roadmap ini menerjemahkan [PRD Master v1.0.0](PRD-Master-GoTalk.md) ke urutan pengembangan dan kriteria keluar tiap fase. Kriteria keluar dan pembagian pekerjaan sedang ditinjau pada P01-07. Tanggal rilis mengikuti kesiapan setiap fase.
 
 ## Fase dan kriteria keluar
 
@@ -31,6 +31,8 @@ GoTalk memprioritaskan pengalaman wawancara dan latihan di desktop Windows. Road
 
 ## Prioritas dan urutan uji coba
 
+Pilot gratis dibuka setelah fitur wawancara, latihan, akun, kuota, dan kendali anggaran siap. Pemilik Produk menggunakan hasil pilot untuk memutuskan kapan uji penjualan berbayar dapat dimulai. Keputusan ini disetujui melalui PV-R65.
+
 1. Selesaikan persetujuan P01, lalu uji kelayakan teknis pada M0. Gunakan hasil pengukuran untuk mematangkan desain dan rencana implementasi.
 2. Bangun alur wawancara dan latihan serta analitiknya. Sebelum pilot gratis dibuka, siapkan pendaftaran umum, verifikasi email, pemulihan kata sandi, pemisahan akses akun, kuota satu kali, pemeriksaan anggaran bulanan, dan distribusi build yang dapat dipakai peserta.
 3. Buka pilot gratis dan lakukan riset langsung setelah aplikasi tersedia. Pantau manfaat wawancara, respons penilaian, kualitas saran, gangguan, serta biaya aktual. Gunakan temuan sebagai dasar penetapan target dan kesiapan uji komersial.
@@ -38,10 +40,10 @@ GoTalk memprioritaskan pengalaman wawancara dan latihan di desktop Windows. Road
 
 ## Penyelarasan yang perlu ditinjau
 
-- Draf mengusulkan kemampuan akun, kuota, anggaran, statistik, dan distribusi minimum tersedia sebelum pilot gratis. Integrasi pembayaran dan perluasan distribusi diprioritaskan sesuai hasil uji.
 - Checklist pengembangan di Notion masih mencantumkan riwayat transkrip opsional pada M3. Selaraskan rincian itu dengan PV-R35 dan PV-R46 ketika roadmap disetujui. Audio dan transkrip lengkap wawancara langsung dihapus saat sesi berakhir. Riwayat dan analitik mengikuti aturan data dalam PRD Master.
 - P01-08 meninjau kelengkapan dan persetujuan baseline P01. Validasi langsung dan target berbasis data mengikuti hasil pilot sebagaimana diatur dalam [Visi Produk](Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi).
 
 | Versi | Tanggal | Perubahan |
 |---|---|---|
 | 0.1.0 | 2026-12-07 | Draf awal fase, dependensi, prioritas, dan kriteria keluar melalui PV-R64. |
+| 0.2.0 | 2026-12-07 | Catat persetujuan urutan pilot gratis dan uji penjualan berbayar melalui PV-R65. |
