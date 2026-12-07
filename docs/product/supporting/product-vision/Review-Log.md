@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.40.0
+version: 1.41.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -72,6 +72,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R49 | 2026-12-07 | P01-06: 0.4.0 → 0.5.0 | Aktivasi kuota gratis | Setiap akun yang berhasil didaftarkan melalui jalur umum langsung memperoleh kuota gratis tanpa aktivasi manual atau undangan. | Perbarui PRD Master | Aktivasi langsung | Disetujui |
 | PV-R50 | 2026-12-07 | P01-06 v0.6.0 | Kendali anggaran | Jika pemakaian aktual mendekati anggaran uji coba Rp500.000 per bulan, GoTalk boleh menahan sementara sesi gratis baru. Sesi yang sedang berjalan dapat diselesaikan dan pendaftaran umum tetap terbuka. | Perbarui PRD | Penahanan sesi baru | Disetujui |
 | PV-R51 | 2026-12-07 | P01-06 v0.7.0 | Pemeriksaan anggaran | Tahan sesi gratis baru jika biaya yang sudah terpakai ditambah perkiraan biaya tersisa untuk menyelesaikan sesi aktif dan biaya sesi yang diminta melampaui Rp500.000 pada bulan berjalan. | Perbarui PRD | Ambang sesi gratis | Disetujui |
+| PV-R52 | 2026-12-07 | P01-06 v0.8.0 | Pembukaan kembali sesi gratis | GoTalk memeriksa ulang anggaran berdasarkan PV-R51 setiap kali pengguna meminta sesi gratis baru. Sesi dapat dimulai kembali pada bulan yang sama jika anggaran mencukupi dan pengguna masih memiliki kuota. Jika anggaran belum cukup, tampilkan “Sesi gratis sementara tidak tersedia” dan pertahankan kuota karena sesi belum dimulai. | Perbarui PRD | Pemulihan saat anggaran cukup | Disetujui |
 
 ## Rincian PV-R01
 
@@ -309,3 +310,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.38.0 | 2026-12-07 | Catat PV-R49. | Draf |
 | 1.39.0 | 2026-12-07 | Catat PV-R50. | Draf |
 | 1.40.0 | 2026-12-07 | Catat PV-R51. | Draf |
+| 1.41.0 | 2026-12-07 | Catat PV-R52. | Draf |
