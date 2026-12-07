@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-07
 title: Product Roadmap GoTalk
-version: 0.3.0
+version: 0.4.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -25,8 +25,8 @@ GoTalk memprioritaskan pengalaman wawancara dan latihan di desktop Windows. Road
 | M1 — Desktop Application Core | M0, P05 | Build Windows, navigasi, pengaturan audio, pengelolaan sesi dan penanganan koneksi | Alur dasar desktop stabil pada perangkat dan kondisi uji yang dipilih. |
 | M2 — AI Interview Copilot | M1 | Profil dan CV, persiapan, wawancara langsung berizin, Jawaban Hibrida dan penilaian manfaat | Alur wawancara lulus uji dari konfirmasi izin sampai akhir sesi, termasuk batas penggunaan dan penghapusan audio serta transkrip lengkap. |
 | M3 — Interview Practice & Analytics | M2 | Latihan AI, umpan balik, rubrik, dan analitik yang memisahkan sesi latihan dari wawancara langsung | Uji latihan, penyambungan ulang, analisis, penghapusan, dan akses data milik sendiri. Penjelasan skor tersedia untuk hasil yang memenuhi syarat. |
-| M4 — Cloud Backend & Monetization | M2 untuk integrasi awal, M3 untuk pilot lengkap | Akun, email verifikasi dan pemulihan, kredensial penyedia, kuota, anggaran, statistik pilot, dan kesiapan transaksi | Layanan inti pilot dapat digunakan dengan pendaftaran umum dan pembatasan anggaran. Pembukaan penjualan mengikuti hasil validasi dan aturan bisnis. |
-| M5 — Production & Distribution | M1–M4 | Distribusi Windows, dukungan, keamanan, monitoring dan pemulihan rilis | Distribusi, privasi, dukungan dan pemulihan siap. Temuan pilot yang menghalangi rilis ditangani. |
+| M4 — Cloud Backend & Monetization | M2 untuk integrasi awal, M3 untuk pilot lengkap | Akun, email verifikasi dan pemulihan, kredensial penyedia, kuota, anggaran, statistik pilot, dan kesiapan transaksi | Pilot gratis dapat dibuka setelah fitur inti M2–M4 siap dan peserta dapat memasang versi uji Windows. Pembukaan penjualan mengikuti hasil validasi dan aturan bisnis. |
+| M5 — Production & Distribution | M1–M4 | Distribusi Windows, dukungan, keamanan, monitoring dan pemulihan rilis | Distribusi, privasi, dukungan dan pemulihan siap. Hasil pilot ditinjau dan temuan yang menghalangi rilis umum ditangani. |
 | M6 — Advanced Development | M5, validasi pasar | Evaluasi usulan platform tambahan, perluasan AI, dan opsi bisnis lanjutan dalam backlog | Prioritas ditetapkan berdasarkan bukti penggunaan, kebutuhan dan biaya. |
 
 ## Prioritas dan urutan uji coba
@@ -35,8 +35,10 @@ Pilot gratis dibuka setelah fitur wawancara, latihan, akun, kuota, dan kendali a
 
 1. Selesaikan persetujuan P01, lalu uji kelayakan teknis pada M0. Gunakan hasil pengukuran untuk mematangkan desain dan rencana implementasi.
 2. Bangun alur wawancara dan latihan serta analitiknya. Sebelum pilot gratis dibuka, siapkan pendaftaran umum, verifikasi email, pemulihan kata sandi, pemisahan akses akun, kuota satu kali, pemeriksaan anggaran bulanan, dan distribusi build yang dapat dipakai peserta.
-3. Buka pilot gratis dan lakukan riset langsung setelah aplikasi tersedia. Pantau respons penilaian, kualitas saran, gangguan, dan biaya aktual. Tinjau ketiga dasar evaluasi kesiapan penjualan di bawah.
+3. Buka pilot gratis setelah fitur inti M2–M4 siap dan peserta dapat memasang versi uji Windows (PV-R67). Lakukan riset langsung saat pilot berjalan. Pantau respons penilaian, kualitas saran, gangguan, dan biaya aktual. Tinjau ketiga dasar evaluasi kesiapan penjualan di bawah.
 4. Uji penawaran berbayar setelah pengalaman inti diuji, dengan aturan evaluasi gelombang awal 1 Month Pass dan penahanan penjualan dari [Biaya AI & Model Bisnis](AI-Cost-Business-Model.md). Pembayaran dan penagihan masuk pekerjaan komersialisasi sesuai PV-R08. Perubahan cakupan MVP mengikuti PV-R43.
+
+M5 menggunakan temuan pilot untuk menyiapkan rilis umum (PV-R67).
 
 ## Evaluasi kesiapan uji penjualan berbayar
 
@@ -58,3 +60,4 @@ Pemilik Produk meninjau ketiga dasar evaluasi untuk memutuskan kesiapan uji penj
 | 0.1.0 | 2026-12-07 | Draf awal fase, dependensi, prioritas, dan kriteria keluar melalui PV-R64. |
 | 0.2.0 | 2026-12-07 | Catat persetujuan urutan pilot gratis dan uji penjualan berbayar melalui PV-R65. |
 | 0.3.0 | 2026-12-07 | Catat dasar evaluasi kesiapan uji penjualan berbayar melalui PV-R66. |
+| 0.4.0 | 2026-12-07 | Catat penempatan pilot gratis dan penggunaan hasilnya pada M5 melalui PV-R67. |

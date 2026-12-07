@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.55.0
+version: 1.56.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -87,6 +87,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R64 | 2026-12-07 | P01-06 v1.0.0 dan P01-07 v0.1.0 | Penutupan PRD Master dan pembukaan Product Roadmap | Pemilik Produk menyetujui format Ya, Tidak, atau Lewati untuk penilaian manfaat setelah wawancara. Rubrik mempertahankan relevansi, struktur, dan kejelasan, dengan skala dan bobot dirinci di modul analitik. Akses pengelola pilot terbatas pada statistik penggunaan, biaya, dan gangguan. Profil dan hasil analitik pribadi hanya dapat diakses oleh pemilik akun. P01-06 ditutup dan P01-07 dimulai. | Perbarui PRD dan susun draf roadmap | Rinci skala dan bobot pada modul analitik | Disetujui |
 | PV-R65 | 2026-12-07 | P01-07 v0.2.0 | Urutan pilot gratis dan uji penjualan berbayar | Pilot gratis dibuka setelah fitur wawancara, latihan, akun, kuota, dan kendali anggaran siap. Pemilik Produk menggunakan hasil pilot untuk memutuskan kapan uji penjualan berbayar dapat dimulai. | Perbarui Product Roadmap | Tinjau dasar evaluasi hasil pilot pada P01-07 | Disetujui |
 | PV-R66 | 2026-12-07 | P01-07 v0.3.0 | Evaluasi kesiapan uji penjualan berbayar | Pemilik Produk menilai kesiapan uji penjualan berbayar dari manfaat yang dirasakan peserta saat wawancara dan latihan, perbaikan dan pengujian ulang gangguan yang membuat sesi gagal, serta biaya aktual per mode yang diproyeksikan terhadap harga uji. Target angka ditetapkan setelah data pilot terkumpul. | Perbarui Product Roadmap | Kumpulkan data pilot dan gunakan hasilnya untuk meninjau kesiapan uji penjualan | Disetujui |
+| PV-R67 | 2026-12-07 | P01-07 v0.4.0 | Penempatan pilot gratis dan rilis umum | Pilot gratis dibuka setelah fitur inti M2–M4 siap dan peserta dapat memasang versi uji Windows. M5 menggunakan hasil pilot untuk menyiapkan rilis umum. | Perbarui Product Roadmap dan checklist Notion | Tinjau persetujuan roadmap P01-07 | Disetujui |
 
 ## Rincian PV-R01
 
@@ -339,3 +340,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.53.0 | 2026-12-07 | Catat PV-R64. | Draf |
 | 1.54.0 | 2026-12-07 | Catat PV-R65. | Draf |
 | 1.55.0 | 2026-12-07 | Catat PV-R66. | Draf |
+| 1.56.0 | 2026-12-07 | Catat PV-R67. | Draf |
