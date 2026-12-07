@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 0.3.0
+version: 0.4.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -10,11 +10,11 @@ owner: Pemilik Produk
 
 # PRD Master GoTalk
 
-GoTalk adalah aplikasi desktop Windows untuk persiapan, latihan, dan asistensi wawancara kerja dengan AI ketika diizinkan. Target riset langsung awal adalah lulusan baru perguruan tinggi di Indonesia yang belum pernah mengikuti wawancara kerja. Peserta mengelola fakta profil dan menjalankan sesi. Pemilik Produk mengoordinasikan pilot, biaya, dan tindak lanjut risiko. Detail akun, peran sistem, dan hak akses akan ditetapkan saat review.
+GoTalk adalah aplikasi desktop Windows untuk persiapan, latihan, dan asistensi wawancara kerja dengan AI ketika diizinkan. Target riset langsung awal adalah lulusan baru perguruan tinggi di Indonesia yang belum pernah mengikuti wawancara kerja. Peserta mengelola fakta profil dan menjalankan sesi. Pemilik Produk mengoordinasikan pilot, biaya, dan tindak lanjut risiko. Sejak tahap awal, setiap peserta wajib memiliki akun GoTalk sendiri dan dapat mendaftar melalui jalur umum tanpa undangan. Kuota berlaku per akun dan peserta hanya dapat mengakses profil serta hasil analitik miliknya. Disetujui melalui PV-R48. Metode autentikasi dan hak akses peran lain dibahas saat review.
 
 ## Alur pengguna
 
-Isi profil dan konteks pekerjaan → tinjau fakta, termasuk hasil ekstraksi CV PDF jika digunakan → pilih latihan atau wawancara langsung → konfirmasi izin untuk sesi langsung → mulai, lihat status, dan akhiri sesi → beri penilaian manfaat dan tinjau analisis yang tersedia.
+Daftar melalui jalur umum dan masuk ke akun pribadi → isi profil dan konteks pekerjaan → tinjau fakta, termasuk hasil ekstraksi CV PDF jika digunakan → pilih latihan atau wawancara langsung → konfirmasi izin untuk sesi langsung → mulai, lihat status, dan akhiri sesi → beri penilaian manfaat dan tinjau analisis yang tersedia.
 
 ## Kebutuhan fungsional
 
@@ -58,7 +58,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 
 ## Aturan penggunaan dan bisnis
 
-- Pilot gratis untuk lima peserta undangan dengan batas biaya tunai Rp500.000 per bulan. Kuota bulanan per peserta adalah satu wawancara langsung maksimal 30 menit serta maksimal dua latihan dengan total 20 menit. Tampilkan sisa sesi dan menit sebelum mulai. Saat menit habis, asistensi berhenti dan panggilan tetap berjalan.
+- Pilot gratis menggunakan pendaftaran umum. Simulasi biaya P01-04 memakai lima peserta dengan batas biaya tunai Rp500.000 per bulan. Kuota bulanan per peserta adalah satu wawancara langsung maksimal 30 menit serta maksimal dua latihan dengan total 20 menit. Tampilkan sisa sesi dan menit sebelum mulai. Saat menit habis, asistensi berhenti dan panggilan tetap berjalan.
 - Harga dan ketentuan eksperimen komersial mengikuti [Biaya AI & Model Bisnis](AI-Cost-Business-Model.md), termasuk sesi satuan Rp50.000 hingga 30 menit, langganan promo Rp75.000 lalu Rp100.000, sesi tambahan Rp65.000 hingga 60 menit, dan 1 Month Pass Rp249.000 untuk 30 hari. Pembayaran dan penagihan berada di luar cakupan MVP sesuai PV-R08.
 
 ## Perilaku AI, keamanan, dan keandalan
@@ -73,6 +73,8 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 | PRD-07 | Tangani kegagalan analisis saat menutup sesi (PV-R47). | Jika analisis gagal saat sesi ditutup, GoTalk tetap menghapus audio mentah dan transkrip lengkap ketika sesi berakhir, lalu menampilkan status “Analisis tidak tersedia”. |
 | PRD-05 | Terapkan aturan retensi sesi dan CV (RISK-02). | Periksa penghapusan audio dan transkrip saat sesi berakhir serta penghapusan CV setelah ekstraksi berhasil. Pengguna dapat menghapus profil hasil ekstraksi. |
 
+| PRD-08 | Sediakan pendaftaran umum dengan akun pribadi (PV-R48). | Peserta dapat mendaftar tanpa undangan. Kuota dihitung per akun dan akses ke profil atau analitik akun lain ditolak. |
+
 ## Pengukuran dan keputusan terbuka
 
 Ukur manfaat yang dilaporkan setelah wawancara sesuai PV-D09, kualitas dan latensi saran, pertanyaan terlewat, serta biaya aktual. Target angka, metode pengukuran, detail autentikasi, rubrik analitik, penyedia AI, dan pilihan teknis dirinci saat review. Catat keputusan baru sebelum mengubah cakupan yang disetujui.
@@ -84,3 +86,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | 0.1.0 | 2026-12-07 | Draf awal melalui PV-R45. |
 | 0.2.0 | 2026-12-07 | PV-R46 menetapkan alur analisis dan penghapusan data wawancara langsung. |
 | 0.3.0 | 2026-12-07 | PV-R47 menetapkan penanganan kegagalan analisis saat sesi ditutup. |
+| 0.4.0 | 2026-12-07 | PV-R48 menetapkan akun pribadi dan pendaftaran umum sejak tahap awal. |
