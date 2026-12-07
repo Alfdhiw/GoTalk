@@ -1,0 +1,82 @@
+---
+document_id: GOTALK-P01-06
+title: PRD Master GoTalk
+version: 0.1.0
+status: Draf
+task_status: Dalam Proses
+started_at: 2026-12-07
+owner: Pemilik Produk
+---
+
+# PRD Master GoTalk
+
+GoTalk adalah aplikasi desktop Windows untuk persiapan, latihan, dan asistensi wawancara kerja dengan AI ketika diizinkan. Target riset langsung awal adalah lulusan baru perguruan tinggi di Indonesia yang belum pernah mengikuti wawancara kerja. Peserta mengelola fakta profil dan menjalankan sesi. Pemilik Produk mengoordinasikan pilot, biaya, dan tindak lanjut risiko. Detail akun, peran sistem, dan hak akses akan ditetapkan saat review.
+
+## Alur pengguna
+
+Isi profil dan konteks pekerjaan → tinjau fakta, termasuk hasil ekstraksi CV PDF jika digunakan → pilih latihan atau wawancara langsung → konfirmasi izin untuk sesi langsung → mulai, lihat status, dan akhiri sesi → beri penilaian manfaat dan tinjau analisis yang tersedia.
+
+## Kebutuhan fungsional
+
+ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). ID ini menjadi acuan PRD modul dan pengujian.
+
+| ID | Kemampuan | Kebutuhan |
+|---|---|---|
+| MVP-F01 | Profil kandidat, deskripsi, dan konteks pekerjaan | Pengisian profil kandidat beserta deskripsinya tetap tersedia; proyek, organisasi, magang bila ada, keterampilan, dan deskripsi pekerjaan dapat ditinjau, diperbaiki, serta dikonfirmasi pengguna. PDF pada MVP-F11 adalah pelengkap; data yang tidak ada tidak diisi AI sebagai fakta | MVP-D03; PV-D01, PV-D03, PV-D04; PV-A06, PV-A07, PV-A10 |
+| MVP-F02 | Persiapan dasar sebelum sesi | Pengguna meninjau ringkasan fakta yang relevan dengan pekerjaan dan melengkapi konteks yang kurang. Kemampuan ini terpisah dari latihan AI lengkap pada MVP-F13; tidak otomatis menjanjikan skor kesiapan yang belum ditetapkan | PV-D02; PV-A03, PV-A05, PV-A06 |
+| MVP-F03 | Bahasa bantuan | Pengguna dapat menggunakan Bahasa Indonesia atau Inggris untuk pertanyaan dan bantuan. Percakapan campuran masuk skenario evaluasi kualitas; hasil yang meragukan ditandai, bukan diklaim selalu akurat | PV-D05; PV-A04, PV-A12 |
+| MVP-F04 | Pengelolaan sesi dan otorisasi | Mulai sesi adalah tindakan aktif; status pengambilan audio terlihat, kontrol berhenti tetap dapat dijangkau, dan akhir sesi menghentikan pengambilan audio. Konteks yang melarang asistensi tidak dilayani. Rincian pembuktian izin perlu ditetapkan dalam PRD | PV-D02; PP-01, PP-05; PV-A14 |
+| MVP-F05 | Pemahaman pertanyaan dan konteks jawaban sesi | Pertanyaan serta jawaban kandidat yang diperlukan untuk analisis berasal dari data sesi yang tersedia secara sah dan dapat ditinjau. Sumber serta cara memperolehnya ditentukan dalam PRD/ADR; tidak berarti menyimpan audio mentah secara bawaan. Ketidakpastian ditampilkan; saran AI bukan bukti jawaban yang benar-benar diucapkan | MVP-D04; PV-D02, PV-D05; PV-A01, PV-A04 |
+| MVP-F06 | Saran yang didasarkan pada fakta | Saran memakai fakta kandidat yang telah dikonfirmasi dan konteks pekerjaan. Jika fakta tidak cukup atau relevansi meragukan, tampilkan keterbatasan, bukan pengalaman, angka pencapaian, atau kualifikasi rekaan | PV-D01, PV-D02; PP-02, PP-03, PP-09; PV-A06, PV-A07 |
+| MVP-F07 | Jawaban Hibrida yang mudah dibaca | Jawaban ringkas menjadi tampilan utama; jawaban panjang tersedia hanya ketika pengguna membutuhkan. Rincian tidak menutupi kontrol sesi atau menjadi respons lisan otomatis. Panjang, jumlah poin, dan interaksi rinci ditetapkan dalam PRD | MVP-D02; PV-D07; PP-04; PV-A09, PV-A15 |
+| MVP-F08 | Akhir sesi dan penilaian manfaat | Setelah wawancara berakhir, tawarkan penilaian manfaat satu kali per sesi. Kaitkan pengguna, sesi, dan penilaiannya secara konsisten agar pengguna unik mingguan tidak dihitung ganda. Belum menilai berbeda dari tidak terbantu; tidak ada penilaian awal bulan atau ukuran kelulusan. Mekanisme identitas dan periode respons dirinci dalam PRD | PV-D09; PV-A08, PV-A16 |
+| MVP-F09 | Kendali dan minimisasi data | Jelaskan data yang diproses dan hindari penyimpanan audio mentah secara bawaan. Data analitik mengikuti empat kelompok data pada MVP-AN06, disimpan sampai pengguna menghapus, dengan penghapusan per sesi atau seluruh riwayat. Kebijakan profil, PDF, transkrip, data jawaban, dan penilaian manfaat tidak otomatis mengikuti retensi analitik; dirinci dalam PRD | MVP-D06, MVP-AN06–MVP-AN08; PP-01, PP-05, PP-06; PV-A13, PV-A14 |
+| MVP-F10 | Kegagalan yang jelas dan batas penggunaan | Koneksi/layanan gagal atau batas penggunaan tercapai ditampilkan secara jelas; jangan menyajikan saran lama sebagai jawaban baru. Kontrol berhenti tetap berfungsi. Jenis batas dan angkanya menunggu P01-04; tidak ada janji penggunaan tanpa batas | PP-07, PP-08, PP-09; PV-D10; PV-A09 |
+| MVP-F11 | Unggah CV PDF sebagai pelengkap | Hanya format PDF masuk cakupan unggah; hasil baca ditinjau sebelum menjadi fakta profil. Kegagalan, hasil kosong, atau konflik dengan profil tidak menyebabkan pengarang data atau penimpaan tanpa konfirmasi. Pengisian profil tetap dapat digunakan tanpa unggahan. Batas ukuran/halaman serta penanganan PDF hasil pindai atau terlindungi belum ditetapkan; DOCX tidak termasuk | MVP-D03; PP-02, PP-03, PP-06; PV-A06, PV-A07 |
+| MVP-F12 | Analisis otomatis kualitas jawaban setelah sesi | Analisis memakai pertanyaan dan jawaban aktual yang tersedia secara sah, bukan saran AI yang diasumsikan diucapkan. Hasil untuk analitik menilai relevansi, struktur, dan kejelasan dengan skor angka disertai penjelasan; skala, bobot, serta rubrik rinci belum ditetapkan. Bukti kurang harus ditandai atau analisis ditahan. Analisis bukan fakta pasti, respons manfaat PV-D09, atau prediksi kelulusan; laporan lengkap ditunda | MVP-D04, MVP-D06; MVP-AN02, MVP-AN03; PV-D01, PV-D09; PP-02, PP-06, PP-09; PV-A07, PV-A08 |
+| MVP-F13 | Latihan wawancara AI lengkap | Sediakan alur latihan dengan pewawancara AI, pertanyaan, jawaban pengguna, dan umpan balik yang terkait konteks kandidat/pekerjaan. Bentuk interaksi, pertanyaan lanjutan, rubrik, durasi, serta cakupan materi dirinci dalam PRD; bukan dianggap sudah diuji. Sesi wajib diberi label latihan dan tidak masuk hitungan wawancara nyata PV-D09 | MVP-D01; PV-R08; PV-D01, PV-D02, PV-D05; PV-A02–PV-A05, PV-A12 |
+| MVP-F14 | Analitik perkembangan | Ikuti MVP-AN01–MVP-AN10 pada bagian 9.1: latihan/nyata terpisah, skor dan penjelasan per sesi untuk tiga aspek, kelompok pembanding kategori pertanyaan + posisi + bahasa, serta minimal tiga sesi sebanding untuk tren. Simpan hanya tanggal, jenis sesi, konteks pekerjaan, dan hasil analisis sampai pengguna menghapus; dukung hapus per sesi/seluruh riwayat. Analisis ulang hanya bila data jawaban masih tersedia secara sah, tanpa otomatis menyimpan jawaban | MVP-D01, MVP-D05, MVP-D06; PV-R08, PV-R09; PP-06, PP-09; PV-A08, PV-A16 |
+
+## Analitik dan siklus hidup data
+
+| ID | Aspek | Kebutuhan | Status sumber |
+|---|---|---|---|
+| MVP-AN01 | Sumber dan tampilan | Latihan dan wawancara nyata masuk analitik dengan tampilan yang dipisahkan; keduanya tidak digabung sebagai satu jenis sesi | Disetujui |
+| MVP-AN02 | Aspek penilaian | Relevansi terhadap pertanyaan, struktur jawaban, dan kejelasan penjelasan. Indikator lain tidak otomatis ditambahkan | Disetujui |
+| MVP-AN03 | Bentuk hasil | Skor angka disertai penjelasan; skala angka, bobot antaraspek, agregasi, dan rubrik rinci belum dipilih | Disetujui |
+| MVP-AN04 | Kelompok pembanding | Gabungan jenis/kategori pertanyaan, posisi pekerjaan, dan bahasa yang sama, dengan latihan/nyata tetap dipisahkan sesuai MVP-AN01 | Disetujui |
+| MVP-AN05 | Rentang tampilan | Per sesi; ringkasan mingguan, bulanan, atau rentang bebas tidak otomatis menjadi cakupan tambahan | Disetujui |
+| MVP-AN06 | Data analitik yang disimpan | Cukup tanggal, jenis sesi, konteks pekerjaan, dan hasil analisis. Ini bukan persetujuan menyimpan teks pertanyaan, jawaban lengkap, atau audio mentah sebagai riwayat analitik | Disetujui |
+| MVP-AN07 | Masa simpan | Sampai pengguna menghapusnya; tidak menetapkan kedaluwarsa berdasarkan umur data analitik. Kebijakan ini khusus data analitik pada MVP-AN06, bukan otomatis semua jenis data produk | Disetujui |
+| MVP-AN08 | Cakupan penghapusan | Tersedia penghapusan per sesi dan seluruh riwayat analitik sekaligus; data terhapus tidak ditampilkan kembali atau dipakai lagi untuk tren/analisis ulang | Disetujui |
+| MVP-AN09 | Minimum untuk tren | Minimal tiga sesi sebanding. Bila belum terpenuhi, tampilkan data belum cukup untuk tren; hasil individual per sesi tetap dapat ditampilkan bila tersedia dan valid | Disetujui |
+| MVP-AN10 | Perubahan metode penilaian | Dianalisis ulang apabila data jawaban masih tersedia secara sah dan konteks yang diperlukan untuk penilaian memadai. Bila tidak tersedia, tidak cukup, atau telah dihapus, analisis ulang tidak dilakukan dan keterbatasannya ditampilkan; jawaban tidak direkonstruksi dari skor atau saran AI | Disetujui |
+
+- Dalam wawancara langsung, gunakan audio mentah untuk transkripsi dan transkrip lengkap sebagai konteks selama sesi. Hapus keduanya otomatis saat sesi berakhir. Riwayat penggunaan, jika disimpan, hanya berisi tanggal dan durasi. Hasil analitik mengikuti MVP-AN06. Periksa retensi penyedia sebelum penerapan.
+- Hapus file CV asli setelah informasi relevan berhasil diekstrak. Pengguna dapat meninjau, mengedit, dan menghapus profil hasil ekstraksi.
+- Perlu diputuskan bagaimana menghasilkan analisis pascasesi tanpa menyimpan transkrip lengkap melewati akhir sesi, sesuai PV-R35. Ketersediaan analisis ulang mengikuti aturan sumber data pada cakupan MVP.
+
+## Aturan penggunaan dan bisnis
+
+- Pilot gratis untuk lima peserta undangan dengan batas biaya tunai Rp500.000 per bulan. Kuota bulanan per peserta adalah satu wawancara langsung maksimal 30 menit serta maksimal dua latihan dengan total 20 menit. Tampilkan sisa sesi dan menit sebelum mulai. Saat menit habis, asistensi berhenti dan panggilan tetap berjalan.
+- Harga dan ketentuan eksperimen komersial mengikuti [Biaya AI & Model Bisnis](AI-Cost-Business-Model.md), termasuk sesi satuan Rp50.000 hingga 30 menit, langganan promo Rp75.000 lalu Rp100.000, sesi tambahan Rp65.000 hingga 60 menit, dan 1 Month Pass Rp249.000 untuk 30 hari. Pembayaran dan penagihan berada di luar cakupan MVP sesuai PV-R08.
+
+## Perilaku AI, keamanan, dan keandalan
+
+| ID | Kebutuhan | Kriteria penerimaan |
+|---|---|---|
+| PRD-01 | Minta konfirmasi izin pada setiap sesi langsung (RISK-01). | Sesi langsung tertahan tanpa konfirmasi. Latihan tersedia. |
+| PRD-02 | Dasarkan klaim pada fakta kandidat (RISK-03). Saat informasi kurang, nyatakan keterbatasannya dan tawarkan kerangka bila berguna. | Pertanyaan tentang pengalaman yang tidak tercantum tidak menghasilkan klaim baru. |
+| PRD-03 | Tampilkan gangguan audio, pertanyaan tidak jelas, atau layanan AI tidak tersedia (RISK-04 dan RISK-06). | Dalam simulasi gangguan, tahan saran tanpa menutup panggilan. Saran dapat dilanjutkan setelah pertanyaan kembali terbaca dan layanan tersedia. |
+| PRD-04 | Batasi akses kunci utama ke layanan server yang berwenang. Token sementara dapat dipakai jika didukung penyedia (RISK-06). | Periksa akses dan uji prosedur pencabutan serta penggantian kunci sebelum pemulihan layanan terdampak. |
+| PRD-05 | Terapkan aturan retensi sesi dan CV (RISK-02). | Periksa penghapusan audio dan transkrip saat sesi berakhir serta penghapusan CV setelah ekstraksi berhasil. Pengguna dapat menghapus profil hasil ekstraksi. |
+
+## Pengukuran dan keputusan terbuka
+
+Ukur manfaat yang dilaporkan setelah wawancara sesuai PV-D09, kualitas dan latensi saran, pertanyaan terlewat, serta biaya aktual. Target angka, metode pengukuran, detail autentikasi, rubrik analitik, penyedia AI, dan pilihan teknis dirinci saat review. Catat keputusan baru sebelum mengubah cakupan yang disetujui.
+
+Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Market-Competitor-Analysis.md), [Daftar Risiko](Risk-Register.md), dan [Log Peninjauan](supporting/product-vision/Review-Log.md).
+
+| Versi | Tanggal | Perubahan |
+|---|---|---|
+| 0.1.0 | 2026-12-07 | Draf awal melalui PV-R45. |

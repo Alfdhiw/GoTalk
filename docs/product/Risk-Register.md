@@ -1,9 +1,11 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.12.0
-status: Draf
-task_status: Dalam Proses
+version: 1.0.0
+status: Disetujui
+task_status: Selesai
+approved_at: 2026-12-07
+completed_at: 2026-12-07
 started_at: 2026-12-06
 owner: Pemilik Produk
 dependencies:
@@ -15,7 +17,7 @@ dependencies:
 
 # Daftar Risiko — GoTalk
 
-Draf awal dimulai melalui PV-R33 setelah Pemilik Produk menyetujui penutupan P01-04. Probabilitas dan dampak di bawah ini adalah penilaian awal. Pemilik Produk menjadi penanggung jawab awal RISK-01 hingga RISK-08 selama uji coba GoTalk, termasuk pemantauan dan tindak lanjut. Disetujui melalui PV-R44.
+Peninjauan dimulai melalui PV-R33 setelah Pemilik Produk menyetujui penutupan P01-04. Probabilitas dan dampak di bawah ini adalah penilaian awal. Pemilik Produk menjadi penanggung jawab awal RISK-01 hingga RISK-08 selama uji coba GoTalk, termasuk pemantauan dan tindak lanjut. Disetujui melalui PV-R44.
 
 | ID | Risiko | Probabilitas | Dampak | Mitigasi usulan | Kriteria evaluasi |
 |---|---|---|---|---|---|
@@ -73,3 +75,7 @@ Fitur komersial baru masuk backlog setelah uji coba pengalaman inti GoTalk, kecu
 ## Prioritas review
 
 Tinjau izin wawancara, aliran data kandidat, dan pencegahan jawaban rekaan terlebih dahulu. Untuk setiap risiko berdampak tinggi, tetapkan tindakan saat risiko terjadi, dan bukti bahwa mitigasi bekerja.
+
+## Persetujuan
+
+Pemilik Produk menyetujui Daftar Risiko dan menutup P01-05. P01-06 dimulai dengan draf PRD Master GoTalk v0.1.0. Keputusan tercatat sebagai PV-R45. Pengujian mitigasi dan pemantauan risiko dilanjutkan selama pengembangan dan uji coba.
