@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 0.18.0
+version: 0.19.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-07
@@ -28,7 +28,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 | MVP-F04 | Pengelolaan sesi dan otorisasi | Mulai sesi adalah tindakan aktif; status pengambilan audio terlihat, kontrol berhenti tetap dapat dijangkau, dan akhir sesi menghentikan pengambilan audio. Konteks yang melarang asistensi tidak dilayani. Rincian pembuktian izin perlu ditetapkan dalam PRD | PV-D02; PP-01, PP-05; PV-A14 |
 | MVP-F05 | Pemahaman pertanyaan dan konteks jawaban sesi | Pertanyaan serta jawaban kandidat yang diperlukan untuk analisis berasal dari data sesi yang tersedia secara sah dan dapat ditinjau. Sumber serta cara memperolehnya ditentukan dalam PRD/ADR; tidak berarti menyimpan audio mentah secara bawaan. Ketidakpastian ditampilkan; saran AI bukan bukti jawaban yang benar-benar diucapkan | MVP-D04; PV-D02, PV-D05; PV-A01, PV-A04 |
 | MVP-F06 | Saran yang didasarkan pada fakta | Saran memakai fakta kandidat yang telah dikonfirmasi dan konteks pekerjaan. Jika fakta tidak cukup atau relevansi meragukan, tampilkan keterbatasan, bukan pengalaman, angka pencapaian, atau kualifikasi rekaan | PV-D01, PV-D02; PP-02, PP-03, PP-09; PV-A06, PV-A07 |
-| MVP-F07 | Jawaban Hibrida yang mudah dibaca | Jawaban ringkas menjadi tampilan utama; jawaban panjang tersedia hanya ketika pengguna membutuhkan. Rincian tidak menutupi kontrol sesi atau menjadi respons lisan otomatis. Panjang, jumlah poin, dan interaksi rinci ditetapkan dalam PRD | MVP-D02; PV-D07; PP-04; PV-A09, PV-A15 |
+| MVP-F07 | Jawaban Hibrida yang mudah dibaca | Jawaban ringkas menjadi tampilan utama; jawaban panjang tersedia hanya ketika pengguna membutuhkan. Rincian tidak menutupi kontrol sesi atau menjadi respons lisan otomatis. Pada wawancara langsung, tampilkan maksimal tiga poin inti secara default dan sediakan tombol **Lihat detail** untuk penjelasan yang lebih lengkap (PV-R63) | MVP-D02; PV-D07; PP-04; PV-A09, PV-A15 |
 | MVP-F08 | Akhir sesi dan penilaian manfaat | Setelah wawancara berakhir, tawarkan penilaian manfaat satu kali per sesi. Kaitkan pengguna, sesi, dan penilaiannya secara konsisten agar pengguna unik mingguan tidak dihitung ganda. Belum menilai berbeda dari tidak terbantu; tidak ada penilaian awal bulan atau ukuran kelulusan. Mekanisme identitas dan periode respons dirinci dalam PRD | PV-D09; PV-A08, PV-A16 |
 | MVP-F09 | Kendali dan minimisasi data | Jelaskan data yang diproses dan hindari penyimpanan audio mentah secara bawaan. Data analitik mengikuti empat kelompok data pada MVP-AN06, disimpan sampai pengguna menghapus, dengan penghapusan per sesi atau seluruh riwayat. Kebijakan profil, PDF, transkrip, data jawaban, dan penilaian manfaat tidak otomatis mengikuti retensi analitik; dirinci dalam PRD | MVP-D06, MVP-AN06–MVP-AN08; PP-01, PP-05, PP-06; PV-A13, PV-A14 |
 | MVP-F10 | Kegagalan yang jelas dan batas penggunaan | Koneksi/layanan gagal atau batas penggunaan tercapai ditampilkan secara jelas; jangan menyajikan saran lama sebagai jawaban baru. Kontrol berhenti tetap berfungsi. Jenis batas dan angkanya menunggu P01-04; tidak ada janji penggunaan tanpa batas | PP-07, PP-08, PP-09; PV-D10; PV-A09 |
@@ -78,6 +78,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 | PRD-10 | Kendalikan sesi gratis saat pemakaian mendekati anggaran (PV-R50). | Jika pemakaian aktual mendekati anggaran uji coba Rp500.000 per bulan, GoTalk boleh menahan sementara sesi gratis baru. Sesi yang sedang berjalan dapat diselesaikan dan pendaftaran umum tetap terbuka. Tahan sesi gratis baru jika biaya yang sudah terpakai ditambah perkiraan biaya tersisa untuk menyelesaikan sesi aktif dan biaya sesi yang diminta melampaui Rp500.000 pada bulan berjalan. (PV-R51) GoTalk memeriksa ulang anggaran berdasarkan PV-R51 setiap kali pengguna meminta sesi gratis baru. Sesi dapat dimulai kembali pada bulan yang sama jika anggaran mencukupi dan pengguna masih memiliki kuota. Jika anggaran belum cukup, tampilkan “Sesi gratis sementara tidak tersedia” dan pertahankan kuota karena sesi belum dimulai. (PV-R52) |
 | PRD-12 | Dukung pendaftaran dan masuk dengan email dan kata sandi serta verifikasi melalui tautan email (PV-R61). | Setelah mendaftar, pengguna menerima tautan verifikasi. Verifikasi yang berhasil menyelesaikan pendaftaran dan memicu aktivasi satu kali kuota gratis. Setelah verifikasi, pengguna dapat masuk dengan email dan kata sandinya. |
 | PRD-13 | Fitur Lupa Kata Sandi tersedia sejak uji coba. Pengguna dapat membuat kata sandi baru melalui tautan yang dikirim ke email terverifikasi miliknya. (PV-R62) | Pemilik akun yang lupa kata sandinya dapat meminta tautan melalui email terverifikasi, menetapkan kata sandi baru, dan masuk dengan kata sandi baru. |
+| PRD-14 | Saat wawancara langsung, saran GoTalk menampilkan maksimal tiga poin inti secara default. Tombol **Lihat detail** membuka penjelasan yang lebih lengkap. (PV-R63, MVP-F07) | Setiap saran menampilkan maksimal tiga poin inti pada tampilan awal. Penjelasan terbuka saat pengguna memilih **Lihat detail**, dengan kontrol sesi tetap dapat dijangkau. |
 
 ## Pengukuran dan keputusan terbuka
 
@@ -105,3 +106,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | 0.16.0 | 2026-12-07 | PV-R60 menetapkan umpan balik dan status analisis untuk latihan yang terputus. |
 | 0.17.0 | 2026-12-07 | PV-R61 menetapkan email dan kata sandi serta verifikasi melalui tautan. |
 | 0.18.0 | 2026-12-07 | PV-R62 menetapkan fitur Lupa Kata Sandi melalui email terverifikasi. |
+| 0.19.0 | 2026-12-07 | PV-R63 menetapkan tampilan ringkas saran dan akses ke detail. |
