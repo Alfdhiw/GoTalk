@@ -8,7 +8,7 @@ Direktori ini memuat dokumentasi perencanaan produk GoTalk pada fase P01. Alur d
 2. **P01-02 — Analisis Pasar & Pesaing** — **Selesai** pada 3 Desember 2026; [dokumen riset](Market-Competitor-Analysis.md) v1.1.6 Disetujui
 3. **P01-03 — Cakupan Produk MVP** — **Selesai** pada 4 Desember 2026; [dokumen cakupan](Product-Scope-MVP.md) v1.0.1 Disetujui
 4. **P01-04 — Biaya AI & Model Bisnis** — **Selesai** melalui PV-R33. [Dokumen v1.0.0](AI-Cost-Business-Model.md) disetujui.
-5. **P01-05 — Daftar Risiko** — **Dalam Proses**. [Draf v0.9.0](Risk-Register.md).
+5. **P01-05 — Daftar Risiko** — **Dalam Proses**. [Draf v0.10.0](Risk-Register.md).
 6. **P01-06 — PRD Induk GoTalk** — Direncanakan; dokumen belum dibuat
 7. **P01-07 — Roadmap Produk** — Direncanakan; dokumen belum dibuat
 8. **P01-08 — Persetujuan Perencanaan Produk** — Direncanakan; dokumen belum dibuat

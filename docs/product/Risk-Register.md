@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 0.9.0
+version: 0.10.0
 status: Draf
 task_status: Dalam Proses
 started_at: 2026-12-06
@@ -61,6 +61,10 @@ Uji dengan menyimulasikan penyedia AI tidak tersedia saat sesi berjalan. Pastika
 ## RISK-06 — Kunci API saat uji coba
 
 Untuk uji coba, kunci API utama GoTalk hanya dapat diakses oleh layanan server yang berwenang. Aplikasi desktop dapat menerima token sementara jika didukung penyedia. Jika kunci utama diduga bocor, segera cabut dan ganti sebelum layanan AI yang terdampak diaktifkan kembali. Pilihan produk penyimpanan kunci dan penyedia AI tetap terbuka. Disetujui melalui PV-R41.
+
+## RISK-07 — Minat membeli dan memperpanjang
+
+Peserta yang memilih tidak membeli atau tidak memperpanjang dapat memberikan satu alasan singkat secara opsional. Gunakan jawaban untuk memahami apakah keputusan mereka dipengaruhi harga, manfaat produk, atau berakhirnya proses rekrutmen. Disetujui melalui PV-R42.
 
 ## Prioritas review
 
