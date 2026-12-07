@@ -1,16 +1,19 @@
 ---
 document_id: GOTALK-P01-08
 title: Persetujuan Perencanaan Produk GoTalk
-version: 0.2.0
-status: Draf
-task_status: Dalam Proses
+version: 1.0.0
+status: Disetujui
+task_status: Selesai
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
 started_at: 2026-12-07
 created_at: 2026-12-07
 updated_at: 2026-12-07
 language: id
-approved_at: null
+approved_at: 2026-12-07
+approved_by: Pemilik Produk
+completed_at: 2026-12-07
+baseline_revision: e4fe17d59c48ca205beb9388e121af7e34fd0f12
 dependencies:
   - Product-Vision.md
   - Market-Competitor-Analysis.md
@@ -23,19 +26,19 @@ dependencies:
 
 # Persetujuan Perencanaan Produk GoTalk
 
-P01-08 dimulai setelah Pemilik Produk menyetujui Product Roadmap melalui PV-R68 pada 7 Desember 2026. Penyelarasan dokumen biaya selesai melalui PV-R69. Dokumen di bawah ini menunggu persetujuan akhir Pemilik Produk sebagai baseline P01.
+Pemilik Produk menyetujui tujuh dokumen di bawah sebagai baseline GoTalk melalui PV-R70 pada 7 Desember 2026. P01-08 dan fase P01 selesai pada tanggal tersebut. Isi dokumen yang disetujui merujuk ke [commit e4fe17d](https://github.com/Alfdhiw/GoTalk/commit/e4fe17d59c48ca205beb9388e121af7e34fd0f12).
 
-## Dokumen untuk persetujuan baseline
+## Dokumen baseline yang disetujui
 
 | Task | Dokumen | Versi | Persetujuan |
 |---|---|---|---|
-| P01-01 | [Visi Produk](Product-Vision.md) | 1.3.3 | PV-R01–PV-R03 |
-| P01-02 | [Analisis Pasar & Pesaing](Market-Competitor-Analysis.md) | 1.1.6 | PV-R04 |
-| P01-03 | [Cakupan Produk MVP](Product-Scope-MVP.md) | 1.0.1 | PV-R10 |
-| P01-04 | [Biaya AI & Model Bisnis](AI-Cost-Business-Model.md) | 1.1.0 | PV-R33 dan PV-R69 |
-| P01-05 | [Daftar Risiko](Risk-Register.md) | 1.0.0 | PV-R45 |
-| P01-06 | [PRD Master GoTalk](PRD-Master-GoTalk.md) | 1.0.0 | PV-R64 |
-| P01-07 | [Product Roadmap](Product-Roadmap.md) | 1.0.0 | PV-R68 |
+| P01-01 | [Visi Produk](https://github.com/Alfdhiw/GoTalk/blob/e4fe17d59c48ca205beb9388e121af7e34fd0f12/docs/product/Product-Vision.md) | 1.3.3 | PV-R01–PV-R03 |
+| P01-02 | [Analisis Pasar & Pesaing](https://github.com/Alfdhiw/GoTalk/blob/e4fe17d59c48ca205beb9388e121af7e34fd0f12/docs/product/Market-Competitor-Analysis.md) | 1.1.6 | PV-R04 |
+| P01-03 | [Cakupan Produk MVP](https://github.com/Alfdhiw/GoTalk/blob/e4fe17d59c48ca205beb9388e121af7e34fd0f12/docs/product/Product-Scope-MVP.md) | 1.0.1 | PV-R10 |
+| P01-04 | [Biaya AI & Model Bisnis](https://github.com/Alfdhiw/GoTalk/blob/e4fe17d59c48ca205beb9388e121af7e34fd0f12/docs/product/AI-Cost-Business-Model.md) | 1.1.0 | PV-R33 dan PV-R69 |
+| P01-05 | [Daftar Risiko](https://github.com/Alfdhiw/GoTalk/blob/e4fe17d59c48ca205beb9388e121af7e34fd0f12/docs/product/Risk-Register.md) | 1.0.0 | PV-R45 |
+| P01-06 | [PRD Master GoTalk](https://github.com/Alfdhiw/GoTalk/blob/e4fe17d59c48ca205beb9388e121af7e34fd0f12/docs/product/PRD-Master-GoTalk.md) | 1.0.0 | PV-R64 |
+| P01-07 | [Product Roadmap](https://github.com/Alfdhiw/GoTalk/blob/e4fe17d59c48ca205beb9388e121af7e34fd0f12/docs/product/Product-Roadmap.md) | 1.0.0 | PV-R68 |
 
 ## Keputusan untuk dibawa ke tahap berikutnya
 
@@ -60,7 +63,11 @@ P01-08 dimulai setelah Pemilik Produk menyetujui Product Roadmap melalui PV-R68 
 - [x] Tujuh dokumen P01-01–P01-07 memiliki versi dan rujukan persetujuan.
 - [x] Keterbatasan bukti, hipotesis, mitigasi risiko, dan rencana validasi lanjutan tercatat.
 - [x] Dokumen biaya selaras dengan aturan pilot terbaru melalui PV-R69.
-- [ ] Pemilik Produk menyetujui baseline akhir dan penutupan P01. Catat versi final, commit rujukan, serta persetujuan di log dan Notion sebelum P02 dimulai.
+- [x] Pemilik Produk menyetujui baseline akhir dan penutupan P01 melalui PV-R70. Versi dan commit rujukan tercatat pada dokumen ini.
+
+## Pembukaan P02
+
+P02 dimulai dengan [ADR-001 — Technology Stack](../architecture/ADR-001-Technology-Stack.md). Setiap pilihan arsitektur mengikuti peninjauan dan persetujuan ADR terkait. Pengujian mitigasi dan validasi langsung mengikuti jadwal dalam baseline.
 
 ## Referensi
 
@@ -74,3 +81,4 @@ P01-08 dimulai setelah Pemilik Produk menyetujui Product Roadmap melalui PV-R68 
 |---|---|---|---|
 | 0.1.0 | 2026-12-07 | Buka peninjauan baseline P01 melalui PV-R68. | Draf |
 | 0.2.0 | 2026-12-07 | Catat penyelarasan dokumen biaya dengan PRD Master melalui PV-R69 dan perbarui versi acuan. | Draf |
+| 1.0.0 | 2026-12-07 | Setujui tujuh dokumen baseline, tutup P01, dan mulai P02 melalui PV-R70. | Disetujui |

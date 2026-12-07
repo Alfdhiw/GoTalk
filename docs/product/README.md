@@ -11,7 +11,7 @@ Direktori ini memuat dokumentasi perencanaan produk GoTalk pada fase P01. Alur d
 5. **P01-05 — Daftar Risiko** — **Selesai**. [Versi 1.0.0](Risk-Register.md) disetujui melalui PV-R45.
 6. **P01-06 — PRD Induk GoTalk** — **Selesai**. [Versi 1.0.0](PRD-Master-GoTalk.md) disetujui melalui PV-R64.
 7. **P01-07 — Roadmap Produk** — **Selesai** melalui PV-R68. [Versi 1.0.0](Product-Roadmap.md) disetujui.
-8. **P01-08 — Persetujuan Perencanaan Produk** — **Dalam Proses**. [Draf v0.2.0](P01-Approval.md).
+8. **P01-08 — Persetujuan Perencanaan Produk** — **Selesai** melalui PV-R70. [Versi 1.0.0](P01-Approval.md) disetujui.
 
 P01-01/P01-02 tetap Selesai berdasarkan PV-R03/PV-R04 pada 3 Desember 2026 dalam [Log Peninjauan](supporting/product-vision/Review-Log.md). Seluruh [Cakupan Produk MVP](Product-Scope-MVP.md) Disetujui dan P01-03 Selesai melalui PV-R10. P01-04 dimulai melalui PV-R11. Cakupan PV-R07/PV-R08 dan sepuluh aturan analitik PV-R09 tidak berubah. Arah PV-D01–PV-D10, definisi PV-D09, serta urutan validasi PV-R05 tetap berlaku; skala/bobot dan rincian teknis yang belum dipilih tetap menjadi tindak lanjut PRD/ADR. Penutupan dokumentasi tidak memvalidasi hipotesis atau menjadi persetujuan implementasi/rilis.
 
@@ -24,7 +24,7 @@ Urutan yang disetujui melalui PV-R05:
 3. Kembangkan aplikasi melalui tahap terkait; pengujian teknis, keamanan, privasi, dan otorisasi tetap berlaku.
 4. Jalankan riset langsung setelah aplikasi tersedia; tindak lanjuti bukti wawancara nyata saat peserta telah mengalaminya dan perbarui asumsi sesuai bukti.
 
-Acuan lengkap tersedia pada [Visi Produk bagian 13.1](Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi). Urutan ini menjadi masukan untuk Roadmap Produk pada P01-07. P01-01 sampai P01-07 telah selesai. Persetujuan akhir fase sedang ditinjau pada P01-08.
+Acuan lengkap tersedia pada [Visi Produk bagian 13.1](Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi). Urutan ini menjadi masukan untuk Roadmap Produk pada P01-07. Fase P01 selesai pada 7 Desember 2026. P02 dimulai dengan [ADR-001 — Technology Stack](../architecture/ADR-001-Technology-Stack.md).
 
 Siklus hidup dokumen:
 
