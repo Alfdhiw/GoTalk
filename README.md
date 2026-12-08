@@ -3,7 +3,8 @@
 GoTalk adalah aplikasi web untuk persiapan, latihan, dan asistensi wawancara kerja dengan AI ketika diizinkan. Cakupan awal mencakup latihan di GoTalk dan wawancara langsung di Google Meet, dengan Chrome di Windows sebagai target uji pertama.
 
 - **Fase saat ini** — P02 · Architecture Decision Records
-- **Pekerjaan aktif** — [ADR-001 · Technology Stack](docs/architecture/ADR-001-Technology-Stack.md), Draf
+- **Pekerjaan aktif** — [ADR-002 · Arsitektur Audio](docs/architecture/ADR-002-Audio-Architecture.md), Draf
+- **Stack prototipe M0** — [ADR-001 v1.0.0](docs/architecture/ADR-001-Technology-Stack.md), Disetujui melalui PV-R76
 - **Baseline produk** — [Persetujuan P01 v1.1.0](docs/product/P01-Approval.md), termasuk perubahan web-first melalui PV-R71
 - **Roadmap:** [Master Development Roadmap](https://app.notion.com/p/423fea28236f81a182e6e898b4c12d48)
 - **Dokumentasi:** [Indeks Dokumentasi](docs/INDEX.md)

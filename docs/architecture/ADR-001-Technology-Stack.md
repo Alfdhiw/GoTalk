@@ -1,15 +1,17 @@
 ---
 document_id: ADR-001
 title: Stack Teknologi GoTalk
-version: 0.6.0
-status: Draf
-task_status: Dalam Proses
+version: 1.0.0
+status: Disetujui
+task_status: Selesai
 phase: P02 — Architecture Decision Records
 owner: Pemilik Produk
 created_at: 2026-12-07
 updated_at: 2026-12-08
 language: id
-approved_at: null
+approved_at: 2026-12-08
+approved_by: Pemilik Produk
+completed_at: 2026-12-08
 dependencies:
   - ../product/P01-Approval.md
   - ../product/PRD-Master-GoTalk.md
@@ -21,6 +23,8 @@ dependencies:
 ## Konteks
 
 GoTalk memakai pendekatan web-first berdasarkan PV-R71. Cakupan awal mencakup latihan wawancara di GoTalk dan asistensi langsung berizin di Google Meet. Chrome di Windows menjadi target uji pertama. [Persetujuan P01](../product/P01-Approval.md) menyimpan jejak keputusan dan rujukan baseline awal.
+
+Pemilik Produk mengesahkan ADR ini sebagai acuan stack prototipe M0 melalui PV-R76 pada 8 Desember 2026. P02 berlanjut dengan [ADR-002 — Arsitektur Audio](ADR-002-Audio-Architecture.md).
 
 ## Klien web M0
 
@@ -42,7 +46,7 @@ Pemilik Produk menyetujui WebSocket untuk koneksi antara browser dan server GoTa
 
 ## Tindak lanjut P02 dan M0
 
-1. Rinci rancangan audio browser pada ADR-002 dan pemilihan penyedia AI pada ADR-003.
+1. Rinci rancangan audio browser pada [ADR-002](ADR-002-Audio-Architecture.md) dan pemilihan penyedia AI pada ADR-003.
 2. Gunakan bukti M0 untuk menetapkan batas penerimaan dan menilai kesiapan stack untuk MVP.
 
 ## Bukti yang dibutuhkan pada M0
@@ -73,3 +77,4 @@ Pemilik Produk menyetujui WebSocket untuk koneksi antara browser dan server GoTa
 | 0.4.0 | 2026-12-08 | Catat persetujuan server GoTalk sebagai perantara audio M0 melalui PV-R73. |
 | 0.5.0 | 2026-12-08 | Catat persetujuan Node.js LTS dan TypeScript untuk server M0 melalui PV-R74. |
 | 0.6.0 | 2026-12-08 | Catat persetujuan WebSocket untuk koneksi browser dan server M0 melalui PV-R75. |
+| 1.0.0 | 2026-12-08 | Sahkan stack prototipe M0 dan mulai pembahasan ADR-002 melalui PV-R76. |
