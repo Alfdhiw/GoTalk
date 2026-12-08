@@ -1,7 +1,7 @@
 ---
 document_id: ADR-001
 title: Stack Teknologi GoTalk
-version: 0.4.0
+version: 0.5.0
 status: Draf
 task_status: Dalam Proses
 phase: P02 — Architecture Decision Records
@@ -26,6 +26,10 @@ GoTalk memakai pendekatan web-first berdasarkan PV-R71. Cakupan awal mencakup la
 
 Pemilik Produk menyetujui TypeScript, React, dan Vite sebagai stack klien web M0. Prototipe memakai satu halaman untuk status izin dan audio, transkrip, serta saran wawancara. Gunakan TypeScript sebagai bahasa, React untuk antarmuka, dan Vite untuk pengembangan serta build. Persetujuan ini dicatat melalui PV-R72.
 
+## Server M0
+
+Pemilik Produk menyetujui Node.js LTS dan TypeScript sebagai stack server M0. Server prototipe mengelola sesi, meneruskan audio ke penyedia transkripsi, dan mengukur latensi. Klien dan server dapat berbagi definisi tipe pesan sesi. Persetujuan dicatat melalui PV-R74. Versi mayor Node.js mengikuti pilihan rilis LTS saat proyek M0 disiapkan dan dicatat pada konfigurasi build.
+
 ## Jalur streaming audio M0
 
 **Browser → server GoTalk → penyedia transkripsi** disetujui melalui PV-R73. Browser mengirim audio dari tab Google Meet yang dipilih untuk wawancara berizin atau dari mikrofon untuk latihan. Jika analisis jawaban kandidat memerlukan mikrofon saat wawancara, izin terpisah mengikuti PRD Master.
@@ -34,7 +38,7 @@ Server meneruskan audio selama sesi aktif, menghentikan penerusan saat sesi bera
 
 ## Keputusan teknis yang masih ditinjau
 
-1. Tentukan stack server M0 dan protokol streaming antara browser dan server. Pemilihan penyedia dibahas pada ADR-003 dan rancangan audio browser pada ADR-002.
+1. Tentukan protokol streaming antara browser dan server. Pemilihan penyedia dibahas pada ADR-003 dan rancangan audio browser pada ADR-002.
 2. Gunakan bukti M0 untuk menetapkan batas penerimaan dan menilai kesiapan stack untuk MVP.
 
 ## Bukti yang dibutuhkan pada M0
@@ -61,3 +65,4 @@ Server meneruskan audio selama sesi aktif, menghentikan penerusan saat sesi bera
 | 0.2.0 | 2026-12-08 | Arahkan peninjauan ADR-001 ke stack web dan bukti M0 melalui PV-R71. |
 | 0.3.0 | 2026-12-08 | Catat persetujuan TypeScript, React, dan Vite untuk klien web M0 melalui PV-R72. |
 | 0.4.0 | 2026-12-08 | Catat persetujuan server GoTalk sebagai perantara audio M0 melalui PV-R73. |
+| 0.5.0 | 2026-12-08 | Catat persetujuan Node.js LTS dan TypeScript untuk server M0 melalui PV-R74. |
