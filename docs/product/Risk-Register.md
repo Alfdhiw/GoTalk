@@ -1,10 +1,10 @@
 ---
 document_id: GOTALK-P01-05
 title: Daftar Risiko — GoTalk
-version: 1.0.0
+version: 1.0.1
 status: Disetujui
 task_status: Selesai
-approved_at: 2026-12-07
+approved_at: 2026-12-08
 completed_at: 2026-12-07
 started_at: 2026-12-06
 owner: Pemilik Produk
@@ -34,6 +34,8 @@ Peninjauan dimulai melalui PV-R33 setelah Pemilik Produk menyetujui penutupan P0
 
 Dalam mode wawancara langsung, audio mentah digunakan sementara untuk transkripsi dan transkrip lengkap digunakan selama sesi sebagai konteks AI. Keduanya dihapus otomatis saat sesi berakhir. Jika riwayat sesi disimpan, isinya hanya tanggal dan durasi. Ketentuan retensi penyedia transkripsi perlu diperiksa sebelum penerapan. Aturan ini disetujui melalui PV-R35.
 
+Untuk cakupan web awal, uji bahwa GoTalk memproses audio yang diperlukan saja, berhenti saat izin berbagi berakhir, serta menahan audio dari sumber yang keliru. Periksa bahwa trek video tidak digunakan, dikirim atau disimpan. Rujukan platform PV-R71.
+
 ## RISK-02 — Data CV
 
 File CV asli dihapus otomatis setelah informasi relevan berhasil diekstrak. Pengguna dapat meninjau, mengedit, dan menghapus profil hasil ekstraksi. Keputusan ini disetujui melalui PV-R36.
@@ -50,6 +52,8 @@ Saat audio terputus atau pertanyaan tidak terbaca dengan jelas, GoTalk menampilk
 
 Uji putus audio dan pertanyaan yang tidak terbaca. Pastikan status muncul, saran ditahan hingga pertanyaan terbaca kembali, dan panggilan tetap berjalan.
 
+Untuk M0, uji izin audio tab Google Meet dan mikrofon di Chrome pada Windows. Catat apakah audio panggilan tetap terdengar saat penangkapan aktif, serta dampak gangguan dan latensi terhadap tampilan saran.
+
 ## RISK-05 — Pemantauan biaya 1 Month Pass
 
 Selama gelombang berbayar pertama 1 Month Pass, GoTalk memeriksa biaya AI aktual dan proyeksi biaya hingga akhir masa aktif setiap hari. Jika proyeksi melampaui dana tersedia, ikuti aturan penahanan pembelian dan perpanjangan PV-R32. Disetujui melalui PV-R39.
@@ -62,7 +66,7 @@ Uji dengan menyimulasikan penyedia AI tidak tersedia saat sesi berjalan. Pastika
 
 ## RISK-06 — Kunci API saat uji coba
 
-Untuk uji coba, kunci API utama GoTalk hanya dapat diakses oleh layanan server yang berwenang. Aplikasi desktop dapat menerima token sementara jika didukung penyedia. Jika kunci utama diduga bocor, segera cabut dan ganti sebelum layanan AI yang terdampak diaktifkan kembali. Pilihan produk penyimpanan kunci dan penyedia AI tetap terbuka. Disetujui melalui PV-R41.
+Untuk uji coba, kunci API utama GoTalk hanya dapat diakses oleh layanan server yang berwenang. Klien web dapat menerima token sementara jika didukung penyedia. Jika kunci utama diduga bocor, segera cabut dan ganti sebelum layanan AI yang terdampak diaktifkan kembali. Pilihan produk penyimpanan kunci dan penyedia AI tetap terbuka. Disetujui melalui PV-R41.
 
 ## RISK-07 — Minat membeli dan memperpanjang
 
@@ -79,3 +83,5 @@ Tinjau izin wawancara, aliran data kandidat, dan pencegahan jawaban rekaan terle
 ## Persetujuan
 
 Pemilik Produk menyetujui Daftar Risiko dan menutup P01-05. P01-06 dimulai dengan draf PRD Master GoTalk v0.1.0. Keputusan tercatat sebagai PV-R45. Pengujian mitigasi dan pemantauan risiko dilanjutkan selama pengembangan dan uji coba.
+
+Versi 1.0.1 menyelaraskan pengujian risiko audio browser dan istilah klien web dengan PV-R71 pada 8 Desember 2026.

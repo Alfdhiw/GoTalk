@@ -1,14 +1,14 @@
 ---
 document_id: GOTALK-P01-01-DECISIONS
 title: Daftar Keputusan Visi Produk
-version: 1.1.1
+version: 1.2.0
 status: Disetujui
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
 created_at: 2026-12-01
-updated_at: 2026-12-04
+updated_at: 2026-12-08
 language: id
-approved_at: 2026-12-03
+approved_at: 2026-12-08
 approved_by: Pemilik Produk
 dependencies:
   - ../../Product-Vision.md
@@ -16,7 +16,7 @@ dependencies:
 
 # Daftar Keputusan Visi Produk
 
-Daftar ini menjadi sumber keputusan utama untuk Visi Produk. Pemilik Produk menyetujui PV-D01–PV-D10 pada 3 Desember 2026 melalui instruksi "saya setujui semua untuk Product-Vision". Catatan persetujuan awal tersedia pada PV-R01 dalam [Log Peninjauan](Review-Log.md); PV-D09 mengikuti revisi PV-R02. Versi aktif 1.1.1 menautkan penjabaran PV-D07 yang disetujui pada MVP-D02 melalui PV-R07: jawaban ringkas utama dan jawaban panjang saat dibutuhkan. Arah kesepuluh keputusan serta definisi PV-D09 tidak berubah. Hipotesis, hasil riset, dan target yang belum diuji tetap belum tervalidasi.
+Daftar ini menjadi sumber keputusan utama untuk Visi Produk. Pemilik Produk menyetujui PV-D01–PV-D10 pada 3 Desember 2026 melalui instruksi "saya setujui semua untuk Product-Vision". Catatan persetujuan awal tersedia pada PV-R01 dalam [Log Peninjauan](Review-Log.md); PV-D09 mengikuti revisi PV-R02. Versi 1.1.1 menautkan penjabaran PV-D07 yang disetujui pada MVP-D02 melalui PV-R07: jawaban ringkas utama dan jawaban panjang saat dibutuhkan. Versi 1.2.0 mencatat revisi PV-D06 melalui PV-R71. Hipotesis, hasil riset, dan target yang belum diuji tetap belum tervalidasi.
 
 ## Ringkasan Keputusan
 
@@ -27,7 +27,7 @@ Daftar ini menjadi sumber keputusan utama untuk Visi Produk. Pemilik Produk meny
 | PV-D03 | Target pengguna utama | Lulusan baru / pencari kerja awal karier | Disetujui |
 | PV-D04 | Pasar geografis | Indonesia sebagai pasar awal | Disetujui |
 | PV-D05 | Dukungan bahasa | Bahasa Indonesia dan Inggris | Disetujui |
-| PV-D06 | Platform awal | Windows sebagai prioritas awal | Disetujui |
+| PV-D06 | Platform awal | Web-first dengan latihan di GoTalk dan asistensi berizin di Google Meet. Target uji pertama Chrome di Windows. | Disetujui melalui PV-R71 |
 | PV-D07 | Format output AI | Jawaban Hibrida | Disetujui |
 | PV-D08 | Segmentasi bisnis | B2C | Disetujui |
 | PV-D09 | North Star Metric | Aktivitas Wawancara Bermakna — penilaian setelah wawancara | Disetujui |
@@ -95,15 +95,11 @@ Daftar ini menjadi sumber keputusan utama untuk Visi Produk. Pemilik Produk meny
 
 ## PV-D06 — Platform Awal
 
-- **Konteks keputusan:** Perencanaan produk memerlukan usulan cakupan platform awal.
-- **Alternatif yang tersedia:** Belum ditentukan.
-- **Arah yang diusulkan:** Windows sebagai prioritas awal.
-- **Alasan:** Belum didokumentasikan secara rinci; keputusan disetujui melalui PV-R01.
-- **Trade-off:** Belum ditentukan.
-- **Keputusan final:** Windows sebagai prioritas awal.
-- **Tanggal persetujuan:** 2026-12-03.
-- **Pemberi persetujuan:** Pemilik Produk (pengguna).
-- **Bukti pendukung:** Persetujuan eksplisit melalui chat, "saya setujui semua untuk Product-Vision"; dicatat pada PV-R01 di [Log Peninjauan](Review-Log.md). Bukti validasi empiris belum dicatat.
+- **Keputusan awal** — Distribusi desktop dengan Windows sebagai prioritas, disetujui melalui PV-R01 pada 3 Desember 2026.
+- **Keputusan yang berlaku** — Akses web untuk latihan dan asistensi langsung berizin di Google Meet. Chrome di Windows menjadi target uji pertama.
+- **Alasan** — Pengguna dapat membuka GoTalk melalui browser tanpa memasang aplikasi GoTalk. M0 menguji alur izin, sumber audio dari tab yang dipilih, dan latensi saran.
+- **Tindak lanjut** — Evaluasi kompatibilitas browser dan platform rapat lain mengikuti bukti M0 dan prioritas roadmap.
+- **Persetujuan** — Pemilik Produk, 8 Desember 2026, PV-R71 dalam [Log Peninjauan](Review-Log.md).
 
 ## PV-D07 — Format Output AI
 
@@ -162,4 +158,4 @@ Daftar ini menjadi sumber keputusan utama untuk Visi Produk. Pemilik Produk meny
 | 1.0.0 | 2026-12-03 | Persetujuan eksplisit Pemilik Produk untuk PV-D01–PV-D10, termasuk catatan terbaru pada PV-D03, PV-D04, dan PV-D09; keputusan final dan rujukan PV-R01 dicatat | Disetujui |
 | 1.1.0 | 2026-12-03 | Merevisi PV-D09 menjadi penilaian manfaat setelah wawancara selesai; mengeluarkan hasil kelulusan dan keberhasilan wawancara serta menghapus jadwal penilaian awal bulan. Keputusan lain tetap berlaku. Rujukan: PV-R02 | Disetujui |
 | 1.1.1 | 2026-12-04 | Menautkan penjabaran PV-D07 ke MVP-D02 yang disetujui melalui PV-R07: jawaban ringkas utama dan jawaban panjang ketika dibutuhkan. Arah keputusan serta definisi PV-D09 tidak berubah | Disetujui |
-
+| 1.2.0 | 2026-12-08 | Revisi PV-D06 menjadi web-first dengan cakupan awal latihan dan Google Meet melalui PV-R71. | Disetujui |

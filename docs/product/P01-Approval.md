@@ -1,16 +1,16 @@
 ---
 document_id: GOTALK-P01-08
 title: Persetujuan Perencanaan Produk GoTalk
-version: 1.0.0
+version: 1.1.0
 status: Disetujui
 task_status: Selesai
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
 started_at: 2026-12-07
 created_at: 2026-12-07
-updated_at: 2026-12-07
+updated_at: 2026-12-08
 language: id
-approved_at: 2026-12-07
+approved_at: 2026-12-08
 approved_by: Pemilik Produk
 completed_at: 2026-12-07
 baseline_revision: e4fe17d59c48ca205beb9388e121af7e34fd0f12
@@ -26,9 +26,22 @@ dependencies:
 
 # Persetujuan Perencanaan Produk GoTalk
 
-Pemilik Produk menyetujui tujuh dokumen di bawah sebagai baseline GoTalk melalui PV-R70 pada 7 Desember 2026. P01-08 dan fase P01 selesai pada tanggal tersebut. Isi dokumen yang disetujui merujuk ke [commit e4fe17d](https://github.com/Alfdhiw/GoTalk/commit/e4fe17d59c48ca205beb9388e121af7e34fd0f12).
+Pemilik Produk menyetujui tujuh dokumen sebagai baseline awal GoTalk melalui PV-R70 pada 7 Desember 2026. P01-08 dan fase P01 selesai pada tanggal tersebut. Isi dokumen yang disetujui merujuk ke [commit e4fe17d](https://github.com/Alfdhiw/GoTalk/commit/e4fe17d59c48ca205beb9388e121af7e34fd0f12).
 
-## Dokumen baseline yang disetujui
+## Revisi platform yang disetujui pada 8 Desember 2026
+
+Pemilik Produk menyetujui GoTalk web-first dengan latihan wawancara di website dan asistensi wawancara langsung berizin di Google Meet sebagai cakupan awal. Chrome di Windows menjadi target uji pertama. Peserta mengakses pilot melalui situs web. M0 membuktikan pengambilan audio tab yang dipilih dan mengukur waktu hingga saran tampil. Revisi ini menjadi acuan untuk P02 dan pengembangan GoTalk.
+
+| Dokumen yang diselaraskan | Versi berlaku |
+|---|---|
+| [Visi Produk](Product-Vision.md) | 1.4.0 |
+| [Analisis Pasar & Pesaing](Market-Competitor-Analysis.md) | 1.1.7 |
+| [Cakupan Produk MVP](Product-Scope-MVP.md) | 1.1.0 |
+| [Daftar Risiko](Risk-Register.md) | 1.0.1 |
+| [PRD Master GoTalk](PRD-Master-GoTalk.md) | 1.1.0 |
+| [Product Roadmap](Product-Roadmap.md) | 1.1.0 |
+
+## Dokumen baseline awal yang disetujui pada 7 Desember 2026
 
 | Task | Dokumen | Versi | Persetujuan |
 |---|---|---|---|
@@ -42,8 +55,8 @@ Pemilik Produk menyetujui tujuh dokumen di bawah sebagai baseline GoTalk melalui
 
 ## Keputusan untuk dibawa ke tahap berikutnya
 
-- GoTalk memprioritaskan desktop Windows untuk persiapan, latihan, dan asistensi wawancara langsung yang diizinkan. Pembayaran dan penagihan mengikuti pekerjaan komersialisasi sesuai PV-R08.
-- Pilot gratis dibuka ketika fitur inti M2–M4 siap dan peserta dapat memasang versi uji Windows. Hasil pilot dipakai untuk menilai uji penjualan dan menyiapkan rilis umum pada M5 sesuai PV-R65–PV-R67.
+- GoTalk memprioritaskan latihan di website dan asistensi wawancara berizin di Google Meet sesuai PV-R71. Pembayaran dan penagihan mengikuti pekerjaan komersialisasi sesuai PV-R08.
+- Pilot gratis dibuka ketika fitur inti M2–M4 siap dan peserta dapat membuka situs web uji. Hasil pilot dipakai untuk menilai uji penjualan dan menyiapkan rilis umum pada M5 sesuai PV-R65–PV-R67 dan PV-R71.
 - Pemilik Produk menjadi penanggung jawab awal risiko RISK-01–RISK-08. Pengujian mitigasi mengikuti [Daftar Risiko](Risk-Register.md) dan [PRD Master](PRD-Master-GoTalk.md).
 
 ## Penyelarasan aturan pilot
@@ -82,3 +95,4 @@ P02 dimulai dengan [ADR-001 — Technology Stack](../architecture/ADR-001-Techno
 | 0.1.0 | 2026-12-07 | Buka peninjauan baseline P01 melalui PV-R68. | Draf |
 | 0.2.0 | 2026-12-07 | Catat penyelarasan dokumen biaya dengan PRD Master melalui PV-R69 dan perbarui versi acuan. | Draf |
 | 1.0.0 | 2026-12-07 | Setujui tujuh dokumen baseline, tutup P01, dan mulai P02 melalui PV-R70. | Disetujui |
+| 1.1.0 | 2026-12-08 | Catat revisi platform web-first dan versi dokumen yang berlaku melalui PV-R71. | Disetujui |

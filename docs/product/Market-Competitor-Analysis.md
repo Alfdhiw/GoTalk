@@ -1,16 +1,16 @@
 ---
 document_id: GOTALK-P01-02
 title: Analisis Pasar & Pesaing — GoTalk
-version: 1.1.6
+version: 1.1.7
 status: Disetujui
 task_status: Selesai
 completed_at: 2026-12-03
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
 created_at: 2026-12-03
-updated_at: 2026-12-04
+updated_at: 2026-12-08
 language: id
-approved_at: 2026-12-03
+approved_at: 2026-12-08
 approved_by: Pemilik Produk
 research_as_of: 2026-12-03
 dependencies:
@@ -23,7 +23,7 @@ dependencies:
 
 ## 1. Tujuan dan status pekerjaan
 
-P01-02 merangkum konteks pasar, pemetaan pesaing, dan rencana validasi untuk arah produk yang sudah disetujui pada P01-01. Dokumen versi **1.1.6 Disetujui** dan task tetap **Selesai** pada 3 Desember 2026 berdasarkan persetujuan hasil pada PV-R04. Penyelarasan urutan validasi dicatat melalui PV-R05 dalam [Log Peninjauan](supporting/product-vision/Review-Log.md); dimulainya P01-03 dicatat pada PV-R06 dan pembaruan referensi keputusan cakupannya pada PV-R07–PV-R10. Riwayat dimulainya P01-02 tetap pada PV-R03.
+P01-02 merangkum konteks pasar, pemetaan pesaing, dan rencana validasi untuk arah produk yang sudah disetujui pada P01-01. Temuan riset publik disetujui melalui PV-R04 dan P01-02 **Selesai** pada 3 Desember 2026. Versi 1.1.7 mencatat arah platform dan rencana validasi yang diselaraskan melalui PV-R71. Penyelarasan urutan validasi dicatat melalui PV-R05 dalam [Log Peninjauan](supporting/product-vision/Review-Log.md); dimulainya P01-03 dicatat pada PV-R06 dan pembaruan referensi keputusan cakupannya pada PV-R07–PV-R10. Riwayat dimulainya P01-02 tetap pada PV-R03.
 
 Riset awal dilakukan pada sumber publik per 3 Desember 2026. Belum ada wawancara calon pengguna, survei, transaksi uji, atau pengujian produk pesaing. Temuan awal tidak mengubah PV-D01–PV-D10 secara otomatis.
 
@@ -31,7 +31,7 @@ Penutupan menerima hasil riset publik beserta keterbatasan buktinya. Riset langs
 
 ## 2. Latar belakang dan cakupan
 
-Acuan produk adalah [Visi Produk](Product-Vision.md) dan [Daftar Keputusan](supporting/product-vision/Decision-Register.md): Copilot Wawancara AI, asistensi langsung berwenang dengan persiapan dasar, lulusan baru / pencari kerja awal karier di Indonesia, Bahasa Indonesia dan Inggris, Windows sebagai prioritas awal, dan B2C.
+Acuan produk adalah [Visi Produk](Product-Vision.md) dan [Daftar Keputusan](supporting/product-vision/Decision-Register.md): Copilot Wawancara AI, asistensi langsung berwenang dengan persiapan dasar, lulusan baru / pencari kerja awal karier di Indonesia, Bahasa Indonesia dan Inggris, web-first dengan latihan dan Google Meet sebagai cakupan awal, dan B2C.
 
 Cakupan awal riset:
 
@@ -59,7 +59,7 @@ Harga yang tidak terbaca tidak diisi dari perkiraan, blog pembanding, atau penge
 
 **Data publik:** ringkasan Kemnaker bertanggal 12 November 2026, berdasarkan Sakernas Agustus 2026, menyebut TPT nasional 4,75%. Informasi ini diperoleh dari teks yang terindeks; halaman tidak menghasilkan isi lengkap saat dibuka. Data digunakan sebagai konteks ketenagakerjaan dengan keterbatasan akses tersebut. [S01 — Profil Ketenagakerjaan Umum Agustus 2026](https://satudata.kemnaker.go.id/infografik/124).
 
-**Interpretasi awal:** data ketenagakerjaan memberi alasan untuk meneliti perjalanan pencarian kerja. Data tersebut belum menunjukkan berapa orang menghadapi masalah wawancara, memiliki akses Windows, mendapat izin asistensi, atau bersedia membayar. TPT bukan ukuran pasar layanan wawancara, dan seluruh penganggur tidak dapat diasumsikan menjadi pelanggan GoTalk.
+**Interpretasi awal:** data ketenagakerjaan memberi alasan untuk meneliti perjalanan pencarian kerja. Data tersebut belum menunjukkan berapa orang menghadapi masalah wawancara, memiliki perangkat dan browser yang sesuai, mendapat izin asistensi, atau bersedia membayar. TPT bukan ukuran pasar layanan wawancara, dan seluruh penganggur tidak dapat diasumsikan menjadi pelanggan GoTalk.
 
 | Ukuran | Definisi kerja untuk penelitian | Status |
 |---|---|---|
@@ -126,7 +126,7 @@ Prioritas pertama adalah memahami masalah pengguna. Pada responden tanpa pengala
 |---|---|---|---|
 | Masalah dan prioritas pengguna — utama | PV-A01–PV-A06, PV-A10 | Gali kekhawatiran wawancara pertama, persiapan aktual, serta tugas CV/proyek dan deskripsi pekerjaan pada aplikasi | Pisahkan pernyataan kekhawatiran dari kesulitan teramati; catat prioritas, dampak, alternatif, dan bukti yang berlawanan |
 | Konteks lulusan baru Indonesia dan keterbacaan Jawaban Hibrida — pendalaman utama | PV-A06, PV-A07, PV-A09, PV-A15 | Uji relevansi contoh proyek/magang bila ada dan pembacaan poin ringkas serta rincian tambahan dalam simulasi setelah aplikasi tersedia | Relevansi lokal, keterbacaan, fakta yang tidak sesuai, dan gangguan; belum membuktikan hasil wawancara nyata |
-| Bahasa dan perangkat | PV-A04, PV-A12, PV-A13 | Inventaris perangkat serta skenario bahasa yang benar-benar dibutuhkan | Kebutuhan bahasa, akses Windows, dan hambatan penggunaan |
+| Bahasa dan perangkat | PV-A04, PV-A12, PV-A13 | Inventaris perangkat serta skenario bahasa yang benar-benar dibutuhkan | Kebutuhan bahasa, akses browser, dan hambatan izin audio |
 | Kelayakan asistensi langsung | PV-A14 | Periksa aturan dari pihak perekrutan; tindak lanjuti peserta setelah mengalami sesi nyata | Bedakan dugaan peserta dari aturan yang terkonfirmasi; catat konteks izin dan frekuensi hanya jika bukti tersedia |
 | Kemauan membayar | PV-A11 | Gali pengeluaran aktual; uji penawaran setelah kebutuhan dipahami | Bukti perilaku, alternatif gratis, dan respons terhadap penawaran; harga belum ditetapkan |
 | Evaluasi dan penilaian setelah wawancara | PV-A08, PV-A16 | Uji pemahaman alur pada simulasi; evaluasi pengalaman dan cakupan respons setelah peserta benar-benar menggunakan GoTalk pada wawancara berwenang | Hasil simulasi diberi label terpisah; respons nyata, ketidakresponsan, serta penilaian positif/negatif belum tersedia |
@@ -211,7 +211,7 @@ Pertanyaan empiris berikut belum terjawab oleh persetujuan administratif:
 | Masalah mana yang paling penting bagi lulusan baru tanpa pengalaman wawancara? | PV-A01–PV-A10 | Setelah aplikasi tersedia, bandingkan kekhawatiran, persiapan aktual, dan kesulitan teramati pada simulasi |
 | Seberapa sering kandidat mendapat kesempatan asistensi yang diizinkan? | PV-A14, PV-D02 | Gali aturan dan pengalaman kandidat/perekrut |
 | Apa nilai berbayar yang dapat dibedakan dari alternatif gratis? | PV-A11, PV-D08 | Riset alternatif dan uji penawaran |
-| Apakah Windows serta Indonesia–Inggris sesuai perangkat dan bahasa pengguna? | PV-A12, PV-A13 | Inventaris perangkat dan kebutuhan bahasa pada persiapan serta simulasi |
+| Apakah akses web awal dan Bahasa Indonesia–Inggris sesuai perangkat dan kebutuhan pengguna? | PV-A12, PV-A13 | Inventaris perangkat dan kebutuhan bahasa pada persiapan serta simulasi |
 | Bagaimana memastikan penilaian setelah wawancara cukup mudah dipahami dan diisi? | PV-A16, PV-D09 | Uji pertanyaan dan alur penilaian |
 
 ## 13. Referensi dan tanggal pemeriksaan
@@ -242,3 +242,4 @@ Acuan internal: [Visi Produk](Product-Vision.md), [Daftar Keputusan](supporting/
 | 1.1.4 | 2026-12-04 | Menyinkronkan referensi Cakupan Produk MVP v0.4.0 dan keputusan analitik PV-R09; temuan sumber publik, rencana riset, serta status task P01-02 tidak berubah | Disetujui |
 | 1.1.5 | 2026-12-04 | Menyinkronkan persetujuan Cakupan Produk MVP v1.0.0 dan penutupan P01-03 melalui PV-R10; temuan publik, rencana riset, serta status task P01-02 tidak berubah | Disetujui |
 | 1.1.6 | 2026-12-04 | Menyinkronkan dimulainya P01-04 melalui PV-R11 tanpa mengubah temuan atau keputusan riset | Disetujui |
+| 1.1.7 | 2026-12-08 | Selaraskan konteks platform dan rencana riset perangkat dengan PV-R71. Temuan publik mengacu pada sumber bertanggal 3 Desember 2026. | Disetujui |

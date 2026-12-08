@@ -1,13 +1,13 @@
 ---
 document_id: ADR-001
 title: Stack Teknologi GoTalk
-version: 0.1.0
+version: 0.2.0
 status: Draf
 task_status: Dalam Proses
 phase: P02 — Architecture Decision Records
 owner: Pemilik Produk
 created_at: 2026-12-07
-updated_at: 2026-12-07
+updated_at: 2026-12-08
 language: id
 approved_at: null
 dependencies:
@@ -20,36 +20,32 @@ dependencies:
 
 ## Konteks
 
-GoTalk memprioritaskan desktop Windows untuk persiapan, latihan, dan asistensi wawancara langsung yang diizinkan. P02 dimulai melalui PV-R70 dengan [baseline P01](../product/P01-Approval.md). ADR ini menyiapkan peninjauan bahasa, runtime, dan framework desktop untuk M0 dan pengembangan MVP.
+GoTalk memakai pendekatan web-first berdasarkan PV-R71. Cakupan awal mencakup latihan wawancara di GoTalk dan asistensi langsung berizin di Google Meet. Chrome di Windows menjadi target uji pertama. [Persetujuan P01](../product/P01-Approval.md) menyimpan jejak keputusan dan rujukan baseline awal.
 
-## Usulan awal
+## Daftar keputusan teknis
 
-Roadmap Notion mencatat C#, .NET, WPF, dan MVVM sebagai arah awal. Versi runtime, pilihan framework desktop, dan alternatif yang relevan dibahas dalam ADR ini. Pemisahan komponen aplikasi dibahas dalam ADR-006.
+1. Tentukan bahasa, framework klien web, dan rancangan build yang sesuai untuk prototipe M0 dan MVP.
+2. Tinjau batas tanggung jawab klien web, layanan server, serta koneksi streaming ke penyedia AI. Pemilihan penyedia dibahas pada ADR-003 dan rancangan audio browser pada ADR-002.
+3. Gunakan bukti M0 untuk menyusun batas penerimaan serta kriteria peninjauan kembali stack.
 
-## Dasar evaluasi
+## Bukti yang dibutuhkan pada M0
 
-- Integrasi alur audio dan tampilan saran untuk prototipe M0.
-- Dukungan distribusi dan pembaruan aplikasi Windows.
-- Kemudahan pengembangan, pengujian, dan pemeliharaan oleh pengelola proyek.
-- Kesesuaian dengan batasan akses, privasi, dan retensi pada PRD Master.
-
-## Keputusan yang perlu ditinjau
-
-1. Bahasa, runtime, dan framework desktop yang akan diuji pada M0.
-2. Alternatif yang perlu dibandingkan serta alasan memilih opsi yang akan diuji.
-3. Bukti yang dikumpulkan pada M0 dan kondisi yang memicu peninjauan ulang pilihan.
-
-Arsitektur audio, AI, penyimpanan, keamanan, dan cloud dibahas dalam ADR masing-masing.
+- Tunjukkan alur izin eksplisit sebelum menerima audio tab Meet serta izin mikrofon yang diperlukan untuk latihan atau analisis jawaban.
+- Verifikasi hanya audio yang diperlukan masuk ke alur pemrosesan. Uji sumber yang salah, izin yang ditolak, dan berbagi yang dihentikan.
+- Ukur waktu dari akhir pertanyaan hingga saran tampil, respons tampilan saat sesi, dan apakah pengguna tetap dapat mendengar panggilan.
+- Catat kondisi uji, hasil, dan keterbatasan yang memengaruhi pilihan stack atau cakupan browser.
 
 ## Referensi
 
-- [Persetujuan Perencanaan Produk v1.0.0](../product/P01-Approval.md)
+- [Persetujuan Perencanaan Produk](../product/P01-Approval.md)
 - [PRD Master GoTalk](../product/PRD-Master-GoTalk.md)
 - [Product Roadmap](../product/Product-Roadmap.md)
-- [GoTalk Master Development Roadmap](https://app.notion.com/p/423fea28236f81a182e6e898b4c12d48)
+- [Screen sharing controls](https://developer.chrome.com/docs/web-platform/screen-sharing-controls)
+- [MediaDevices.getDisplayMedia()](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getDisplayMedia)
 
 ## Riwayat perubahan
 
 | Versi | Tanggal | Perubahan |
 |---|---|---|
 | 0.1.0 | 2026-12-07 | Buka draf ADR-001 setelah persetujuan P01 melalui PV-R70. |
+| 0.2.0 | 2026-12-08 | Arahkan peninjauan ADR-001 ke stack web dan bukti M0 melalui PV-R71. |

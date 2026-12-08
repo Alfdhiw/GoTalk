@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-03
 title: Cakupan Produk MVP — GoTalk
-version: 1.0.1
+version: 1.1.0
 status: Disetujui
 task_status: Selesai
 started_at: 2026-12-03
@@ -9,9 +9,9 @@ completed_at: 2026-12-04
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
 created_at: 2026-12-03
-updated_at: 2026-12-04
+updated_at: 2026-12-08
 language: id
-approved_at: 2026-12-04
+approved_at: 2026-12-08
 approved_by: Pemilik Produk
 dependencies:
   - Product-Vision.md
@@ -24,13 +24,13 @@ dependencies:
 
 ## 1. Tujuan dan status pekerjaan
 
-P01-03 dimulai pada 3 Desember 2026 melalui PV-R06. Keputusan cakupan, konfirmasi penundaan, dan rincian analitik mengikuti PV-R07–PV-R09 pada [Log Peninjauan](supporting/product-vision/Review-Log.md). Pemilik Produk kemudian menyatakan: "untuk P01-03 sekarang saya setujui semua dan tutup" pada 4 Desember 2026, dicatat melalui PV-R10. Dokumen versi **1.0.1 Disetujui** dan task **Selesai** pada 2026-12-04. Pembaruan 1.0.1 hanya menyinkronkan status tahap berikutnya; persetujuan cakupan tidak berubah.
+P01-03 dimulai pada 3 Desember 2026 melalui PV-R06. Keputusan cakupan, konfirmasi penundaan, dan rincian analitik mengikuti PV-R07–PV-R09 pada [Log Peninjauan](supporting/product-vision/Review-Log.md). Pemilik Produk kemudian menyatakan: "untuk P01-03 sekarang saya setujui semua dan tutup" pada 4 Desember 2026, dicatat melalui PV-R10. Dokumen versi **1.0.1 Disetujui** dan task **Selesai** pada 2026-12-04. Versi 1.1.0 mencatat revisi platform dan sasaran wawancara langsung awal melalui PV-R71.
 
 Tujuannya adalah mencatat batas produk minimum yang dipilih, penundaan yang disetujui, alasan prioritas, dan perilaku yang nantinya harus diperiksa. Dokumen ini bukan PRD final, desain UI, keputusan arsitektur, atau instruksi implementasi.
 
 ### 1.1 Ringkasan cakupan yang disetujui
 
-- **Arah yang sudah disetujui:** aplikasi desktop Windows, asistensi langsung berwenang terlebih dahulu dengan persiapan dasar, Bahasa Indonesia dan Inggris, format Jawaban Hibrida, serta penilaian manfaat setelah wawancara selesai.
+- **Arah yang sudah disetujui** — Website GoTalk mencakup latihan wawancara dan asistensi langsung berizin di Google Meet. Persiapan dasar, Bahasa Indonesia dan Inggris, Jawaban Hibrida, serta penilaian manfaat mengikuti keputusan cakupan terkait.
 - **Fokus yang dipilih:** persiapan dasar, asistensi wawancara berizin, Jawaban Hibrida, serta penilaian manfaat, dengan kontrol privasi dan penanganan kegagalan.
 - **Dua tambahan dalam MVP:** unggah CV **PDF saja** sebagai pelengkap pengisian profil kandidat beserta deskripsinya; analisis otomatis kualitas jawaban setelah sesi selain penilaian manfaat GoTalk.
 - **Konfirmasi PV-R08:** latihan wawancara AI lengkap dan analitik perkembangan juga masuk MVP; keduanya bukan fitur yang ditunda. Asistensi langsung tetap menjadi prioritas sesuai PV-D02, bukan beralih menjadi latihan terlebih dahulu.
@@ -56,8 +56,8 @@ PV-D01–PV-D10 tetap mengikuti Daftar Keputusan. MVP-D01–MVP-D06 pada bagian 
 |---|---|
 | Pengguna produk | Lulusan baru / pencari kerja awal karier di Indonesia sesuai PV-D03 dan PV-D04 |
 | Responden riset setelah aplikasi tersedia | Lulusan baru perguruan tinggi di Indonesia yang belum pernah mengikuti wawancara kerja; bukan perubahan target produk secara keseluruhan |
-| Platform dan bahasa | Desktop Windows; Bahasa Indonesia dan Inggris sesuai PV-D05 dan PV-D06. Versi Windows, perangkat minimum, dan kualitas bahasa perlu dirinci serta diuji pada tahap terkait |
-| Fokus penggunaan | Asistensi langsung yang diizinkan dengan persiapan dasar sesuai PV-D02; tidak memindahkan fokus menjadi latihan terlebih dahulu |
+| Platform dan bahasa | Web-first dengan Chrome di Windows sebagai target uji pertama. Latihan berjalan di GoTalk dan target wawancara langsung awal adalah Google Meet. Bahasa Indonesia dan Inggris mengikuti PV-D05. Cakupan kompatibilitas diperinci setelah pengujian. PV-D06 dan PV-R71. |
+| Fokus penggunaan | Asistensi langsung berizin di Google Meet dengan persiapan dasar sesuai PV-D02, serta latihan mandiri di GoTalk sesuai PV-R08 dan PV-R71. |
 | Hasil yang dituju | Bantuan komunikasi berbasis fakta kandidat, bukan jaminan lolos wawancara atau perekrutan |
 | Batas rilis | Cakupan MVP fungsional disetujui untuk menjadi acuan perencanaan berikutnya; bukan otomatis produk siap komersial atau persetujuan rilis |
 
@@ -95,7 +95,7 @@ Cakupan berikut menurunkan MVP-D01–MVP-D06 melalui PV-R07–PV-R09. Empat bela
 | MVP-F13 | Latihan wawancara AI lengkap | Sediakan alur latihan dengan pewawancara AI, pertanyaan, jawaban pengguna, dan umpan balik yang terkait konteks kandidat/pekerjaan. Bentuk interaksi, pertanyaan lanjutan, rubrik, durasi, serta cakupan materi dirinci dalam PRD; bukan dianggap sudah diuji. Sesi wajib diberi label latihan dan tidak masuk hitungan wawancara nyata PV-D09 | MVP-D01; PV-R08; PV-D01, PV-D02, PV-D05; PV-A02–PV-A05, PV-A12 |
 | MVP-F14 | Analitik perkembangan | Ikuti MVP-AN01–MVP-AN10 pada bagian 9.1: latihan/nyata terpisah, skor dan penjelasan per sesi untuk tiga aspek, kelompok pembanding kategori pertanyaan + posisi + bahasa, serta minimal tiga sesi sebanding untuk tren. Simpan hanya tanggal, jenis sesi, konteks pekerjaan, dan hasil analisis sampai pengguna menghapus; dukung hapus per sesi/seluruh riwayat. Analisis ulang hanya bila data jawaban masih tersedia secara sah, tanpa otomatis menyimpan jawaban | MVP-D01, MVP-D05, MVP-D06; PV-R08, PV-R09; PP-06, PP-09; PV-A08, PV-A16 |
 
-Kemampuan platform, instalasi Windows, perlindungan akses layanan/data, dan pengujian teknis tetap diperlukan untuk produk yang dapat digunakan. Pemilihan bahasa pemrograman, framework, model AI, layanan transkripsi, sumber audio, penyimpanan, serta metode autentikasi tidak ditentukan di P01-03.
+Rilis web memerlukan pengujian kompatibilitas browser, perlindungan akses layanan dan data, serta pengujian teknis. Pemilihan bahasa pemrograman, framework, model AI, layanan transkripsi, sumber audio, penyimpanan, serta metode autentikasi tidak ditentukan di P01-03.
 
 ## 6. Batas di luar MVP dan penundaan yang disetujui
 
@@ -107,7 +107,7 @@ Konfirmasi PV-R08 menjawab tiga opsi yang ditanyakan: latihan wawancara AI lengk
 | Laporan evaluasi lengkap | Ditunda sesuai MVP-D04; bukan bagian MVP awal | Analisis otomatis kualitas jawaban tetap masuk MVP-F12; laporan evaluasi lengkap berbeda dari analisis tersebut |
 | Analitik perkembangan | Masuk MVP-F14; mengikuti MVP-AN01–MVP-AN10 | Retensi analitik sampai pengguna menghapus dan dua cakupan penghapusan telah dipilih. Skala/rubrik, mekanisme akun, penyimpanan, serta pelaksanaan penghapusan tetap dirinci dalam PRD; pustaka rekaman tidak otomatis masuk |
 | Pembayaran | Ditunda: checkout, pembayaran langganan, dan penagihan | Penundaan dikonfirmasi PV-R08, bukan keputusan bahwa GoTalk selamanya gratis, model B2C dibatalkan, atau akses layanan boleh tanpa perlindungan. Estimasi biaya dan model bisnis tetap dibahas pada P01-04 |
-| Ekspansi platform dan bisnis | Tidak memasukkan mobile/macOS, admin perusahaan, dan integrasi ATS pada usulan awal | Mengikuti batas Visi Produk; bukan komitmen ekspansi baru |
+| Ekspansi platform dan bisnis | Cakupan awal memakai browser desktop dan Google Meet. Perluasan ke browser atau perangkat lain, Zoom, aplikasi native, admin perusahaan, dan integrasi ATS dibahas setelah evaluasi. | PV-D06 dan PV-R71 |
 | Otomatisasi pencarian kerja | Tidak memasukkan lamaran otomatis, pencarian lowongan, atau penulisan CV lengkap | Menjaga cakupan Copilot Wawancara AI, bukan seluruh fungsi Copilot Karier |
 | Pemrosesan AI offline penuh | Tidak memasukkan kemampuan offline penuh | Arah konseptual memprioritaskan cloud; ketahanan saat koneksi gagal tetap perlu ditangani |
 
@@ -198,7 +198,7 @@ Sepuluh keputusan berikut berasal dari jawaban bernomor Pemilik Produk pada **20
 - **P01-06 — PRD Induk GoTalk:** turunkan MVP-AN01–MVP-AN10 menjadi alur dan kasus uji; rinci skala/bobot/rubrik, metadata pembanding, label metode, minimum tiga sesi, penghapusan dan pembaruan tren, serta pemicu analisis ulang hanya saat jawaban tersedia secara sah. Jangan menambah penyimpanan jawaban tanpa keputusan terpisah atau mengubah PV-D09.
 - **P01-07 — Roadmap Produk:** masukkan latihan AI lengkap dan analitik perkembangan ke cakupan MVP, dengan prioritas asistensi langsung tetap mengikuti PV-D02; bedakan dari pembayaran dan laporan evaluasi lengkap yang menyusul. Urutan pembangunan perlu ditetapkan tanpa mengubah roadmap Notion otomatis atau menjadikan validasi pengguna prasyarat penutupan P01.
 - **P01-08 — Persetujuan Perencanaan Produk:** meninjau kelengkapan perencanaan dan asumsi yang masih terbuka; persetujuan fase tidak terjadi otomatis karena P01-03 dimulai.
-- **Tahap teknis terkait:** kelayakan sumber audio, keamanan akses, transkripsi, model AI, instalasi, penyimpanan, dan kontrol biaya masih perlu diputuskan serta diuji; belum ada mandat stack implementasi dari dokumen ini.
+- **Tahap teknis terkait:** kelayakan sumber audio, keamanan akses, transkripsi, model AI, distribusi web, penyimpanan, dan kontrol biaya masih perlu diputuskan serta diuji; belum ada mandat stack implementasi dari dokumen ini.
 
 Pada penutupan P01-03, dokumen P01-04–P01-08, PRD, ADR, dan kode aplikasi belum dibuat. P01-04 kemudian dimulai melalui PV-R11; status terkini terdapat pada [indeks](../INDEX.md).
 
@@ -230,3 +230,4 @@ Acuan lokal: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Market
 | 0.4.0 | 2026-12-04 | Mencatat sepuluh keputusan analitik melalui PV-R09 sebagai MVP-D06/MVP-AN01–MVP-AN10: pemisahan mode, tiga aspek, skor dan penjelasan per sesi, kelompok pembanding, data minimum, simpan sampai dihapus, dua cakupan penghapusan, minimum tiga sesi, serta analisis ulang bersyarat. Skala/bobot belum dipilih; task tetap Dalam Proses | Draf |
 | 1.0.0 | 2026-12-04 | Pemilik Produk menyetujui seluruh dokumen dan menutup P01-03 melalui PV-R10. Status menjadi Disetujui / Selesai dengan tanggal dan pemberi persetujuan; isi kemampuan, keputusan, aturan analitik, serta rincian PRD yang masih terbuka tidak diubah atau dianggap tervalidasi | Disetujui |
 | 1.0.1 | 2026-12-04 | Menyinkronkan dimulainya P01-04 melalui PV-R11; cakupan dan persetujuan P01-03 tidak berubah | Disetujui |
+| 1.1.0 | 2026-12-08 | Selaraskan platform web serta cakupan latihan dan Google Meet melalui PV-R71. | Disetujui |

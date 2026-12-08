@@ -1,10 +1,10 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 1.0.0
+version: 1.1.0
 status: Disetujui
 task_status: Selesai
-approved_at: 2026-12-07
+approved_at: 2026-12-08
 completed_at: 2026-12-07
 started_at: 2026-12-07
 owner: Pemilik Produk
@@ -12,11 +12,17 @@ owner: Pemilik Produk
 
 # PRD Master GoTalk
 
-GoTalk adalah aplikasi desktop Windows untuk persiapan, latihan, dan asistensi wawancara kerja dengan AI ketika diizinkan. Target riset langsung awal adalah lulusan baru perguruan tinggi di Indonesia yang belum pernah mengikuti wawancara kerja. Peserta mengelola fakta profil dan menjalankan sesi. Pemilik Produk mengoordinasikan pilot, biaya, dan tindak lanjut risiko. Sejak tahap awal, setiap peserta wajib memiliki akun GoTalk sendiri dan dapat mendaftar melalui jalur umum tanpa undangan. Kuota berlaku per akun dan peserta hanya dapat mengakses profil serta hasil analitik miliknya. Disetujui melalui PV-R48. Pengguna mendaftar dan masuk dengan email dan kata sandi. GoTalk mengirim tautan verifikasi ke email yang didaftarkan. Pendaftaran selesai saat verifikasi email berhasil dan kuota gratis langsung aktif. Metode ini tercatat pada PV-R61. Akses pengelola pilot terbatas pada statistik penggunaan, biaya, dan gangguan. Profil dan hasil analitik pribadi hanya dapat diakses oleh pemilik akun (PV-R64).
+GoTalk adalah aplikasi web untuk persiapan, latihan, dan asistensi wawancara kerja dengan AI ketika diizinkan. Google Meet adalah target wawancara langsung awal. Chrome di Windows menjadi target uji pertama sesuai PV-R71. Target riset langsung awal adalah lulusan baru perguruan tinggi di Indonesia yang belum pernah mengikuti wawancara kerja. Peserta mengelola fakta profil dan menjalankan sesi. Pemilik Produk mengoordinasikan pilot, biaya, dan tindak lanjut risiko. Sejak tahap awal, setiap peserta wajib memiliki akun GoTalk sendiri dan dapat mendaftar melalui jalur umum tanpa undangan. Kuota berlaku per akun dan peserta hanya dapat mengakses profil serta hasil analitik miliknya. Disetujui melalui PV-R48. Pengguna mendaftar dan masuk dengan email dan kata sandi. GoTalk mengirim tautan verifikasi ke email yang didaftarkan. Pendaftaran selesai saat verifikasi email berhasil dan kuota gratis langsung aktif. Metode ini tercatat pada PV-R61. Akses pengelola pilot terbatas pada statistik penggunaan, biaya, dan gangguan. Profil dan hasil analitik pribadi hanya dapat diakses oleh pemilik akun (PV-R64).
 
 ## Alur pengguna
 
-Daftar dengan email dan kata sandi → verifikasi melalui tautan email → masuk ke akun pribadi → isi profil dan konteks pekerjaan → tinjau fakta, termasuk hasil ekstraksi CV PDF jika digunakan → pilih latihan atau wawancara langsung → konfirmasi izin untuk sesi langsung → mulai, lihat status, dan akhiri sesi → beri penilaian manfaat dan tinjau analisis yang tersedia.
+Daftar dengan email dan kata sandi → verifikasi melalui tautan email → masuk ke akun pribadi → isi profil dan konteks pekerjaan → tinjau fakta, termasuk hasil ekstraksi CV PDF jika digunakan → pilih latihan atau wawancara langsung di Google Meet → konfirmasi izin wawancara dan pilih tab Meet dengan audio, atau izinkan mikrofon untuk latihan → mulai, lihat status, dan akhiri sesi → beri penilaian manfaat dan tinjau analisis yang tersedia.
+
+## Sumber audio di browser
+
+- **Latihan** — Jalankan sesi di situs GoTalk dengan mikrofon yang diizinkan pengguna untuk latihan bersuara.
+- **Wawancara langsung** — Setelah pengguna mengonfirmasi izin asistensi, minta pengguna memilih tab Google Meet dan mengizinkan audio tab. Minta izin mikrofon secara terpisah jika diperlukan untuk analisis jawaban kandidat. Proses audio yang diperlukan untuk sesi. Gunakan indikator penangkapan aktif dan hentikan pengambilan saat sesi diakhiri atau berbagi dihentikan.
+- **Kriteria uji** — Pada Chrome di Windows, verifikasi audio berasal dari tab yang dipilih, panggilan tetap terdengar, dan video tidak dikirim atau disimpan. Uji penolakan izin, pilihan tanpa audio, serta berbagi yang dihentikan. Pertahankan kuota jika asistensi belum berhasil dimulai sesuai PRD-09.
 
 ## Kebutuhan fungsional
 
@@ -113,3 +119,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | 0.18.0 | 2026-12-07 | PV-R62 menetapkan fitur Lupa Kata Sandi melalui email terverifikasi. |
 | 0.19.0 | 2026-12-07 | PV-R63 menetapkan tampilan ringkas saran dan akses ke detail. |
 | 1.0.0 | 2026-12-07 | PV-R64 menetapkan penilaian manfaat, arah rubrik, dan batas akses pengelola pilot serta menutup P01-06. |
+| 1.1.0 | 2026-12-08 | Catat platform web, alur izin audio browser, serta cakupan awal latihan dan Google Meet melalui PV-R71. |

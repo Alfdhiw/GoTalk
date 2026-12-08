@@ -1,16 +1,16 @@
 ---
 document_id: GOTALK-P01-01
 title: Visi Produk — GoTalk
-version: 1.3.3
+version: 1.4.0
 status: Disetujui
 task_status: Selesai
 completed_at: 2026-12-03
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
 created_at: 2026-12-01
-updated_at: 2026-12-04
+updated_at: 2026-12-08
 language: id
-approved_at: 2026-12-03
+approved_at: 2026-12-08
 approved_by: Pemilik Produk
 dependencies:
   - supporting/product-vision/Decision-Register.md
@@ -31,6 +31,8 @@ Revisi 1.2.0 mencatat penyelarasan urutan validasi yang diinstruksikan Pemilik P
 
 Versi 1.3.3 menyinkronkan dimulainya [P01-04 — Biaya AI & Model Bisnis](AI-Cost-Business-Model.md) sebagai Draf / Dalam Proses melalui PV-R11. Seluruh [Cakupan Produk MVP](Product-Scope-MVP.md) disetujui dan task P01-03 ditutup melalui PV-R10. Empat belas kemampuan, MVP-D01–MVP-D06, dan MVP-AN01–MVP-AN10 tetap mengikuti PV-R07–PV-R09. Rincian PRD tetap terbuka dan seluruh 16 hipotesis belum tervalidasi.
 
+Versi 1.4.0 mencatat revisi PV-D06 melalui PV-R71 pada 8 Desember 2026. GoTalk menjadi web-first dengan latihan wawancara dan asistensi berizin di Google Meet sebagai cakupan awal. Chrome di Windows menjadi target uji pertama.
+
 Kosakata status:
 - **Dasar:** sudah tercantum dalam ide atau roadmap awal; belum tentu disetujui secara formal.
 - **Diusulkan:** rekomendasi untuk ditinjau.
@@ -46,14 +48,14 @@ Riset sumber publik telah dicatat dalam [Analisis Pasar & Pesaing](Market-Compet
 |---|---|---|
 | Nama produk | GoTalk | Disetujui |
 | Kategori | Copilot Wawancara AI, dalam kategori Asisten Wawancara & Karier AI sesuai istilah roadmap | Disetujui; PV-D01 |
-| Bentuk produk | Aplikasi desktop | Disetujui sebagai arah produk |
+| Bentuk produk | Aplikasi web | Disetujui; PV-R71 |
 | Pelanggan utama | Lulusan baru / pencari kerja awal karier | Disetujui; PV-D03; hipotesis pasar belum divalidasi |
-| Platform awal | Windows sebagai prioritas awal | Disetujui; PV-D06 |
+| Platform awal | Browser desktop, dengan Chrome di Windows sebagai target uji pertama | Disetujui; PV-D06, PV-R71 |
 | Segmen bisnis awal | B2C | Disetujui; PV-D08 |
 | Geografi pasar | Indonesia sebagai pasar awal | Disetujui; PV-D04; hipotesis pasar belum divalidasi |
 | Bahasa | Bahasa Indonesia dan Inggris | Disetujui; PV-D05; kualitas masih perlu diuji |
 | Pemrosesan AI | Pendekatan yang memprioritaskan cloud | Disetujui sebagai arah konseptual; arsitektur ditetapkan melalui ADR |
-| Distribusi | Installer desktop | Disetujui sebagai arah produk; rincian implementasi menyusul |
+| Distribusi | Akses melalui situs web GoTalk | Disetujui; PV-R71 |
 
 ### 1.1 Alternatif positioning
 
@@ -65,7 +67,7 @@ Identitas yang disetujui adalah B. PV-D02 menetapkan asistensi langsung terlebih
 
 ## 2. Gambaran umum produk
 
-Definisi produk yang disetujui: GoTalk adalah aplikasi desktop bertenaga AI yang membantu pencari kerja mempersiapkan diri, berlatih, memahami, dan menjalani wawancara menggunakan saran yang didasarkan pada pengalaman, keterampilan, dan target pekerjaan yang telah diverifikasi.
+Definisi produk yang disetujui: GoTalk adalah aplikasi web bertenaga AI yang membantu pencari kerja mempersiapkan diri, berlatih, memahami, dan menjalani wawancara menggunakan saran yang didasarkan pada pengalaman, keterampilan, dan target pekerjaan yang telah diverifikasi.
 
 Chatbot biasanya mengharuskan pengguna memberikan konteks secara manual; GoTalk bertujuan mengurangi beban tersebut dengan menghubungkan informasi kandidat yang relevan dengan konteks wawancara atau latihan yang sedang berlangsung. Ini adalah hipotesis produk, bukan keunggulan kompetitif yang telah diverifikasi.
 
@@ -253,7 +255,7 @@ PV-D09 mengikuti revisi terbaru pada PV-R02. Keputusan lainnya tetap mengikuti P
 | PV-D03 | Target pengguna utama | Lulusan baru / pencari kerja awal karier | Disetujui |
 | PV-D04 | Pasar geografis | Indonesia sebagai pasar awal | Disetujui |
 | PV-D05 | Dukungan bahasa | Bahasa Indonesia dan Inggris | Disetujui |
-| PV-D06 | Platform awal | Windows sebagai prioritas awal | Disetujui |
+| PV-D06 | Platform awal | Web-first dengan latihan di GoTalk dan asistensi berizin di Google Meet. Chrome di Windows menjadi target uji pertama. | Disetujui melalui PV-R71 |
 | PV-D07 | Format output AI | Jawaban Hibrida | Disetujui |
 | PV-D08 | Segmentasi bisnis | B2C | Disetujui |
 | PV-D09 | North Star Metric | Aktivitas Wawancara Bermakna — penilaian setelah wawancara | Disetujui |
@@ -288,7 +290,7 @@ Checklist persetujuan berdasarkan instruksi Pemilik Produk:
 - [x] Hasil P01-02 Disetujui dan task ditutup melalui PV-R04; riset langsung ditunda sampai aplikasi tersedia, tanpa mengubah status validasi hipotesis.
 - [x] Urutan validasi diselaraskan melalui PV-R05: bukti langsung pengguna bukan prasyarat persetujuan final fase P01; rencana validasi dan hipotesis yang belum teruji tetap harus terlihat.
 
-Dokumen versi 1.3.3 tetap Disetujui; arah produk dan urutan validasi tidak berubah. P01-01/P01-02 tetap Selesai pada 3 Desember 2026. [P01-03 — Cakupan Produk MVP](Product-Scope-MVP.md) Disetujui dan task Selesai melalui PV-R10. [P01-04](AI-Cost-Business-Model.md) dimulai sebagai Draf / Dalam Proses melalui PV-R11. Fase P01 belum ditutup dan hipotesis belum tervalidasi.
+Versi 1.4.0 disetujui untuk perubahan platform melalui PV-R71. Fase P01 selesai melalui PV-R70. Pengujian platform web berlanjut pada P02 dan M0. Seluruh 16 hipotesis masih berstatus Belum Divalidasi.
 
 ### 13.1 Urutan perencanaan, pengembangan, dan validasi
 
@@ -318,3 +320,4 @@ Rencana ini menjadi acuan untuk dokumen roadmap lokal ketika dibuat pada P01-07.
 | 1.3.1 | 2026-12-04 | Menyinkronkan sepuluh aturan analitik MVP-D06/MVP-AN01–MVP-AN10 melalui PV-R09, termasuk minimum tiga sesi, retensi sampai dihapus, dan analisis ulang bersyarat tanpa menambah penyimpanan jawaban. PV-D09, status hipotesis, dan urutan validasi tidak berubah; P01-03 belum ditutup | Disetujui |
 | 1.3.2 | 2026-12-04 | Menyinkronkan persetujuan seluruh Cakupan Produk MVP v1.0.0 dan penutupan P01-03 melalui PV-R10. Cakupan, PV-D09, hipotesis, serta urutan validasi tidak berubah; P01-04 tetap Direncanakan | Disetujui |
 | 1.3.3 | 2026-12-04 | Menyinkronkan dimulainya P01-04 melalui PV-R11; arah dan keputusan produk tetap berlaku | Disetujui |
+| 1.4.0 | 2026-12-08 | Revisi PV-D06 menjadi web-first dengan latihan dan Google Meet sebagai cakupan awal melalui PV-R71. | Disetujui |
