@@ -1,7 +1,7 @@
 ---
 document_id: ADR-001
 title: Stack Teknologi GoTalk
-version: 0.3.0
+version: 0.4.0
 status: Draf
 task_status: Dalam Proses
 phase: P02 — Architecture Decision Records
@@ -26,16 +26,23 @@ GoTalk memakai pendekatan web-first berdasarkan PV-R71. Cakupan awal mencakup la
 
 Pemilik Produk menyetujui TypeScript, React, dan Vite sebagai stack klien web M0. Prototipe memakai satu halaman untuk status izin dan audio, transkrip, serta saran wawancara. Gunakan TypeScript sebagai bahasa, React untuk antarmuka, dan Vite untuk pengembangan serta build. Persetujuan ini dicatat melalui PV-R72.
 
+## Jalur streaming audio M0
+
+**Browser → server GoTalk → penyedia transkripsi** disetujui melalui PV-R73. Browser mengirim audio dari tab Google Meet yang dipilih untuk wawancara berizin atau dari mikrofon untuk latihan. Jika analisis jawaban kandidat memerlukan mikrofon saat wawancara, izin terpisah mengikuti PRD Master.
+
+Server meneruskan audio selama sesi aktif, menghentikan penerusan saat sesi berakhir, dan mencatat waktu per tahap. Kunci API utama hanya dapat diakses oleh layanan server yang berwenang sesuai PRD-04. Penghapusan audio mentah dan transkrip lengkap mengikuti PRD Master.
+
 ## Keputusan teknis yang masih ditinjau
 
-1. Tentukan batas tanggung jawab klien web dan server serta jalur streaming ke penyedia AI. Pemilihan penyedia dibahas pada ADR-003 dan rancangan audio browser pada ADR-002.
+1. Tentukan stack server M0 dan protokol streaming antara browser dan server. Pemilihan penyedia dibahas pada ADR-003 dan rancangan audio browser pada ADR-002.
 2. Gunakan bukti M0 untuk menetapkan batas penerimaan dan menilai kesiapan stack untuk MVP.
 
 ## Bukti yang dibutuhkan pada M0
 
 - Tunjukkan alur izin eksplisit sebelum menerima audio tab Meet serta izin mikrofon yang diperlukan untuk latihan atau analisis jawaban.
 - Verifikasi hanya audio yang diperlukan masuk ke alur pemrosesan. Uji sumber yang salah, izin yang ditolak, dan berbagi yang dihentikan.
-- Ukur waktu dari akhir pertanyaan hingga saran tampil, respons tampilan saat sesi, dan apakah pengguna tetap dapat mendengar panggilan.
+- Ukur waktu dari akhir pertanyaan hingga saran tampil, latensi tiap tahap termasuk penerusan audio di server, respons tampilan, dan apakah pengguna tetap dapat mendengar panggilan.
+- Verifikasi bahwa server berhenti meneruskan audio saat sesi berakhir.
 - Catat kondisi uji, hasil, dan keterbatasan yang memengaruhi pilihan stack atau cakupan browser.
 
 ## Referensi
@@ -53,3 +60,4 @@ Pemilik Produk menyetujui TypeScript, React, dan Vite sebagai stack klien web M0
 | 0.1.0 | 2026-12-07 | Buka draf ADR-001 setelah persetujuan P01 melalui PV-R70. |
 | 0.2.0 | 2026-12-08 | Arahkan peninjauan ADR-001 ke stack web dan bukti M0 melalui PV-R71. |
 | 0.3.0 | 2026-12-08 | Catat persetujuan TypeScript, React, dan Vite untuk klien web M0 melalui PV-R72. |
+| 0.4.0 | 2026-12-08 | Catat persetujuan server GoTalk sebagai perantara audio M0 melalui PV-R73. |
