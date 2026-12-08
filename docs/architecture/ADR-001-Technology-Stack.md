@@ -1,7 +1,7 @@
 ---
 document_id: ADR-001
 title: Stack Teknologi GoTalk
-version: 0.5.0
+version: 0.6.0
 status: Draf
 task_status: Dalam Proses
 phase: P02 — Architecture Decision Records
@@ -36,9 +36,13 @@ Pemilik Produk menyetujui Node.js LTS dan TypeScript sebagai stack server M0. Se
 
 Server meneruskan audio selama sesi aktif, menghentikan penerusan saat sesi berakhir, dan mencatat waktu per tahap. Kunci API utama hanya dapat diakses oleh layanan server yang berwenang sesuai PRD-04. Penghapusan audio mentah dan transkrip lengkap mengikuti PRD Master.
 
-## Keputusan teknis yang masih ditinjau
+## Koneksi klien dan server M0
 
-1. Tentukan protokol streaming antara browser dan server. Pemilihan penyedia dibahas pada ADR-003 dan rancangan audio browser pada ADR-002.
+Pemilik Produk menyetujui WebSocket untuk koneksi antara browser dan server GoTalk di M0. Browser mengirim potongan audio. Server mengirim kembali transkrip, saran, dan status sesi melalui koneksi yang sama. M0 menguji antrean audio saat jaringan melambat dan perilaku sesi saat koneksi putus. Persetujuan dicatat melalui PV-R75.
+
+## Tindak lanjut P02 dan M0
+
+1. Rinci rancangan audio browser pada ADR-002 dan pemilihan penyedia AI pada ADR-003.
 2. Gunakan bukti M0 untuk menetapkan batas penerimaan dan menilai kesiapan stack untuk MVP.
 
 ## Bukti yang dibutuhkan pada M0
@@ -47,6 +51,7 @@ Server meneruskan audio selama sesi aktif, menghentikan penerusan saat sesi bera
 - Verifikasi hanya audio yang diperlukan masuk ke alur pemrosesan. Uji sumber yang salah, izin yang ditolak, dan berbagi yang dihentikan.
 - Ukur waktu dari akhir pertanyaan hingga saran tampil, latensi tiap tahap termasuk penerusan audio di server, respons tampilan, dan apakah pengguna tetap dapat mendengar panggilan.
 - Verifikasi bahwa server berhenti meneruskan audio saat sesi berakhir.
+- Uji antrean potongan audio saat jaringan melambat serta status dan pemulihan sesi saat koneksi terputus sesuai PRD Master.
 - Catat kondisi uji, hasil, dan keterbatasan yang memengaruhi pilihan stack atau cakupan browser.
 
 ## Referensi
@@ -56,6 +61,7 @@ Server meneruskan audio selama sesi aktif, menghentikan penerusan saat sesi bera
 - [Product Roadmap](../product/Product-Roadmap.md)
 - [Screen sharing controls](https://developer.chrome.com/docs/web-platform/screen-sharing-controls)
 - [MediaDevices.getDisplayMedia()](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getDisplayMedia)
+- [WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSocket)
 
 ## Riwayat perubahan
 
@@ -66,3 +72,4 @@ Server meneruskan audio selama sesi aktif, menghentikan penerusan saat sesi bera
 | 0.3.0 | 2026-12-08 | Catat persetujuan TypeScript, React, dan Vite untuk klien web M0 melalui PV-R72. |
 | 0.4.0 | 2026-12-08 | Catat persetujuan server GoTalk sebagai perantara audio M0 melalui PV-R73. |
 | 0.5.0 | 2026-12-08 | Catat persetujuan Node.js LTS dan TypeScript untuk server M0 melalui PV-R74. |
+| 0.6.0 | 2026-12-08 | Catat persetujuan WebSocket untuk koneksi browser dan server M0 melalui PV-R75. |
