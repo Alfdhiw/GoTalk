@@ -6,7 +6,7 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 
 **Persetujuan dokumentasi.** PV-R70 mencatat persetujuan awal P01. Pada 8 Desember 2026, PV-R71 menetapkan platform web-first dengan latihan dan Google Meet sebagai cakupan awal. Versi yang berlaku tercantum di bawah. Seluruh 16 hipotesis berstatus Belum Divalidasi. Riwayat tersedia di [Log Peninjauan](product/supporting/product-vision/Review-Log.md).
 
-**Urutan validasi:** perencanaan dan persetujuan final P01 → pengembangan aplikasi → riset langsung setelah aplikasi tersedia. Bukti langsung pengguna bukan prasyarat penutupan P01; kelengkapan perencanaan dan persetujuan eksplisit tetap diperlukan. Lihat [Visi Produk bagian 13.1](product/Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi). P01 selesai pada 7 Desember 2026. P02 sedang berjalan dengan draf ADR-001 untuk stack web.
+**Urutan validasi:** perencanaan dan persetujuan final P01 → pengembangan aplikasi → riset langsung setelah aplikasi tersedia. Bukti langsung pengguna bukan prasyarat penutupan P01; kelengkapan perencanaan dan persetujuan eksplisit tetap diperlukan. Lihat [Visi Produk bagian 13.1](product/Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi). P01 selesai pada 7 Desember 2026. P02 sedang berjalan. ADR-001 mencatat persetujuan stack klien web M0 melalui PV-R72.
 
 ## Status Task
 
@@ -31,7 +31,7 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 | GOTALK-P01-01 | Visi Produk | [product/Product-Vision.md](product/Product-Vision.md) | 1.4.0 | Disetujui | P01 | [Daftar Keputusan](product/supporting/product-vision/Decision-Register.md); [Daftar Asumsi](product/supporting/product-vision/Assumption-Register.md); [Log Peninjauan](product/supporting/product-vision/Review-Log.md) |
 | GOTALK-P01-01-DECISIONS | Daftar Keputusan | [product/supporting/product-vision/Decision-Register.md](product/supporting/product-vision/Decision-Register.md) | 1.2.0 | Disetujui | P01 | [Visi Produk](product/Product-Vision.md) |
 | GOTALK-P01-01-ASSUMPTIONS | Daftar Asumsi | [product/supporting/product-vision/Assumption-Register.md](product/supporting/product-vision/Assumption-Register.md) | 0.4.7 | Draf | P01 | [Visi Produk](product/Product-Vision.md) |
-| GOTALK-P01-01-REVIEWS | Log Peninjauan | [product/supporting/product-vision/Review-Log.md](product/supporting/product-vision/Review-Log.md) | 1.60.0 | Draf | P01 | [Visi Produk](product/Product-Vision.md) |
+| GOTALK-P01-01-REVIEWS | Log Peninjauan | [product/supporting/product-vision/Review-Log.md](product/supporting/product-vision/Review-Log.md) | 1.61.0 | Draf | P01 | [Visi Produk](product/Product-Vision.md) |
 | GOTALK-DOC-TEMPLATE | Template Dokumen | [templates/Document-Template.md](templates/Document-Template.md) | 0.1.0 | Draf | P01 | Tidak ada |
 | GOTALK-P01-02 | Analisis Pasar & Pesaing | [product/Market-Competitor-Analysis.md](product/Market-Competitor-Analysis.md) | 1.1.7 | Disetujui | P01 | [Visi Produk](product/Product-Vision.md); [Daftar Keputusan](product/supporting/product-vision/Decision-Register.md); [Daftar Asumsi](product/supporting/product-vision/Assumption-Register.md) |
 | GOTALK-P01-03 | Cakupan Produk MVP | [product/Product-Scope-MVP.md](product/Product-Scope-MVP.md) | 1.1.0 | Disetujui | P01 | [Visi Produk](product/Product-Vision.md); [Analisis Pasar & Pesaing](product/Market-Competitor-Analysis.md); [Daftar Keputusan](product/supporting/product-vision/Decision-Register.md); [Daftar Asumsi](product/supporting/product-vision/Assumption-Register.md) |
@@ -40,4 +40,4 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 | GOTALK-P01-06 | PRD Master GoTalk | [product/PRD-Master-GoTalk.md](product/PRD-Master-GoTalk.md) | 1.1.0 | Disetujui | P01 | P01-01 hingga P01-05 |
 | GOTALK-P01-07 | Product Roadmap | [product/Product-Roadmap.md](product/Product-Roadmap.md) | 1.1.0 | Disetujui | P01 | P01-06 |
 | GOTALK-P01-08 | Persetujuan Perencanaan Produk | [product/P01-Approval.md](product/P01-Approval.md) | 1.1.0 | Disetujui | P01 | P01-01 hingga P01-07 |
-| ADR-001 | Stack Teknologi | [architecture/ADR-001-Technology-Stack.md](architecture/ADR-001-Technology-Stack.md) | 0.2.0 | Draf | P02 | [Persetujuan P01](product/P01-Approval.md) |
+| ADR-001 | Stack Teknologi | [architecture/ADR-001-Technology-Stack.md](architecture/ADR-001-Technology-Stack.md) | 0.3.0 | Draf | P02 | [Persetujuan P01](product/P01-Approval.md) |

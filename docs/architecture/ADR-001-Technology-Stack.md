@@ -1,7 +1,7 @@
 ---
 document_id: ADR-001
 title: Stack Teknologi GoTalk
-version: 0.2.0
+version: 0.3.0
 status: Draf
 task_status: Dalam Proses
 phase: P02 — Architecture Decision Records
@@ -22,11 +22,14 @@ dependencies:
 
 GoTalk memakai pendekatan web-first berdasarkan PV-R71. Cakupan awal mencakup latihan wawancara di GoTalk dan asistensi langsung berizin di Google Meet. Chrome di Windows menjadi target uji pertama. [Persetujuan P01](../product/P01-Approval.md) menyimpan jejak keputusan dan rujukan baseline awal.
 
-## Daftar keputusan teknis
+## Klien web M0
 
-1. Tentukan bahasa, framework klien web, dan rancangan build yang sesuai untuk prototipe M0 dan MVP.
-2. Tinjau batas tanggung jawab klien web, layanan server, serta koneksi streaming ke penyedia AI. Pemilihan penyedia dibahas pada ADR-003 dan rancangan audio browser pada ADR-002.
-3. Gunakan bukti M0 untuk menyusun batas penerimaan serta kriteria peninjauan kembali stack.
+Pemilik Produk menyetujui TypeScript, React, dan Vite sebagai stack klien web M0. Prototipe memakai satu halaman untuk status izin dan audio, transkrip, serta saran wawancara. Gunakan TypeScript sebagai bahasa, React untuk antarmuka, dan Vite untuk pengembangan serta build. Persetujuan ini dicatat melalui PV-R72.
+
+## Keputusan teknis yang masih ditinjau
+
+1. Tentukan batas tanggung jawab klien web dan server serta jalur streaming ke penyedia AI. Pemilihan penyedia dibahas pada ADR-003 dan rancangan audio browser pada ADR-002.
+2. Gunakan bukti M0 untuk menetapkan batas penerimaan dan menilai kesiapan stack untuk MVP.
 
 ## Bukti yang dibutuhkan pada M0
 
@@ -49,3 +52,4 @@ GoTalk memakai pendekatan web-first berdasarkan PV-R71. Cakupan awal mencakup la
 |---|---|---|
 | 0.1.0 | 2026-12-07 | Buka draf ADR-001 setelah persetujuan P01 melalui PV-R70. |
 | 0.2.0 | 2026-12-08 | Arahkan peninjauan ADR-001 ke stack web dan bukti M0 melalui PV-R71. |
+| 0.3.0 | 2026-12-08 | Catat persetujuan TypeScript, React, dan Vite untuk klien web M0 melalui PV-R72. |
