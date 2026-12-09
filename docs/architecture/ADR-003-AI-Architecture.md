@@ -1,7 +1,7 @@
 ---
 document_id: ADR-003
 title: Arsitektur AI GoTalk
-version: 0.1.0
+version: 0.2.0
 status: Draf
 task_status: Dalam Proses
 ---
@@ -20,7 +20,18 @@ Akurasi transkripsi Bahasa Indonesia dan percakapan campuran Indonesia–Inggris
 
 Kandidat perlu mendukung transkripsi streaming. Setelah penyedia dipilih, tetapkan format audio dan laju sampel di [ADR-002](ADR-002-Audio-Architecture.md) sesuai PV-R80.
 
+## Kandidat uji awal (PV-R82)
+
+Soniox (`stt-rt-v6`) diuji terlebih dahulu, dengan Deepgram Nova-3 Multilingual sebagai pembanding. Gunakan rekaman simulasi yang sama untuk menilai akurasi Bahasa Indonesia dan campuran Indonesia–Inggris, latensi, serta biaya.
+
+| Kandidat | Estimasi STT per jam, satu aliran |
+|---|---:|
+| Soniox streaming | US$0,12, perkiraan berbasis token |
+| Deepgram Nova-3 Multilingual | US$0,35, dibulatkan dari tarif publik per menit |
+
+Rujukan tarif per 9 Desember 2026. [Soniox](https://soniox.com/pricing) · [Deepgram](https://deepgram.com/pricing)
+
 ## Keputusan terbuka
 
-- Kandidat dan penyedia transkripsi untuk M0.
+- Penyedia transkripsi M0 berdasarkan hasil uji.
 - Model pembuat saran, prompt, integrasi penyedia, dan penanganan gangguan.
