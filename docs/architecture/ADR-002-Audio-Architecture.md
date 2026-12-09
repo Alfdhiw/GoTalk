@@ -1,7 +1,7 @@
 ---
 document_id: ADR-002
 title: Arsitektur Audio GoTalk
-version: 0.2.0
+version: 0.3.0
 status: Draf
 task_status: Dalam Proses
 phase: P02 — Architecture Decision Records
@@ -38,10 +38,13 @@ Browser meminta tindakan pengguna untuk memulai berbagi tab dan meminta izin set
 - Pengguna yang melewati atau menolak izin dapat melanjutkan ke GoTalk dan memberikan izin saat memilih fitur yang memakai mikrofon. Pada wawancara langsung, gunakan mikrofon GoTalk hanya bila pengguna memilih analisis jawaban dan mengizinkan aksesnya.
 - Jika izin untuk sesi tersebut dilewati atau ditolak, saran tetap menggunakan audio tab yang diizinkan. Pada hasil sesi, tampilkan **“Analisis jawaban tidak tersedia karena akses mikrofon tidak diizinkan untuk sesi ini.”** ketika izin adalah penyebab analisis tidak tersedia. Gunakan penanganan PRD-07 untuk kegagalan analisis lainnya.
 
+## Pemulihan audio tab (PV-R78)
+
+Jika audio tab Meet tidak tersedia atau pengguna berhenti berbagi, GoTalk menahan saran dan menampilkan tombol **Pilih ulang tab Google Meet**. Saran dapat dilanjutkan setelah audio tab yang diizinkan tersedia.
+
 ## Keputusan yang perlu ditinjau
 
-1. Bagaimana alur pemilihan sumber menangani pemilihan yang keliru, tab tanpa trek audio, dan pengguna yang menghentikan berbagi.
-2. Bagaimana trek tab dan mikrofon dibedakan di jalur WebSocket. Rinci format audio, resampling, buffering, dan deteksi aktivitas suara berdasarkan kebutuhan M0 serta antarmuka penyedia transkripsi.
+1. Bagaimana trek tab dan mikrofon dibedakan di jalur WebSocket. Rinci format audio, resampling, buffering, dan deteksi aktivitas suara berdasarkan kebutuhan M0 serta antarmuka penyedia transkripsi.
 
 ## Bukti yang dibutuhkan pada M0
 
@@ -66,3 +69,4 @@ Browser meminta tindakan pengguna untuk memulai berbagi tab dan meminta izin set
 |---|---|---|
 | 0.1.0 | 2026-12-08 | Buka peninjauan sumber audio, izin, dan pengujian browser melalui PV-R76. |
 | 0.2.0 | 2026-12-09 | Catat izin mikrofon pada login pertama, akses opsional ketika wawancara langsung, dan penjelasan pada hasil sesi melalui PV-R77. |
+| 0.3.0 | 2026-12-09 | Catat pemulihan audio tab Google Meet melalui PV-R78. |
