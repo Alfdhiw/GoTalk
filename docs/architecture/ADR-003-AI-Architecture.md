@@ -1,7 +1,7 @@
 ---
 document_id: ADR-003
 title: Arsitektur AI GoTalk
-version: 0.2.0
+version: 0.3.0
 status: Draf
 task_status: Dalam Proses
 ---
@@ -30,6 +30,14 @@ Soniox (`stt-rt-v6`) diuji terlebih dahulu, dengan Deepgram Nova-3 Multilingual 
 | Deepgram Nova-3 Multilingual | US$0,35, dibulatkan dari tarif publik per menit |
 
 Rujukan tarif per 9 Desember 2026. [Soniox](https://soniox.com/pricing) · [Deepgram](https://deepgram.com/pricing)
+
+## Skenario uji transkripsi (PV-R83)
+
+1. Simulasi wawancara seluruhnya dalam Bahasa Indonesia.
+2. Simulasi wawancara dengan percakapan campuran Indonesia–Inggris.
+3. Simulasi wawancara dengan gangguan audio ringan, misalnya suara latar.
+
+Gunakan rekaman dan transkrip acuan yang sama untuk kedua penyedia pada tiap skenario. Periksa ketepatan nama, angka, dan istilah teknis. Catat latensi dan biaya sesuai kriteria evaluasi M0.
 
 ## Keputusan terbuka
 
