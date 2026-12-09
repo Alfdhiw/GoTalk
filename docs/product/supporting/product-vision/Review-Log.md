@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.69.0
+version: 1.70.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -103,6 +103,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R78 | 2026-12-09 | ADR-002 v0.3.0 | Pemulihan audio Meet | Jika audio tab Meet tidak tersedia atau pengguna berhenti berbagi, GoTalk menahan saran dan menampilkan tombol **Pilih ulang tab Google Meet**. Saran dapat dilanjutkan setelah audio tab yang diizinkan tersedia. | Perbarui ADR dan Notion | Tinjau pemisahan sumber audio | Disetujui |
 | PV-R79 | 2026-12-09 | ADR-002 v0.4.0 | Pemisahan sumber audio M0 | Untuk M0, audio tab Google Meet dan mikrofon kandidat dikirim sebagai dua aliran logis terpisah melalui koneksi WebSocket sesi yang sama. Audio tab menjadi sumber saran. Audio mikrofon kandidat yang diizinkan menjadi sumber suara kandidat untuk analisis jawaban. | Perbarui ADR dan Notion | Tinjau format audio | Disetujui |
 | PV-R80 | 2026-12-09 | ADR-002 v0.5.0 | Urutan penetapan format audio | Penyedia transkripsi M0 dipilih di ADR-003 terlebih dahulu. Setelah itu, ADR-002 menetapkan format audio dan laju sampel M0 berdasarkan spesifikasi input yang didukung penyedia tersebut. | Perbarui ADR dan Notion | Pilih penyedia transkripsi di ADR-003 | Disetujui |
+| PV-R81 | 2026-12-09 | ADR-003 v0.1.0 | Kriteria penyedia transkripsi M0 | Akurasi transkripsi Bahasa Indonesia dan percakapan campuran Indonesia–Inggris menjadi prioritas utama pemilihan penyedia M0. Latensi dan biaya menjadi pembanding antarkandidat. | Buka draf ADR-003 | Evaluasi kandidat | Disetujui |
 
 ## Rincian PV-R01
 
@@ -369,3 +370,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.67.0 | 2026-12-09 | Catat pemulihan audio Meet melalui PV-R78. | Draf |
 | 1.68.0 | 2026-12-09 | Catat pemisahan sumber audio M0 melalui PV-R79. | Draf |
 | 1.69.0 | 2026-12-09 | Catat urutan penetapan format audio melalui PV-R80. | Draf |
+| 1.70.0 | 2026-12-09 | Catat kriteria penyedia transkripsi melalui PV-R81. | Draf |
