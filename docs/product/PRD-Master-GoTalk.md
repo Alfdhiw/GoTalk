@@ -1,10 +1,10 @@
 ---
 document_id: GOTALK-P01-06
 title: PRD Master GoTalk
-version: 1.1.0
+version: 1.2.0
 status: Disetujui
 task_status: Selesai
-approved_at: 2026-12-08
+approved_at: 2026-12-09
 completed_at: 2026-12-07
 started_at: 2026-12-07
 owner: Pemilik Produk
@@ -16,12 +16,13 @@ GoTalk adalah aplikasi web untuk persiapan, latihan, dan asistensi wawancara ker
 
 ## Alur pengguna
 
-Daftar dengan email dan kata sandi → verifikasi melalui tautan email → masuk ke akun pribadi → isi profil dan konteks pekerjaan → tinjau fakta, termasuk hasil ekstraksi CV PDF jika digunakan → pilih latihan atau wawancara langsung di Google Meet → konfirmasi izin wawancara dan pilih tab Meet dengan audio, atau izinkan mikrofon untuk latihan → mulai, lihat status, dan akhiri sesi → beri penilaian manfaat dan tinjau analisis yang tersedia.
+Daftar dengan email dan kata sandi → verifikasi melalui tautan email → masuk ke akun pribadi → tawarkan izin mikrofon pada login pertama → isi profil dan konteks pekerjaan → tinjau fakta, termasuk hasil ekstraksi CV PDF jika digunakan → pilih latihan atau wawancara langsung di Google Meet → konfirmasi izin wawancara dan pilih tab Meet dengan audio, atau izinkan mikrofon untuk latihan → mulai, lihat status, dan akhiri sesi → beri penilaian manfaat dan tinjau analisis yang tersedia.
 
 ## Sumber audio di browser
 
+- **Login pertama** — Tawarkan akses mikrofon dengan penjelasan tujuan penggunaan serta pilihan **Izinkan mikrofon** dan **Lewati**. Pengguna dapat melanjutkan ke situs tanpa memberikan izin. Akses mikrofon dapat diminta kemudian saat pengguna memilih fitur yang memerlukannya (PV-R77).
 - **Latihan** — Jalankan sesi di situs GoTalk dengan mikrofon yang diizinkan pengguna untuk latihan bersuara.
-- **Wawancara langsung** — Setelah pengguna mengonfirmasi izin asistensi, minta pengguna memilih tab Google Meet dan mengizinkan audio tab. Minta izin mikrofon secara terpisah jika diperlukan untuk analisis jawaban kandidat. Proses audio yang diperlukan untuk sesi. Gunakan indikator penangkapan aktif dan hentikan pengambilan saat sesi diakhiri atau berbagi dihentikan.
+- **Wawancara langsung** — Setelah pengguna mengonfirmasi izin asistensi, minta pengguna memilih tab Google Meet dan mengizinkan audio tab. Mikrofon GoTalk bersifat opsional. Gunakan mikrofon hanya saat pengguna memilih analisis jawaban dan mengizinkan akses mikrofon untuk sesi. Saat izin mikrofon dilewati atau ditolak, asistensi tetap berjalan dari audio tab yang diizinkan. Proses audio yang diperlukan untuk sesi. Gunakan indikator penangkapan aktif dan hentikan pengambilan saat sesi diakhiri atau berbagi dihentikan.
 - **Kriteria uji** — Pada Chrome di Windows, verifikasi audio berasal dari tab yang dipilih, panggilan tetap terdengar, dan video tidak dikirim atau disimpan. Uji penolakan izin, pilihan tanpa audio, serta berbagi yang dihentikan. Pertahankan kuota jika asistensi belum berhasil dimulai sesuai PRD-09.
 
 ## Kebutuhan fungsional
@@ -90,6 +91,7 @@ ID dan rumusan berikut berasal dari [Cakupan Produk MVP](Product-Scope-MVP.md). 
 | PRD-15 | Tanyakan manfaat satu kali setelah sesi wawancara langsung yang berizin selesai (MVP-F08, PV-D09, PV-R64). | **Ya** memenuhi kondisi penilaian manfaat untuk pengguna unik mingguan. Beberapa jawaban **Ya** dari akun yang sama pada minggu yang sama dihitung satu kali. **Tidak** disimpan sebagai penilaian negatif dan **Lewati** sebagai belum menilai. |
 | PRD-16 | Nilai relevansi, struktur, dan kejelasan jawaban (MVP-AN02, MVP-AN03, PV-R64). | Hasil yang tersedia mencakup skor dan penjelasan untuk ketiga aspek. Skala dan bobot ditetapkan di modul analitik. |
 | PRD-17 | Batasi akses pengelola pilot pada statistik penggunaan, biaya, dan gangguan (PV-R64). | Pengelola dapat melihat statistik pilot. Akses profil dan hasil analitik pribadi hanya diberikan kepada pemilik akun. |
+| PRD-18 | Tawarkan izin mikrofon saat login pertama dan jadikan mikrofon opsional saat wawancara langsung (PV-R77). | Setelah login pertama, pengguna dapat mengizinkan atau melewati akses mikrofon. Wawancara berizin dengan audio tab yang tersedia dapat berjalan tanpa akses mikrofon. Jika izin mikrofon menjadi penyebab analisis tidak tersedia, hasil sesi menampilkan “Analisis jawaban tidak tersedia karena akses mikrofon tidak diizinkan untuk sesi ini.” |
 
 ## Pengukuran dan keputusan terbuka
 
@@ -120,3 +122,4 @@ Acuan tambahan: [Visi Produk](Product-Vision.md), [Analisis Pasar & Pesaing](Mar
 | 0.19.0 | 2026-12-07 | PV-R63 menetapkan tampilan ringkas saran dan akses ke detail. |
 | 1.0.0 | 2026-12-07 | PV-R64 menetapkan penilaian manfaat, arah rubrik, dan batas akses pengelola pilot serta menutup P01-06. |
 | 1.1.0 | 2026-12-08 | Catat platform web, alur izin audio browser, serta cakupan awal latihan dan Google Meet melalui PV-R71. |
+| 1.2.0 | 2026-12-09 | Tetapkan penawaran izin saat login pertama, mikrofon opsional saat wawancara, dan penjelasan hasil sesi melalui PV-R77. |

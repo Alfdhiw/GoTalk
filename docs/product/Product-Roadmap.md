@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-07
 title: Product Roadmap GoTalk
-version: 1.1.0
+version: 1.1.1
 status: Disetujui
 task_status: Selesai
 approved_at: 2026-12-08
@@ -12,7 +12,7 @@ owner: Pemilik Produk
 
 # Product Roadmap GoTalk
 
-GoTalk memprioritaskan latihan di website dan asistensi berizin di Google Meet sesuai PV-R71. Roadmap ini menerjemahkan [PRD Master v1.1.0](PRD-Master-GoTalk.md) ke urutan pengembangan dan kriteria keluar tiap fase. Tanggal rilis mengikuti kesiapan setiap fase.
+GoTalk memprioritaskan latihan di website dan asistensi berizin di Google Meet sesuai PV-R71. Roadmap ini menerjemahkan [PRD Master](PRD-Master-GoTalk.md) ke urutan pengembangan dan kriteria keluar tiap fase. Tanggal rilis mengikuti kesiapan setiap fase.
 
 ## Fase dan kriteria keluar
 
@@ -65,3 +65,4 @@ Pemilik Produk meninjau ketiga dasar evaluasi untuk memutuskan kesiapan uji penj
 | 0.4.0 | 2026-12-07 | Catat penempatan pilot gratis dan penggunaan hasilnya pada M5 melalui PV-R67. |
 | 1.0.0 | 2026-12-07 | Setujui Product Roadmap, selaraskan checklist M3 di Notion, dan tutup P01-07 melalui PV-R68. |
 | 1.1.0 | 2026-12-08 | Selaraskan M0, pengembangan MVP, pilot dan distribusi dengan arah web-first melalui PV-R71. |
+| 1.1.1 | 2026-12-09 | Perbarui rujukan ke PRD Master yang memuat keputusan izin mikrofon PV-R77. |

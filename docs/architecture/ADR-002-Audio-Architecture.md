@@ -1,13 +1,13 @@
 ---
 document_id: ADR-002
 title: Arsitektur Audio GoTalk
-version: 0.1.0
+version: 0.2.0
 status: Draf
 task_status: Dalam Proses
 phase: P02 — Architecture Decision Records
 owner: Pemilik Produk
 created_at: 2026-12-08
-updated_at: 2026-12-08
+updated_at: 2026-12-09
 language: id
 approved_at: null
 dependencies:
@@ -28,19 +28,26 @@ ADR ini dibuka melalui PV-R76 untuk merinci sumber audio, alur izin, dan penanga
 |---|---|---|
 | Wawancara langsung | Audio tab Google Meet yang dipilih pengguna | Konfirmasi bahwa asistensi AI diizinkan sebelum meminta berbagi audio tab. Pengguna memilih sumber melalui dialog browser. |
 | Latihan bersuara | Mikrofon kandidat | Pengguna memberi izin akses mikrofon untuk sesi latihan di GoTalk. |
-| Analisis jawaban wawancara langsung | Mikrofon kandidat saat diperlukan | PRD Master menetapkan izin terpisah. Peninjauan ADR ini menetapkan kapan izin diminta dan bagaimana sesi berjalan bila pengguna memilih melewatinya. |
+| Analisis jawaban wawancara langsung | Mikrofon kandidat, opsional | Pengguna memilih analisis jawaban dan mengizinkan mikrofon untuk sesi tersebut. Asistensi dapat berjalan dengan audio tab saja. PV-R77. |
 
 Browser meminta tindakan pengguna untuk memulai berbagi tab dan meminta izin setiap kali penangkapan tab dimulai. Dialog berbagi dapat memberikan trek video bersama audio. Verifikasi pada M0 bahwa GoTalk memproses audio yang diperlukan dan trek video dikecualikan dari transmisi serta penyimpanan. Gunakan indikator pengambilan aktif dan hentikan pengambilan saat sesi berakhir atau pengguna menghentikan berbagi.
 
+## Izin mikrofon dan hasil sesi (PV-R77)
+
+- Setelah pengguna pertama kali berhasil login, tampilkan tujuan akses mikrofon serta pilihan **Izinkan mikrofon** dan **Lewati**. Minta izin browser saat pengguna memilih **Izinkan mikrofon**. Jika browser membuka trek mikrofon untuk memeriksa akses, hentikan trek setelah pemeriksaan. Pemrosesan audio dimulai saat sesi yang memerlukannya berjalan.
+- Pengguna yang melewati atau menolak izin dapat melanjutkan ke GoTalk dan memberikan izin saat memilih fitur yang memakai mikrofon. Pada wawancara langsung, gunakan mikrofon GoTalk hanya bila pengguna memilih analisis jawaban dan mengizinkan aksesnya.
+- Jika izin untuk sesi tersebut dilewati atau ditolak, saran tetap menggunakan audio tab yang diizinkan. Pada hasil sesi, tampilkan **“Analisis jawaban tidak tersedia karena akses mikrofon tidak diizinkan untuk sesi ini.”** ketika izin adalah penyebab analisis tidak tersedia. Gunakan penanganan PRD-07 untuk kegagalan analisis lainnya.
+
 ## Keputusan yang perlu ditinjau
 
-1. Kapan mikrofon kandidat diminta saat wawancara langsung dan hasil apa yang ditampilkan ketika izin mikrofon ditolak atau dilewati.
-2. Bagaimana alur pemilihan sumber menangani pemilihan yang keliru, tab tanpa trek audio, dan pengguna yang menghentikan berbagi.
-3. Bagaimana trek tab dan mikrofon dibedakan di jalur WebSocket. Rinci format audio, resampling, buffering, dan deteksi aktivitas suara berdasarkan kebutuhan M0 serta antarmuka penyedia transkripsi.
+1. Bagaimana alur pemilihan sumber menangani pemilihan yang keliru, tab tanpa trek audio, dan pengguna yang menghentikan berbagi.
+2. Bagaimana trek tab dan mikrofon dibedakan di jalur WebSocket. Rinci format audio, resampling, buffering, dan deteksi aktivitas suara berdasarkan kebutuhan M0 serta antarmuka penyedia transkripsi.
 
 ## Bukti yang dibutuhkan pada M0
 
-- Uji persetujuan sesi, berbagi tab dengan audio, izin mikrofon terpisah, penolakan izin, dan penghentian berbagi.
+- Uji penawaran izin pada alur login pertama, pilihan **Izinkan mikrofon** dan **Lewati**, serta penghentian trek pemeriksaan izin. Skenario persiapan izin dapat disimulasikan pada halaman uji M0.
+- Uji sesi langsung ketika pengguna menolak atau melewati izin mikrofon. Saran tetap berjalan dari audio tab yang diizinkan dan hasil sesi menampilkan alasan terkait izin.
+- Uji persetujuan sesi, berbagi tab dengan audio, izin mikrofon terpisah, dan penghentian berbagi.
 - Gunakan suara uji yang berbeda pada tab Meet, tab lain, dan mikrofon. Verifikasi sumber yang diterima dan pastikan peserta tetap mendengar panggilan.
 - Verifikasi mikrofon dan audio tab ketika keduanya dipakai sesuai izin. Catat potensi pengulangan suara dan dampaknya pada transkripsi.
 - Uji bahwa akhir sesi menghentikan pengambilan audio dan penerusan di server. Ikuti penghapusan audio mentah dan transkrip lengkap yang ditetapkan di PRD Master.
@@ -58,3 +65,4 @@ Browser meminta tindakan pengguna untuk memulai berbagi tab dan meminta izin set
 | Versi | Tanggal | Perubahan |
 |---|---|---|
 | 0.1.0 | 2026-12-08 | Buka peninjauan sumber audio, izin, dan pengujian browser melalui PV-R76. |
+| 0.2.0 | 2026-12-09 | Catat izin mikrofon pada login pertama, akses opsional ketika wawancara langsung, dan penjelasan pada hasil sesi melalui PV-R77. |

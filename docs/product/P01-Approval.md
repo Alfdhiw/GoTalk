@@ -1,14 +1,14 @@
 ---
 document_id: GOTALK-P01-08
 title: Persetujuan Perencanaan Produk GoTalk
-version: 1.1.0
+version: 1.1.1
 status: Disetujui
 task_status: Selesai
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
 started_at: 2026-12-07
 created_at: 2026-12-07
-updated_at: 2026-12-08
+updated_at: 2026-12-09
 language: id
 approved_at: 2026-12-08
 approved_by: Pemilik Produk
@@ -32,14 +32,16 @@ Pemilik Produk menyetujui tujuh dokumen sebagai baseline awal GoTalk melalui PV-
 
 Pemilik Produk menyetujui GoTalk web-first dengan latihan wawancara di website dan asistensi wawancara langsung berizin di Google Meet sebagai cakupan awal. Chrome di Windows menjadi target uji pertama. Peserta mengakses pilot melalui situs web. M0 membuktikan pengambilan audio tab yang dipilih dan mengukur waktu hingga saran tampil. Revisi ini menjadi acuan untuk P02 dan pengembangan GoTalk.
 
-| Dokumen yang diselaraskan | Versi berlaku |
+| Dokumen yang diselaraskan | Versi pada PV-R71 |
 |---|---|
-| [Visi Produk](Product-Vision.md) | 1.4.0 |
-| [Analisis Pasar & Pesaing](Market-Competitor-Analysis.md) | 1.1.7 |
-| [Cakupan Produk MVP](Product-Scope-MVP.md) | 1.1.0 |
-| [Daftar Risiko](Risk-Register.md) | 1.0.1 |
-| [PRD Master GoTalk](PRD-Master-GoTalk.md) | 1.1.0 |
-| [Product Roadmap](Product-Roadmap.md) | 1.1.0 |
+| [Visi Produk](https://github.com/Alfdhiw/GoTalk/blob/6af07225871699d20fbb80a62c65cd4da46c50fe/docs/product/Product-Vision.md) | 1.4.0 |
+| [Analisis Pasar & Pesaing](https://github.com/Alfdhiw/GoTalk/blob/6af07225871699d20fbb80a62c65cd4da46c50fe/docs/product/Market-Competitor-Analysis.md) | 1.1.7 |
+| [Cakupan Produk MVP](https://github.com/Alfdhiw/GoTalk/blob/6af07225871699d20fbb80a62c65cd4da46c50fe/docs/product/Product-Scope-MVP.md) | 1.1.0 |
+| [Daftar Risiko](https://github.com/Alfdhiw/GoTalk/blob/6af07225871699d20fbb80a62c65cd4da46c50fe/docs/product/Risk-Register.md) | 1.0.1 |
+| [PRD Master GoTalk](https://github.com/Alfdhiw/GoTalk/blob/6af07225871699d20fbb80a62c65cd4da46c50fe/docs/product/PRD-Master-GoTalk.md) | 1.1.0 |
+| [Product Roadmap](https://github.com/Alfdhiw/GoTalk/blob/6af07225871699d20fbb80a62c65cd4da46c50fe/docs/product/Product-Roadmap.md) | 1.1.0 |
+
+Versi dokumen setelah PV-R71 tercantum pada [Indeks Dokumentasi](../INDEX.md).
 
 ## Dokumen baseline awal yang disetujui pada 7 Desember 2026
 
@@ -96,3 +98,4 @@ P02 dimulai dengan [ADR-001 — Technology Stack](../architecture/ADR-001-Techno
 | 0.2.0 | 2026-12-07 | Catat penyelarasan dokumen biaya dengan PRD Master melalui PV-R69 dan perbarui versi acuan. | Draf |
 | 1.0.0 | 2026-12-07 | Setujui tujuh dokumen baseline, tutup P01, dan mulai P02 melalui PV-R70. | Disetujui |
 | 1.1.0 | 2026-12-08 | Catat revisi platform web-first dan versi dokumen yang berlaku melalui PV-R71. | Disetujui |
+| 1.1.1 | 2026-12-09 | Tautkan versi historis PV-R71 ke commit persetujuan dan arahkan rujukan versi aktif ke indeks. | Disetujui |
