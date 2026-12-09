@@ -1,7 +1,7 @@
 ---
 document_id: ADR-002
 title: Arsitektur Audio GoTalk
-version: 0.3.0
+version: 0.4.0
 status: Draf
 task_status: Dalam Proses
 phase: P02 — Architecture Decision Records
@@ -42,9 +42,13 @@ Browser meminta tindakan pengguna untuk memulai berbagi tab dan meminta izin set
 
 Jika audio tab Meet tidak tersedia atau pengguna berhenti berbagi, GoTalk menahan saran dan menampilkan tombol **Pilih ulang tab Google Meet**. Saran dapat dilanjutkan setelah audio tab yang diizinkan tersedia.
 
+## Pemisahan sumber audio M0 (PV-R79)
+
+Untuk M0, audio tab Google Meet dan mikrofon kandidat dikirim sebagai dua aliran logis terpisah melalui koneksi WebSocket sesi yang sama. Audio tab menjadi sumber saran. Audio mikrofon kandidat yang diizinkan menjadi sumber suara kandidat untuk analisis jawaban.
+
 ## Keputusan yang perlu ditinjau
 
-1. Bagaimana trek tab dan mikrofon dibedakan di jalur WebSocket. Rinci format audio, resampling, buffering, dan deteksi aktivitas suara berdasarkan kebutuhan M0 serta antarmuka penyedia transkripsi.
+1. Rinci format audio, resampling, buffering, dan deteksi aktivitas suara berdasarkan kebutuhan M0 serta antarmuka penyedia transkripsi.
 
 ## Bukti yang dibutuhkan pada M0
 
@@ -70,3 +74,4 @@ Jika audio tab Meet tidak tersedia atau pengguna berhenti berbagi, GoTalk menaha
 | 0.1.0 | 2026-12-08 | Buka peninjauan sumber audio, izin, dan pengujian browser melalui PV-R76. |
 | 0.2.0 | 2026-12-09 | Catat izin mikrofon pada login pertama, akses opsional ketika wawancara langsung, dan penjelasan pada hasil sesi melalui PV-R77. |
 | 0.3.0 | 2026-12-09 | Catat pemulihan audio tab Google Meet melalui PV-R78. |
+| 0.4.0 | 2026-12-09 | Catat pemisahan audio tab Meet dan mikrofon kandidat melalui PV-R79. |
