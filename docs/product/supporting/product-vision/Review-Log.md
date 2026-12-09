@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.67.0
+version: 1.68.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -101,6 +101,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R76 | 2026-12-08 | ADR-001 v1.0.0 dan ADR-002 v0.1.0 | Pengesahan stack M0 dan pembukaan pembahasan audio | Pemilik Produk mengesahkan ADR-001 v1.0.0 sebagai acuan stack prototipe M0 dan menyetujui dimulainya ADR-002. Cakupan ADR-002 adalah audio tab Google Meet, mikrofon, alur izin, dan penanganan audio browser. | Sahkan ADR-001, buka draf ADR-002, dan selaraskan GitHub serta Notion | Tinjau peran mikrofon kandidat pada sesi langsung | Disetujui untuk ADR-001 dan pembukaan ADR-002 |
 | PV-R77 | 2026-12-09 | ADR-002 v0.2.0 dan PRD Master v1.2.0 | Izin mikrofon dan hasil sesi | Pemilik Produk menetapkan permintaan izin mikrofon ketika pengguna pertama kali berhasil login ke akun GoTalk. Pengguna dapat melewati izin. Mikrofon GoTalk opsional pada wawancara langsung, sehingga asistensi berbasis audio tab Google Meet tetap tersedia tanpa akses mikrofon. Hasil sesi menjelaskan jika analisis jawaban tidak tersedia karena izin mikrofon. | Perbarui ADR-002, PRD Master, indeks, dan roadmap Notion | Tinjau alur pemulihan audio tab | Disetujui |
 | PV-R78 | 2026-12-09 | ADR-002 v0.3.0 | Pemulihan audio Meet | Jika audio tab Meet tidak tersedia atau pengguna berhenti berbagi, GoTalk menahan saran dan menampilkan tombol **Pilih ulang tab Google Meet**. Saran dapat dilanjutkan setelah audio tab yang diizinkan tersedia. | Perbarui ADR dan Notion | Tinjau pemisahan sumber audio | Disetujui |
+| PV-R79 | 2026-12-09 | ADR-002 v0.4.0 | Pemisahan sumber audio M0 | Untuk M0, audio tab Google Meet dan mikrofon kandidat dikirim sebagai dua aliran logis terpisah melalui koneksi WebSocket sesi yang sama. Audio tab menjadi sumber saran. Audio mikrofon kandidat yang diizinkan menjadi sumber suara kandidat untuk analisis jawaban. | Perbarui ADR dan Notion | Tinjau format audio | Disetujui |
 
 ## Rincian PV-R01
 
@@ -365,3 +366,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.65.0 | 2026-12-08 | Catat pengesahan ADR-001 dan pembukaan ADR-002 melalui PV-R76. | Draf |
 | 1.66.0 | 2026-12-09 | Catat keputusan izin mikrofon dan penjelasan hasil sesi melalui PV-R77. | Draf |
 | 1.67.0 | 2026-12-09 | Catat pemulihan audio Meet melalui PV-R78. | Draf |
+| 1.68.0 | 2026-12-09 | Catat pemisahan sumber audio M0 melalui PV-R79. | Draf |
