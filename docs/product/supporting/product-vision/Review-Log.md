@@ -1,7 +1,7 @@
 ---
 document_id: GOTALK-P01-01-REVIEWS
 title: Log Peninjauan Visi Produk
-version: 1.71.0
+version: 1.72.0
 status: Draf
 phase: P01 — Perencanaan Produk
 owner: Pemilik Produk
@@ -105,6 +105,7 @@ Log ini mencatat persetujuan dan peninjauan Visi Produk serta transisi pekerjaan
 | PV-R80 | 2026-12-09 | ADR-002 v0.5.0 | Urutan penetapan format audio | Penyedia transkripsi M0 dipilih di ADR-003 terlebih dahulu. Setelah itu, ADR-002 menetapkan format audio dan laju sampel M0 berdasarkan spesifikasi input yang didukung penyedia tersebut. | Perbarui ADR dan Notion | Pilih penyedia transkripsi di ADR-003 | Disetujui |
 | PV-R81 | 2026-12-09 | ADR-003 v0.1.0 | Kriteria penyedia transkripsi M0 | Akurasi transkripsi Bahasa Indonesia dan percakapan campuran Indonesia–Inggris menjadi prioritas utama pemilihan penyedia M0. Latensi dan biaya menjadi pembanding antarkandidat. | Buka draf ADR-003 | Evaluasi kandidat | Disetujui |
 | PV-R82 | 2026-12-09 | ADR-003 v0.2.0 | Kandidat uji transkripsi M0 | Soniox (`stt-rt-v6`) diuji terlebih dahulu, dengan Deepgram Nova-3 Multilingual sebagai pembanding. Gunakan rekaman simulasi yang sama untuk menilai akurasi Bahasa Indonesia dan campuran Indonesia–Inggris, latensi, serta biaya. | Perbarui ADR-003 dan Notion | Evaluasi kandidat | Disetujui |
+| PV-R83 | 2026-12-09 | ADR-003 v0.3.0 | Skenario uji transkripsi M0 | Skenario uji M0 mencakup Bahasa Indonesia penuh, campuran Indonesia–Inggris, dan percakapan dengan gangguan audio ringan. Di setiap skenario, periksa ketepatan nama, angka, dan istilah teknis. | Perbarui ADR-003 dan Notion | Siapkan rekaman simulasi dan transkrip acuan | Disetujui |
 
 ## Rincian PV-R01
 
@@ -373,3 +374,4 @@ Catatan ini menggambarkan estimasi sebelumnya; PV-R14 menambahkan enam kelompok 
 | 1.69.0 | 2026-12-09 | Catat urutan penetapan format audio melalui PV-R80. | Draf |
 | 1.70.0 | 2026-12-09 | Catat kriteria penyedia transkripsi melalui PV-R81. | Draf |
 | 1.71.0 | 2026-12-09 | Catat kandidat uji transkripsi melalui PV-R82. | Draf |
+| 1.72.0 | 2026-12-09 | Catat skenario uji transkripsi melalui PV-R83. | Draf |
