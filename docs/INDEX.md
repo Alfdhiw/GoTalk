@@ -6,7 +6,7 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 
 **Persetujuan dokumentasi.** PV-R70 mencatat persetujuan awal P01. Pada 8 Desember 2026, PV-R71 menetapkan platform web-first dengan latihan dan Google Meet sebagai cakupan awal. Versi yang berlaku tercantum di bawah. Seluruh 16 hipotesis berstatus Belum Divalidasi. Riwayat tersedia di [Log Peninjauan](product/supporting/product-vision/Review-Log.md).
 
-**Urutan validasi:** perencanaan dan persetujuan final P01 → pengembangan aplikasi → riset langsung setelah aplikasi tersedia. Bukti langsung pengguna bukan prasyarat penutupan P01; kelengkapan perencanaan dan persetujuan eksplisit tetap diperlukan. Lihat [Visi Produk bagian 13.1](product/Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi). P01 selesai pada 7 Desember 2026. P02 sedang berjalan. [ADR-001 v1.0.0](architecture/ADR-001-Technology-Stack.md) disetujui sebagai acuan M0 dan [ADR-002](architecture/ADR-002-Audio-Architecture.md) sedang ditinjau melalui PV-R76.
+**Urutan validasi:** perencanaan dan persetujuan final P01 → pengembangan aplikasi → riset langsung setelah aplikasi tersedia. Bukti langsung pengguna bukan prasyarat penutupan P01; kelengkapan perencanaan dan persetujuan eksplisit tetap diperlukan. Lihat [Visi Produk bagian 13.1](product/Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi). P01 selesai pada 7 Desember 2026. Baseline arsitektur P02 untuk M0 disetujui pada 14 Desember 2026. Lihat [System Architecture](architecture/System-Architecture.md), [Data Model v1](architecture/Data-Model-v1.md), dan [Review ADR M0](architecture/M0-ADR-Review.md).
 
 ## Status Task
 
@@ -41,5 +41,5 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 | GOTALK-P01-07 | Product Roadmap | [product/Product-Roadmap.md](product/Product-Roadmap.md) | 1.1.1 | Disetujui | P01 | P01-06 |
 | GOTALK-P01-08 | Persetujuan Perencanaan Produk | [product/P01-Approval.md](product/P01-Approval.md) | 1.1.1 | Disetujui | P01 | P01-01 hingga P01-07 |
 | ADR-001 | Stack Teknologi | [architecture/ADR-001-Technology-Stack.md](architecture/ADR-001-Technology-Stack.md) | 1.0.0 | Disetujui | P02 | [Persetujuan P01](product/P01-Approval.md) |
-| ADR-002 | Arsitektur Audio | [architecture/ADR-002-Audio-Architecture.md](architecture/ADR-002-Audio-Architecture.md) | 0.5.0 | Draf | P02 | [ADR-001](architecture/ADR-001-Technology-Stack.md); [PRD Master](product/PRD-Master-GoTalk.md) |
-| ADR-003 | Arsitektur AI | [architecture/ADR-003-AI-Architecture.md](architecture/ADR-003-AI-Architecture.md) | 0.3.0 | Draf | P02 | [ADR-002](architecture/ADR-002-Audio-Architecture.md) |
+| ADR-002 | Arsitektur Audio | [architecture/ADR-002-Audio-Architecture.md](architecture/ADR-002-Audio-Architecture.md) | 1.0.0 | Disetujui | P02 | [ADR-001](architecture/ADR-001-Technology-Stack.md); [PRD Master](product/PRD-Master-GoTalk.md) |
+| ADR-003 | Arsitektur AI | [architecture/ADR-003-AI-Architecture.md](architecture/ADR-003-AI-Architecture.md) | 1.0.0 | Disetujui | P02 | [ADR-002](architecture/ADR-002-Audio-Architecture.md) |

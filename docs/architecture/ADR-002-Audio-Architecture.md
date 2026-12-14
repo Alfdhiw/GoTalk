@@ -1,15 +1,15 @@
 ---
 document_id: ADR-002
 title: Arsitektur Audio GoTalk
-version: 0.6.0
-status: Draf
-task_status: Dalam Proses
+version: 1.0.0
+status: Disetujui
+task_status: Selesai
 phase: P02 — Architecture Decision Records
 owner: Pemilik Produk
 created_at: 2026-12-08
 updated_at: 2026-12-14
 language: id
-approved_at: null
+approved_at: 2026-12-14
 dependencies:
   - ADR-001-Technology-Stack.md
   - ../product/PRD-Master-GoTalk.md
@@ -56,9 +56,9 @@ Mengikuti keputusan Deepgram Nova-3 Multilingual di [ADR-003](ADR-003-AI-Archite
 
 [Dokumentasi streaming Deepgram Nova-3](https://developers.deepgram.com/docs/nova-3-language-prompting)
 
-## Keputusan yang perlu ditinjau
+## Pemrosesan audio M0
 
-1. Rinci resampling, buffering, dan deteksi aktivitas suara. Verifikasi bahwa audio browser dari setiap sumber mencapai format masukan yang ditetapkan.
+Browser melakukan resampling dan konversi per sumber. Potongan dikirim berurutan dengan identitas sumber. Batasi antrean per sumber. Saat audio tertinggal melewati batas, tahan saran, tampilkan gangguan dan lanjutkan dari audio baru. Ukuran potongan, batas antrean dan kebutuhan deteksi aktivitas suara diuji pada M0.
 
 ## Bukti yang dibutuhkan pada M0
 
@@ -87,3 +87,4 @@ Mengikuti keputusan Deepgram Nova-3 Multilingual di [ADR-003](ADR-003-AI-Archite
 | 0.4.0 | 2026-12-09 | Catat pemisahan audio tab Meet dan mikrofon kandidat melalui PV-R79. |
 | 0.5.0 | 2026-12-09 | Catat urutan pemilihan penyedia dan penetapan format audio melalui PV-R80. |
 | 0.6.0 | 2026-12-14 | Catat Deepgram sebagai penyedia M0 dan baseline audio yang berhasil digunakan di benchmark. |
+| 1.0.0 | 2026-12-14 | Sahkan baseline M0 dan penanganan antrean audio. |

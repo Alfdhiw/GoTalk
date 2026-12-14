@@ -1,9 +1,10 @@
 ---
 document_id: ADR-003
 title: Arsitektur AI GoTalk
-version: 0.4.0
-status: Draf
-task_status: Dalam Proses
+version: 1.0.0
+status: Disetujui
+task_status: Selesai
+approved_at: 2026-12-14
 ---
 
 # ADR-003 — Arsitektur AI GoTalk
@@ -47,6 +48,8 @@ Deepgram menghasilkan transkrip untuk ketiga klip benchmark, dengan WER mentah 7
 
 Sebelum penggunaan audio wawancara nyata, verifikasi ketentuan retensi penyedia terhadap PRD Master.
 
-## Keputusan terbuka
+## Integrasi saran M0
 
-- Model pembuat saran, prompt, integrasi penyedia, dan penanganan gangguan.
+Server mendeteksi pertanyaan yang cukup utuh dari transkrip final dan memanggil satu model saran lewat konfigurasi server. Kirim pertanyaan, konteks relevan dan fakta kandidat yang diperlukan. Saat audio terganggu, tahan saran hingga masukan kembali layak.
+
+Tetapkan kandidat model sebelum pengujian alur penuh. Ukur kesesuaian dengan fakta kandidat, latensi, token dan biaya. Pilihan model serta penyempurnaan prompt untuk pilot mengikuti bukti M0.
