@@ -1,7 +1,7 @@
 ---
 document_id: ADR-004
 title: Penyimpanan Data GoTalk
-version: 0.1.0
+version: 0.2.0
 status: Draf
 task_status: Dalam Proses
 updated_at: 2026-12-14
@@ -20,11 +20,16 @@ Pada 14 Desember 2026, Pemilik Produk menyetujui penyimpanan audio mentah dan tr
 
 ## Batas penyimpanan setelah sesi
 
-[PRD Master](../product/PRD-Master-GoTalk.md) membatasi riwayat penggunaan yang disimpan pada tanggal dan durasi. Hasil analitik mengikuti MVP-AN06–MVP-AN08, yang mengatur tanggal, jenis sesi, konteks pekerjaan, hasil analisis, serta penghapusan oleh pengguna. Pilihan penyimpanan permanen hasil analitik pada M0 masih dibahas.
+[PRD Master](../product/PRD-Master-GoTalk.md) membatasi riwayat penggunaan yang disimpan pada tanggal dan durasi. Hasil analitik mengikuti MVP-AN06–MVP-AN08, yang mengatur tanggal, jenis sesi, konteks pekerjaan, hasil analisis, serta penghapusan oleh pengguna. 
+### Hasil analisis M0 dan riwayat MVP
+
+Pemilik Produk menyetujui bahwa pada M0, hasil analisis hanya tampil setelah sesi selesai dan tersedia sampai halaman hasil ditutup atau dimuat ulang. Prototipe tidak menyimpan hasil analisis secara permanen.
+
+Pada MVP, hasil analitik disimpan agar pemilik akun dapat membuka kembali riwayat setelah meninggalkan halaman atau masuk kembali. Simpan tanggal, jenis sesi, konteks pekerjaan, dan hasil analisis sesuai MVP-AN06. Hasil tersedia sampai dihapus oleh pengguna, per sesi atau untuk seluruh riwayat, sesuai MVP-AN07–MVP-AN08. Audio mentah dan transkrip lengkap tidak disimpan sebagai bagian dari riwayat analitik.
 
 ## Keputusan terbuka
 
-- Persistensi hasil analitik dan data operasional M0.
+- Cakupan data operasional M0.
 - Penyimpanan, akses, penghapusan, dan migrasi data untuk MVP.
 
 ## Referensi
