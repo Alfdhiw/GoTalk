@@ -1,9 +1,10 @@
 ---
 document_id: ADR-004
 title: Penyimpanan Data GoTalk
-version: 0.2.0
-status: Draf
-task_status: Dalam Proses
+version: 1.0.0
+status: Disetujui
+task_status: Selesai
+approved_at: 2026-12-14
 updated_at: 2026-12-14
 ---
 
@@ -27,10 +28,11 @@ Pemilik Produk menyetujui bahwa pada M0, hasil analisis hanya tampil setelah ses
 
 Pada MVP, hasil analitik disimpan agar pemilik akun dapat membuka kembali riwayat setelah meninggalkan halaman atau masuk kembali. Simpan tanggal, jenis sesi, konteks pekerjaan, dan hasil analisis sesuai MVP-AN06. Hasil tersedia sampai dihapus oleh pengguna, per sesi atau untuk seluruh riwayat, sesuai MVP-AN07–MVP-AN08. Audio mentah dan transkrip lengkap tidak disimpan sebagai bagian dari riwayat analitik.
 
-## Keputusan terbuka
+## Penyimpanan dan penghapusan yang disetujui
 
-- Cakupan data operasional M0.
-- Penyimpanan, akses, penghapusan, dan migrasi data untuk MVP.
+- **004-A.** Simpan ringkasan teknis lokal M0 berisi mode uji, durasi, latensi per tahap, status, dan kategori kegagalan. Kecualikan audio, transkrip, identitas kandidat, dan hasil analisis pribadi.
+- **004-B.** Gunakan PostgreSQL di server untuk akun, profil hasil ekstraksi, kuota, dan analitik MVP. Gunakan migrasi skema berversi. Penyimpanan browser dibatasi pada preferensi tampilan yang tidak sensitif.
+- **004-C.** Penghapusan analitik menghilangkan data dari akses akun dan perhitungan tren. Terapkan kembali penghapusan setelah pemulihan backup sebelum membuka akses. Tetapkan masa simpan backup sebelum pilot setelah menilai hosting dan prosedur pemulihan.
 
 ## Referensi
 
