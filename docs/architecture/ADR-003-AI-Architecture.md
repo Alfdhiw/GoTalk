@@ -1,7 +1,7 @@
 ---
 document_id: ADR-003
 title: Arsitektur AI GoTalk
-version: 0.3.0
+version: 0.4.0
 status: Draf
 task_status: Dalam Proses
 ---
@@ -39,7 +39,14 @@ Rujukan tarif per 9 Desember 2026. [Soniox](https://soniox.com/pricing) · [Deep
 
 Gunakan rekaman dan transkrip acuan yang sama untuk kedua penyedia pada tiap skenario. Periksa ketepatan nama, angka, dan istilah teknis. Catat latensi dan biaya sesuai kriteria evaluasi M0.
 
+## Keputusan penyedia transkripsi streaming M0
+
+Pada 14 Desember 2026, Pemilik Produk menyetujui **Deepgram Nova-3 Multilingual** untuk M0 (`model=nova-3`, `language=multi`). Format audio mengikuti ADR-002.
+
+Deepgram menghasilkan transkrip untuk ketiga klip benchmark, dengan WER mentah 7,69% untuk Bahasa Indonesia dan 25,00% untuk masing-masing klip campuran. Pada klip campuran, angka 15 dan 7 tetap tepat, sementara nama alat GitHub Actions tidak terbaca lengkap. Soniox mengembalikan `ExceptionGroup` pada ketiga klip. Benchmark ini membuktikan bahwa konfigurasi Deepgram berfungsi pada klip uji. Perbandingan akurasi dan latensi antarkandidat belum tersedia, dan biaya aktual tidak tercatat pada benchmark.
+
+Sebelum penggunaan audio wawancara nyata, verifikasi ketentuan retensi penyedia terhadap PRD Master.
+
 ## Keputusan terbuka
 
-- Penyedia transkripsi M0 berdasarkan hasil uji.
 - Model pembuat saran, prompt, integrasi penyedia, dan penanganan gangguan.
