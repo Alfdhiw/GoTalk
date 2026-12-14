@@ -1,13 +1,13 @@
 ---
 document_id: ADR-002
 title: Arsitektur Audio GoTalk
-version: 0.5.0
+version: 0.6.0
 status: Draf
 task_status: Dalam Proses
 phase: P02 — Architecture Decision Records
 owner: Pemilik Produk
 created_at: 2026-12-08
-updated_at: 2026-12-09
+updated_at: 2026-12-14
 language: id
 approved_at: null
 dependencies:
@@ -50,9 +50,15 @@ Untuk M0, audio tab Google Meet dan mikrofon kandidat dikirim sebagai dua aliran
 
 Penyedia transkripsi M0 dipilih di ADR-003 terlebih dahulu. Setelah itu, ADR-002 menetapkan format audio dan laju sampel M0 berdasarkan spesifikasi input yang didukung penyedia tersebut.
 
+## Format audio M0 untuk penyedia transkripsi
+
+Mengikuti keputusan Deepgram Nova-3 Multilingual di [ADR-003](ADR-003-AI-Architecture.md), gunakan PCM signed 16-bit little-endian (`linear16`), 16.000 Hz, mono per sumber audio. Koneksi server GoTalk ke Deepgram mengirim byte PCM mentah. Kontainer WAV digunakan untuk klip masukan benchmark. Parameter ini mengikuti konfigurasi yang berhasil digunakan di benchmark M0.
+
+[Dokumentasi streaming Deepgram Nova-3](https://developers.deepgram.com/docs/nova-3-language-prompting)
+
 ## Keputusan yang perlu ditinjau
 
-1. Rinci format audio, resampling, buffering, dan deteksi aktivitas suara berdasarkan kebutuhan M0 serta antarmuka penyedia transkripsi.
+1. Rinci resampling, buffering, dan deteksi aktivitas suara. Verifikasi bahwa audio browser dari setiap sumber mencapai format masukan yang ditetapkan.
 
 ## Bukti yang dibutuhkan pada M0
 
@@ -80,3 +86,4 @@ Penyedia transkripsi M0 dipilih di ADR-003 terlebih dahulu. Setelah itu, ADR-002
 | 0.3.0 | 2026-12-09 | Catat pemulihan audio tab Google Meet melalui PV-R78. |
 | 0.4.0 | 2026-12-09 | Catat pemisahan audio tab Meet dan mikrofon kandidat melalui PV-R79. |
 | 0.5.0 | 2026-12-09 | Catat urutan pemilihan penyedia dan penetapan format audio melalui PV-R80. |
+| 0.6.0 | 2026-12-14 | Catat Deepgram sebagai penyedia M0 dan baseline audio yang berhasil digunakan di benchmark. |
