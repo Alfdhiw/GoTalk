@@ -12,6 +12,10 @@ phase: P03
 
 GoTalk menyiapkan audio untuk transkripsi sambil menjaga keutuhan kata, pemisahan sumber dan ketepatan waktu. Urutan evaluasi adalah akurasi, kestabilan, kecepatan, lalu efisiensi biaya. Batas anggaran tetap berlaku.
 
+## Persetujuan konteks sesi
+
+Pengguna dapat mengaktifkan **Gunakan jawaban saya sebagai konteks saran AI** secara terpisah per sesi saat mikrofon analisis aktif. Pilihan ini awalnya nonaktif. Saat dicabut, keluarkan fakta yang hanya bersumber dari mikrofon beserta turunannya dari konteks saran. Pertanyaan wawancara berasal dari tab Meet. Lihat [PRD-M06](../modules/PRD-Context-Engine.md).
+
 ## Batas modul
 
 - [Audio Capture](PRD-Audio-Capture.md) mengelola persetujuan, izin, sumber, dan penghentian. Pemeriksaan lokal tetap di perangkat. Kirim audio hanya setelah tindakan **Mulai sesi** dan validasi awal server.
