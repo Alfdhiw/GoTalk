@@ -9,6 +9,10 @@ owner: Pemilik Produk
 
 Saat mengikuti wawancara berizin, kandidat perlu membaca inti saran sambil mendengarkan pewawancara. Setiap layar punya satu tujuan utama. Tampilkan informasi secara bertahap, pertahankan kendali pengguna atas audio dan kuota, dan gunakan istilah yang konsisten di semua mode.
 
+## Persetujuan konteks sesi
+
+Pengguna dapat mengaktifkan **Gunakan jawaban saya sebagai konteks saran AI** secara terpisah per sesi saat mikrofon analisis aktif. Pilihan ini awalnya nonaktif. Saat dicabut, keluarkan fakta yang hanya bersumber dari mikrofon beserta turunannya dari konteks saran. Pertanyaan wawancara berasal dari tab Meet. Lihat [PRD-M06](../modules/PRD-Context-Engine.md).
+
 ## 1. Tata letak dan penyajian
 
 | ID | Keputusan |
