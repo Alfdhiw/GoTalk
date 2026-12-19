@@ -12,13 +12,17 @@ phase: P03
 
 Pengguna dapat memilih, memeriksa, mengganti, dan menghentikan sumber audio GoTalk. Pengguna selalu dapat melihat sumber yang aktif, tujuan penggunaannya, dan cara memulihkannya.
 
+## Persetujuan konteks sesi
+
+Pengguna dapat mengaktifkan **Gunakan jawaban saya sebagai konteks saran AI** secara terpisah per sesi saat mikrofon analisis aktif. Pilihan ini awalnya nonaktif. Saat dicabut, keluarkan fakta yang hanya bersumber dari mikrofon beserta turunannya dari konteks saran. Pertanyaan wawancara berasal dari tab Meet. Lihat [PRD-M06](../modules/PRD-Context-Engine.md).
+
 ## Ruang lingkup
 
 Target awal adalah Chrome desktop di Windows. M0 menguji kelayakan dengan simulasi berizin, termasuk simulasi validasi dan kuota. MVP menerapkan aturan akun, kuota, anggaran dan pemulihan di server. Persetujuan dokumen ini belum membuktikan hasil uji atau kesiapan pilot. Verifikasi retensi penyedia sebelum menggunakan data sesi nyata.
 
 | Mode | Sumber wajib | Sumber tambahan | Dampak kehilangan sumber |
 |---|---|---|---|
-| Wawancara berizin | Audio tab Google Meet untuk saran | Mikrofon GoTalk untuk analisis jawaban jika dipilih | Kehilangan tab menahan saran. Kehilangan mikrofon hanya memengaruhi analisis kandidat. Waktu tetap berjalan. |
+| Wawancara berizin | Audio tab Google Meet untuk saran | Mikrofon GoTalk untuk analisis yang dipilih dan konteks sesuai CE-D05 | Kehilangan tab menahan saran. Kehilangan mikrofon hanya memengaruhi analisis kandidat. Waktu tetap berjalan. |
 | Latihan bersuara | Mikrofon GoTalk | Tidak ada | Jeda menit aktif dan tawarkan pemulihan selama lima menit. |
 
 ## Alur dan batas pemakaian kuota
