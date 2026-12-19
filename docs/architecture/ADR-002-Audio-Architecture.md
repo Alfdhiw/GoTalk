@@ -18,6 +18,10 @@ dependencies:
 
 # ADR-002 — Arsitektur Audio GoTalk
 
+## Persetujuan konteks sesi
+
+Pengguna dapat mengaktifkan **Gunakan jawaban saya sebagai konteks saran AI** secara terpisah per sesi saat mikrofon analisis aktif. Pilihan ini awalnya nonaktif. Saat dicabut, keluarkan fakta yang hanya bersumber dari mikrofon beserta turunannya dari konteks saran. Pertanyaan wawancara berasal dari tab Meet. Lihat [PRD-M06](../modules/PRD-Context-Engine.md).
+
 ## Konteks
 
 ADR ini dibuka melalui PV-R76 untuk merinci sumber audio, alur izin, dan penanganan audio browser. M0 menguji latihan di GoTalk dan wawancara berizin di Google Meet pada Chrome di Windows. Audio yang diperlukan dikirim melalui WebSocket ke server GoTalk sesuai [ADR-001](ADR-001-Technology-Stack.md).
