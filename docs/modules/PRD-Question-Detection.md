@@ -12,6 +12,10 @@ phase: P03
 
 Pada wawancara berizin, server menentukan apakah pewawancara meminta jawaban kandidat dan apakah konteksnya sudah cukup untuk menghasilkan saran. Modul ini menerima keluaran [Speech-to-Text](PRD-Speech-to-Text.md) dan menentukan kapan AI Answer Engine boleh bekerja.
 
+## Persetujuan konteks sesi
+
+Pengguna dapat mengaktifkan **Gunakan jawaban saya sebagai konteks saran AI** secara terpisah per sesi saat mikrofon analisis aktif. Pilihan ini awalnya nonaktif. Saat dicabut, keluarkan fakta yang hanya bersumber dari mikrofon beserta turunannya dari konteks saran. Pertanyaan wawancara berasal dari tab Meet. Lihat [PRD-M06](../modules/PRD-Context-Engine.md).
+
 ## Alur keputusan
 
 1. Periksa sesi, sumber, identitas aliran dan segmen. Abaikan hasil usang, aliran yang telah dihentikan dan duplikasi teknis. Selama audio Meet terganggu, tahan saran baru.
@@ -27,7 +31,7 @@ Pada wawancara berizin, server menentukan apakah pewawancara meminta jawaban kan
 | QD-D01 | Gunakan aturan ringan sebagai pembanding M0. Uji klasifikasi AI tambahan secara selektif untuk kasus ambigu jika anggaran memungkinkan. Bandingkan peningkatan akurasi dengan biaya dan latensi. |
 | QD-D02 | Jalankan deteksi, pengelolaan status, deduplikasi dan keputusan pemanggilan AI di server GoTalk. |
 | QD-D03 | Gunakan transkrip sementara hanya untuk menyiapkan konteks. Tunggu transkrip final yang cukup utuh sebelum memicu jawaban. |
-| QD-D04 | Selama wawancara langsung, gunakan audio tab Meet sebagai sumber pertanyaan. Mikrofon kandidat hanya mendukung analisis jawaban yang diizinkan. |
+| QD-D04 | Selama wawancara langsung, gunakan audio tab Meet sebagai sumber pertanyaan. Mikrofon kandidat mendukung analisis jawaban dan penggunaan konteks sesuai CE-D05. |
 | QD-D05 | Saring setiap segmen final sebelum mempertimbangkan pemanggilan LLM. Lewati pemanggilan untuk ucapan yang jelas tidak relevan. |
 | QD-D06 | Proses pertanyaan langsung dalam bahasa Indonesia, Inggris atau campuran setelah maksudnya jelas. |
 | QD-D07 | Kenali perintah yang meminta jawaban, seperti “Ceritakan tentang diri Anda” dan “Explain how a REST API works”, meski tanpa tanda tanya. |
