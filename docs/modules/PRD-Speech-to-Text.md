@@ -12,6 +12,10 @@ phase: P03
 
 GoTalk mengubah audio berizin menjadi teks secara langsung. Pertahankan makna, asal, dan urutan ucapan agar sistem dapat mengenali pertanyaan dan menilai jawaban kandidat secara terpisah. Prioritaskan akurasi, ukur latensi dan biaya, serta patuhi batas anggaran.
 
+## Persetujuan konteks sesi
+
+Pengguna dapat mengaktifkan **Gunakan jawaban saya sebagai konteks saran AI** secara terpisah per sesi saat mikrofon analisis aktif. Pilihan ini awalnya nonaktif. Saat dicabut, keluarkan fakta yang hanya bersumber dari mikrofon beserta turunannya dari konteks saran. Pertanyaan wawancara berasal dari tab Meet. Lihat [PRD-M06](../modules/PRD-Context-Engine.md).
+
 ## Cakupan dan kontrak modul
 
 - [Audio Capture](PRD-Audio-Capture.md) mengatur persetujuan, sumber, awal sesi, kuota, waktu dan penghentian. [Audio Processing](PRD-Audio-Processing.md) memasok PCM mentah linear16 signed little-endian, 16.000 Hz, mono per sumber melalui satu WebSocket sesi.
