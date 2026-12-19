@@ -12,6 +12,10 @@ phase: P03
 
 Dalam wawancara yang mengizinkan asistensi, GoTalk membantu kandidat menyusun jawaban yang relevan dan mudah diucapkan. Setiap klaim pribadi harus memiliki dasar yang dapat diperiksa. Saran yang tampil tidak boleh dianggap sebagai jawaban yang benar-benar diucapkan kandidat.
 
+## Persetujuan konteks sesi
+
+Pengguna dapat mengaktifkan **Gunakan jawaban saya sebagai konteks saran AI** secara terpisah per sesi saat mikrofon analisis aktif. Pilihan ini awalnya nonaktif. Saat dicabut, keluarkan fakta yang hanya bersumber dari mikrofon beserta turunannya dari konteks saran. Pertanyaan wawancara berasal dari tab Meet. Lihat [PRD-M06](../modules/PRD-Context-Engine.md). Target input normal 2.000 token. CE-D27 mengizinkan pengecualian hingga 3.000 setelah pemeriksaan kebutuhan dan anggaran.
+
 ## Alur dan batas modul
 
 1. Terima pertanyaan final terkonfirmasi dari [Question Detection](PRD-Question-Detection.md), termasuk identitas sesi dan pertanyaan, bahasa, kategori, subpertanyaan serta hubungan dengan pertanyaan sebelumnya.
