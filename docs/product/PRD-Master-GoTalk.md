@@ -14,6 +14,10 @@ owner: Pemilik Produk
 
 GoTalk adalah aplikasi web untuk persiapan, latihan, dan asistensi wawancara kerja dengan AI ketika diizinkan. Google Meet adalah target wawancara langsung awal. Chrome di Windows menjadi target uji pertama sesuai PV-R71. Target riset langsung awal adalah lulusan baru perguruan tinggi di Indonesia yang belum pernah mengikuti wawancara kerja. Peserta mengelola fakta profil dan menjalankan sesi. Pemilik Produk mengoordinasikan pilot, biaya, dan tindak lanjut risiko. Sejak tahap awal, setiap peserta wajib memiliki akun GoTalk sendiri dan dapat mendaftar melalui jalur umum tanpa undangan. Kuota berlaku per akun dan peserta hanya dapat mengakses profil serta hasil analitik miliknya. Disetujui melalui PV-R48. Pengguna mendaftar dan masuk dengan email dan kata sandi. GoTalk mengirim tautan verifikasi ke email yang didaftarkan. Pendaftaran selesai saat verifikasi email berhasil dan kuota gratis langsung aktif. Metode ini tercatat pada PV-R61. Akses pengelola pilot terbatas pada statistik penggunaan, biaya, dan gangguan. Profil dan hasil analitik pribadi hanya dapat diakses oleh pemilik akun (PV-R64).
 
+## Persetujuan konteks sesi
+
+Pengguna dapat mengaktifkan **Gunakan jawaban saya sebagai konteks saran AI** secara terpisah per sesi saat mikrofon analisis aktif. Pilihan ini awalnya nonaktif. Saat dicabut, keluarkan fakta yang hanya bersumber dari mikrofon beserta turunannya dari konteks saran. Pertanyaan wawancara berasal dari tab Meet. Lihat [PRD-M06](../modules/PRD-Context-Engine.md).
+
 ## Alur pengguna
 
 Daftar dengan email dan kata sandi → verifikasi melalui tautan email → masuk ke akun pribadi → tawarkan izin mikrofon pada login pertama → isi profil dan konteks pekerjaan → tinjau fakta, termasuk hasil ekstraksi CV PDF jika digunakan → pilih latihan atau wawancara langsung di Google Meet → konfirmasi izin wawancara dan pilih tab Meet dengan audio, atau izinkan mikrofon untuk latihan → mulai, lihat status, dan akhiri sesi → beri penilaian manfaat dan tinjau analisis yang tersedia.
