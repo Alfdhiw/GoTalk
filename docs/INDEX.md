@@ -43,3 +43,7 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 | ADR-001 | Stack Teknologi | [architecture/ADR-001-Technology-Stack.md](architecture/ADR-001-Technology-Stack.md) | 1.0.0 | Disetujui | P02 | [Persetujuan P01](product/P01-Approval.md) |
 | ADR-002 | Arsitektur Audio | [architecture/ADR-002-Audio-Architecture.md](architecture/ADR-002-Audio-Architecture.md) | 1.0.0 | Disetujui | P02 | [ADR-001](architecture/ADR-001-Technology-Stack.md); [PRD Master](product/PRD-Master-GoTalk.md) |
 | ADR-003 | Arsitektur AI | [architecture/ADR-003-AI-Architecture.md](architecture/ADR-003-AI-Architecture.md) | 1.0.0 | Disetujui | P02 | [ADR-002](architecture/ADR-002-Audio-Architecture.md) |
+
+## P03 — Selesai pada 21 Desember 2026
+
+[Validasi akhir dan matriks 200 skenario M0](milestones/P03-Validation-M0.md) memuat tautan 12 PRD dan wireframe. Pengujian teknis menunggu M0. Tahap aktif berikutnya adalah P04 — Repository & Engineering Governance.
