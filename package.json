@@ -1,0 +1,30 @@
+{
+  "name": "gotalk",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24.14 <25"
+  },
+  "scripts": {
+    "dev": "concurrently -k \"pnpm dev:web\" \"pnpm dev:server\"",
+    "dev:web": "pnpm --filter @gotalk/web dev",
+    "dev:server": "pnpm --filter @gotalk/server dev",
+    "build": "pnpm -r run build",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "typecheck": "pnpm -r run typecheck && tsc --noEmit",
+    "test": "vitest run apps packages",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "playwright test",
+    "check": "pnpm lint && biome format . && pnpm typecheck && pnpm test && pnpm test:integration && pnpm build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2",
+    "@playwright/test": "^1",
+    "@types/node": "^24",
+    "concurrently": "^9",
+    "typescript": "^5.9",
+    "vitest": "^4"
+  }
+}

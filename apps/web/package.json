@@ -1,0 +1,23 @@
+{
+  "name": "@gotalk/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --strictPort",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gotalk/contracts": "workspace:*",
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "vite": "^7",
+    "@testing-library/react": "^16",
+    "@testing-library/dom": "^10",
+    "jsdom": "^27"
+  }
+}

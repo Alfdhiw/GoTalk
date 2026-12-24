@@ -1,0 +1,15 @@
+{
+  "name": "@gotalk/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/main.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/main.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gotalk/contracts": "workspace:*",
+    "fastify": "^5"
+  }
+}

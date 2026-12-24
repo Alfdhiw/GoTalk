@@ -26,3 +26,15 @@ logs/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.wav
+*.webm
+*.pcm
+*.mp3
+.private/

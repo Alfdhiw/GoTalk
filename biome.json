@@ -1,0 +1,20 @@
+{
+  "files": {
+    "includes": [
+      "apps/**",
+      "packages/**",
+      "tests/integration/**",
+      "tests/e2e/**",
+      "package.json",
+      "tsconfig*.json",
+      "playwright.config.ts",
+      "biome.json",
+      "!!**/dist",
+      "!!**/coverage",
+      "!!**/test-results",
+      "!!**/playwright-report",
+      "!!**/node_modules"
+    ]
+  },
+  "formatter": { "indentStyle": "space" }
+}
