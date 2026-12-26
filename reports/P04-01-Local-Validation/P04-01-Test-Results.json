@@ -1,0 +1,370 @@
+{
+  "sha": "a23792b85411aad97a5b9d23f035a1d70b5b5378",
+  "verdict": "FAIL",
+  "matrix": [
+    {
+      "id": "LV-01",
+      "status": "PASS",
+      "proof": "main sesuai SHA baseline, bersih saat mulai (awal.txt)"
+    },
+    {
+      "id": "LV-02",
+      "status": "FAIL",
+      "proof": "Node bawaan 26.15.1 di luar engines. Node uji 24.24.0 sesuai (awal.txt, 1.txt)"
+    },
+    {
+      "id": "LV-03",
+      "status": "PASS",
+      "proof": "11.25.0 sesuai packageManager (3.txt)"
+    },
+    {
+      "id": "LV-04",
+      "status": "PASS",
+      "proof": "Satu node di PATH awal, dua peluncur pnpm satu lokasi (awal.txt)"
+    },
+    {
+      "id": "LV-05",
+      "status": "PASS",
+      "proof": "Frozen berhasil, hash identik (4.txt, akhir.txt)"
+    },
+    {
+      "id": "LV-06",
+      "status": "PASS",
+      "proof": "Empat proyek, kedua aplikasi menemukan contracts (4–6.txt)"
+    },
+    {
+      "id": "LV-07",
+      "status": "PASS",
+      "proof": "Skema Zod dipakai App.tsx dan app.ts, kedua resolusi menuju src/index.ts (6.txt)"
+    },
+    {
+      "id": "LV-08",
+      "status": "PASS",
+      "proof": "Biome lint exit 0 (7.txt)"
+    },
+    {
+      "id": "LV-09",
+      "status": "FAIL",
+      "proof": "23 berkas CRLF, format dan check exit 1 (8.txt, 13.txt, eol.txt)"
+    },
+    {
+      "id": "LV-10",
+      "status": "PASS",
+      "proof": "TypeScript strict root dan workspace berhasil (9.txt)"
+    },
+    {
+      "id": "LV-11",
+      "status": "PASS",
+      "proof": "Vite dan tsc selesai, contracts ekspor TS tanpa skrip build (12.txt)"
+    },
+    {
+      "id": "LV-12",
+      "status": "PASS",
+      "proof": "2/2 unit (10.txt)"
+    },
+    {
+      "id": "LV-13",
+      "status": "PASS",
+      "proof": "2/2 integrasi (11.txt)"
+    },
+    {
+      "id": "LV-14",
+      "status": "PASS",
+      "proof": "1/1 setelah instalasi Chromium (14–16.txt)"
+    },
+    {
+      "id": "LV-15",
+      "status": "PASS",
+      "proof": "HTTP 200, Belum diperiksa (awal.png)"
+    },
+    {
+      "id": "LV-16",
+      "status": "PASS",
+      "proof": "HTTP 200, status ok mode mock (health.png)"
+    },
+    {
+      "id": "LV-17",
+      "status": "PASS",
+      "proof": "POST 200, dua ID cocok dan simulasi siap (runtime.json, koneksi.png)"
+    },
+    {
+      "id": "LV-18",
+      "status": "PASS",
+      "proof": "0 pageerror, console error, requestfailed atau rejection (runtime.json)"
+    },
+    {
+      "id": "LV-19",
+      "status": "PASS",
+      "proof": "Fastify mock lokal, HTTP dan WebSocket lokal (runtime.json, akhir.txt)"
+    },
+    {
+      "id": "LV-20",
+      "status": "PASS",
+      "proof": "Tidak ada kecocokan pola kredensial, env atau artefak terlacak (akhir.txt)"
+    },
+    {
+      "id": "LV-21",
+      "status": "PASS",
+      "proof": "git diff HEAD exit 0, hanya reports/ baru (akhir.txt)"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "node -v",
+      "code": 0,
+      "ms": 228,
+      "file": "logs/1.txt"
+    },
+    {
+      "cmd": "npm -v",
+      "code": 0,
+      "ms": 3449,
+      "file": "logs/2.txt"
+    },
+    {
+      "cmd": "pnpm -v",
+      "code": 0,
+      "ms": 1689,
+      "file": "logs/3.txt"
+    },
+    {
+      "cmd": "pnpm install --frozen-lockfile",
+      "code": 0,
+      "ms": 1786,
+      "file": "logs/4.txt"
+    },
+    {
+      "cmd": "pnpm -r list --depth 0",
+      "code": 0,
+      "ms": 2378,
+      "file": "logs/5.txt"
+    },
+    {
+      "cmd": "pnpm --filter @gotalk/web --filter @gotalk/server exec node -p \"require.resolve('@gotalk/contracts')\"",
+      "code": 0,
+      "ms": 2637,
+      "file": "logs/6.txt"
+    },
+    {
+      "cmd": "pnpm lint",
+      "code": 0,
+      "ms": 4549,
+      "file": "logs/7.txt"
+    },
+    {
+      "cmd": "pnpm exec biome format .",
+      "code": 1,
+      "ms": 1468,
+      "file": "logs/8.txt"
+    },
+    {
+      "cmd": "pnpm typecheck",
+      "code": 0,
+      "ms": 22259,
+      "file": "logs/9.txt"
+    },
+    {
+      "cmd": "pnpm test",
+      "code": 0,
+      "ms": 20811,
+      "file": "logs/10.txt"
+    },
+    {
+      "cmd": "pnpm test:integration",
+      "code": 0,
+      "ms": 5181,
+      "file": "logs/11.txt"
+    },
+    {
+      "cmd": "pnpm build",
+      "code": 0,
+      "ms": 9574,
+      "file": "logs/12.txt"
+    },
+    {
+      "cmd": "pnpm check",
+      "code": 1,
+      "ms": 3177,
+      "file": "logs/13.txt"
+    },
+    {
+      "cmd": "pnpm test:e2e",
+      "code": 1,
+      "ms": 16211,
+      "file": "logs/14.txt"
+    },
+    {
+      "cmd": "pnpm exec playwright install chromium --only-shell",
+      "code": 0,
+      "ms": 66343,
+      "file": "logs/15.txt"
+    },
+    {
+      "cmd": "pnpm test:e2e",
+      "code": 0,
+      "ms": 25397,
+      "file": "logs/16.txt"
+    },
+    {
+      "cmd": "pnpm exec biome format --line-ending=crlf .",
+      "code": 0,
+      "ms": 6991,
+      "file": "logs/crlf.txt"
+    },
+    {
+      "cmd": "pnpm dev + Playwright (awal)",
+      "code": 1,
+      "ms": 9486,
+      "file": "logs/runtime-1.json"
+    },
+    {
+      "cmd": "pnpm dev + Playwright (ulang)",
+      "code": 0,
+      "ms": 8926,
+      "file": "logs/runtime.json"
+    }
+  ],
+  "suites": [
+    {
+      "name": "Unit",
+      "suites": 2,
+      "cases": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "seconds": 11.25
+    },
+    {
+      "name": "Integrasi",
+      "suites": 1,
+      "cases": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "seconds": 1.42
+    },
+    {
+      "name": "E2E",
+      "suites": 1,
+      "cases": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "seconds": 22.9
+    }
+  ],
+  "total": {
+    "suites": 4,
+    "cases": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "initialE2E": {
+    "failed": 1,
+    "reason": "Chromium 1260 belum tersedia"
+  },
+  "runtime": {
+    "errors": [],
+    "requests": [
+      [
+        "GET",
+        "/api/health",
+        200
+      ],
+      [
+        "GET",
+        "/",
+        200
+      ],
+      [
+        "GET",
+        "/src/main.tsx",
+        200
+      ],
+      [
+        "GET",
+        "/node_modules/.vite/deps/react_jsx-dev-runtime.js",
+        200
+      ],
+      [
+        "GET",
+        "/@vite/client",
+        200
+      ],
+      [
+        "GET",
+        "/src/App.tsx",
+        200
+      ],
+      [
+        "GET",
+        "/src/style.css",
+        200
+      ],
+      [
+        "GET",
+        "/node_modules/.vite/deps/chunk-AXQFWXYZ.js",
+        200
+      ],
+      [
+        "GET",
+        "/@fs/D:/Project/Project_Iseng/GoTalk/node_modules/.pnpm/vite@7.3.8_@types+node@24.19.5/node_modules/vite/dist/client/env.mjs",
+        200
+      ],
+      [
+        "GET",
+        "/node_modules/.vite/deps/chunk-K6ZAAU5S.js",
+        200
+      ],
+      [
+        "GET",
+        "/node_modules/.vite/deps/react.js",
+        200
+      ],
+      [
+        "GET",
+        "/@fs/D:/Project/Project_Iseng/GoTalk/packages/contracts/src/index.ts",
+        200
+      ],
+      [
+        "GET",
+        "/node_modules/.vite/deps/react-dom_client.js",
+        200
+      ],
+      [
+        "GET",
+        "/node_modules/.vite/deps/zod.js",
+        200
+      ],
+      [
+        "GET",
+        "/api/health",
+        200
+      ],
+      [
+        "POST",
+        "/api/mock/status",
+        200
+      ]
+    ],
+    "ws": [
+      "ws://127.0.0.1:5173"
+    ],
+    "browser": "161.0.8219.4",
+    "health": [
+      200,
+      {
+        "version": 1,
+        "status": "ok",
+        "mode": "mock"
+      }
+    ],
+    "front": 200,
+    "match": true,
+    "output": "Server terhubung · Simulasi siap",
+    "rejections": 0,
+    "stop": 0,
+    "ms": 8926
+  }
+}
