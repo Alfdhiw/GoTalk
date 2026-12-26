@@ -1,14 +1,37 @@
 # Indeks Dokumentasi GoTalk
 
-Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di workspace lokal.
+Gunakan indeks ini untuk menemukan keputusan produk, rancangan teknis, panduan kerja, dan hasil uji GoTalk. [Roadmap Notion](https://app.notion.com/p/423fea28236f81a182e6e898b4c12d48) mencatat progres pekerjaan.
+
+## Mulai dari kebutuhan Anda
+
+| Kebutuhan | Dokumen acuan |
+|---|---|
+| Menjalankan simulasi lokal | [README](../README.md) dan [struktur repository](engineering/P04-01-Repository.md) |
+| Menentukan batas fitur | [Persetujuan P01](product/P01-Approval.md) dan [cakupan MVP](product/Product-Scope-MVP.md) |
+| Memeriksa keputusan arsitektur | [Tinjauan ADR-001 hingga ADR-009](architecture/M0-ADR-Review.md), [arsitektur sistem](architecture/System-Architecture.md) dan [model data](architecture/Data-Model-v1.md) |
+| Menelusuri kebutuhan per modul | [12 PRD dan 200 skenario M0](milestones/P03-Validation-M0.md). Skenario ini masih menunggu pengujian teknis. |
+| Memulai tugas Codex | [Instruksi utama](../AGENTS.md) dan [alur kerja](engineering/Codex-Workflow.md) |
+| Mengubah runtime atau dependensi | [Kebijakan siklus teknologi](engineering/Technology-Lifecycle-Policy.md) dan [hasil perbandingan runtime](engineering/P04-01A-Runtime-Compatibility.md) |
+| Menyiapkan bukti pengujian | [Kebijakan pelaporan](engineering/Reporting-Policy.md) dan [hasil validasi P04](#validasi-p04) |
+
+## Validasi P04
+
+| Tahap | Hasil yang tercatat | Bukti |
+|---|---|---|
+| P04-01 · Struktur repository | 19/21 lulus pada uji awal. LV-02 dan LV-09 ditangani di P04-01A. | [Ringkasan](validation/P04-01/Summary.md) · [Matriks](validation/P04-01/Acceptance-Matrix.md) |
+| P04-01A · Runtime dan format | 37/37 lulus setelah perbaikan. | [Ringkasan](validation/P04-01A/Summary.md) · [Matriks](validation/P04-01A/Acceptance-Matrix.md) |
+| P04-02 · README | 16/16 lulus setelah pemeriksaan tampilan GitHub. | [Ringkasan](validation/P04-02/Summary.md) · [Matriks](validation/P04-02/Acceptance-Matrix.md) |
+| P04-03 · Tata kelola Codex | 30/30 lulus pada validasi lokal. | [Ringkasan](validation/P04-03/Summary.md) · [Matriks](validation/P04-03/Acceptance-Matrix.md) |
+
+## Riwayat perencanaan
 
 **Bahasa dokumentasi default:** Bahasa Indonesia. Nama produk, ID, path, URL, dan istilah teknis standar dapat dipertahankan dalam bentuk aslinya.
 
-**Persetujuan dokumentasi.** PV-R70 mencatat persetujuan awal P01. Pada 8 Desember 2026, PV-R71 menetapkan platform web-first dengan latihan dan Google Meet sebagai cakupan awal. Versi yang berlaku tercantum di bawah. Seluruh 16 hipotesis berstatus Belum Divalidasi. Riwayat tersedia di [Log Peninjauan](product/supporting/product-vision/Review-Log.md).
+**Persetujuan dokumentasi.** PV-R70 mencatat persetujuan awal P01. Pada 8 Desember 2026, PV-R71 menetapkan platform web-first dengan latihan dan Google Meet sebagai cakupan awal. Register di bawah mencatat versi pada tahap perencanaan. Seluruh 16 hipotesis berstatus Belum Divalidasi. Riwayat tersedia di [Log Peninjauan](product/supporting/product-vision/Review-Log.md).
 
 **Urutan validasi:** perencanaan dan persetujuan final P01 → pengembangan aplikasi → riset langsung setelah aplikasi tersedia. Bukti langsung pengguna bukan prasyarat penutupan P01; kelengkapan perencanaan dan persetujuan eksplisit tetap diperlukan. Lihat [Visi Produk bagian 13.1](product/Product-Vision.md#131-urutan-perencanaan-pengembangan-dan-validasi). P01 selesai pada 7 Desember 2026. Baseline arsitektur P02 untuk M0 disetujui pada 14 Desember 2026. Lihat [System Architecture](architecture/System-Architecture.md), [Data Model v1](architecture/Data-Model-v1.md), dan [Review ADR M0](architecture/M0-ADR-Review.md).
 
-## Status Task
+## Status tugas P01
 
 | Task | Nama | Status | Dokumen acuan |
 |---|---|---|---|
@@ -21,12 +44,12 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 | P01-07 | Product Roadmap | Selesai — 2026-12-07 | [Product Roadmap v1.1.1](product/Product-Roadmap.md), Disetujui |
 | P01-08 | Persetujuan Perencanaan Produk | Selesai — 2026-12-07 | [P01-Approval v1.1.1](product/P01-Approval.md), Disetujui |
 
-## Daftar Dokumen
+## Register awal P01 dan P02
 
 | ID Dokumen | Nama dokumen | Lokasi file | Versi | Status | Fase | Dependensi |
 |---|---|---|---|---|---|---|
-| GOTALK-README | Ringkasan Proyek | [../README.md](../README.md) | 1.0.1 | Draf | P01 | Tidak ada |
-| GOTALK-DOC-INDEX | Indeks Dokumentasi | [INDEX.md](INDEX.md) | 1.0.1 | Draf | P01 | Tidak ada |
+| GOTALK-README | Ringkasan Proyek | [../README.md](../README.md) | — | [Diterima](validation/P04-02/Summary.md) | P04-02 | Tidak ada |
+| GOTALK-DOC-INDEX | Indeks Dokumentasi | [INDEX.md](INDEX.md) | — | Dalam peninjauan | P04-04 | Tidak ada |
 | GOTALK-P01-README | Perencanaan Produk | [product/README.md](product/README.md) | 1.0.0 | Draf | P01 | [Visi Produk](product/Product-Vision.md); [Analisis Pasar & Pesaing](product/Market-Competitor-Analysis.md); [Cakupan Produk MVP](product/Product-Scope-MVP.md); [Biaya AI & Model Bisnis](product/AI-Cost-Business-Model.md) |
 | GOTALK-P01-01 | Visi Produk | [product/Product-Vision.md](product/Product-Vision.md) | 1.4.0 | Disetujui | P01 | [Daftar Keputusan](product/supporting/product-vision/Decision-Register.md); [Daftar Asumsi](product/supporting/product-vision/Assumption-Register.md); [Log Peninjauan](product/supporting/product-vision/Review-Log.md) |
 | GOTALK-P01-01-DECISIONS | Daftar Keputusan | [product/supporting/product-vision/Decision-Register.md](product/supporting/product-vision/Decision-Register.md) | 1.2.0 | Disetujui | P01 | [Visi Produk](product/Product-Vision.md) |
@@ -46,4 +69,4 @@ Indeks ini mendaftarkan dokumentasi perencanaan produk GoTalk yang tersedia di w
 
 ## P03 — Selesai pada 21 Desember 2026
 
-[Validasi akhir dan matriks 200 skenario M0](milestones/P03-Validation-M0.md) memuat tautan 12 PRD dan wireframe. Pengujian teknis menunggu M0. Tahap aktif berikutnya adalah P04 — Repository & Engineering Governance.
+[Validasi akhir dan matriks 200 skenario M0](milestones/P03-Validation-M0.md) memuat tautan 12 PRD dan wireframe. Pengujian teknis menunggu M0.
