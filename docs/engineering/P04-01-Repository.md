@@ -4,7 +4,7 @@ Pemilik Produk menyetujui RS-D01–RS-D65 pada 24 Desember 2026. Dokumen ini mem
 
 ## Menjalankan simulasi
 
-Gunakan Node.js 24.24.0 dan pnpm 11.25.0. Dari root jalankan `pnpm install --frozen-lockfile` lalu `pnpm dev`. Buka http://127.0.0.1:5173 dan klik **Periksa koneksi**. Pesan **Server terhubung · Simulasi siap** menunjukkan bahwa browser menerima balasan dengan ID yang cocok dari server lokal di port 3000. Hentikan keduanya dengan Ctrl+C.
+Ikuti [pemilihan runtime P04-01A](P04-01A-Runtime-Compatibility.md) dan [kebijakan teknologi](Technology-Lifecycle-Policy.md). Gunakan Node.js 26.15.1 dan pnpm 11.25.0. Dari root jalankan `pnpm install --frozen-lockfile` lalu `pnpm dev`. Buka http://127.0.0.1:5173 dan klik **Periksa koneksi**. Pesan **Server terhubung · Simulasi siap** menunjukkan bahwa browser menerima balasan dengan ID yang cocok dari server lokal di port 3000. Hentikan keduanya dengan Ctrl+C.
 
 Simulasi hanya memeriksa kontrak HTTP lokal. Tidak ada pengambilan audio, panggilan AI, akun, penyimpanan atau pemotongan kuota. Endpoint simulasi hanya untuk pengembangan.
 
