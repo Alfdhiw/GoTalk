@@ -1,7 +1,0 @@
-# Temuan dan rekomendasi
-
-1. **High • Format Windows**. Git core.autocrlf=true menghasilkan CRLF dari indeks LF. Biome melaporkan Found 23 errors dan pnpm check berhenti pada format. Uji diagnostik pnpm exec biome format --line-ending=crlf . berhasil untuk 23 berkas (exit 0, 6991 ms, [log](logs/crlf.txt), [indeks](logs/eol.txt)). PowerShell menandai keluaran stderr sebagai NativeCommandError meski kode proses 0. Sepakati aturan LF di .gitattributes dan verifikasi ulang pada checkout Windows baru. Risiko pemeriksaan gabungan terus gagal.
-2. **High • Node lokal**. Selaraskan PATH terminal dengan .node-version sebelum pengembangan agar pengujian dapat diulang pada runtime yang didukung. Pertahankan validasi sertifikat sistem untuk unduhan npm bila diperlukan.
-3. **Medium • Browser**. Chromium lama 1228 tidak memenuhi kebutuhan headless shell 1260. E2E dan validasi browser awal gagal dengan Executable doesn't exist ([log](logs/14.txt), [runtime](logs/runtime-1.json)). Pastikan browser Playwright dipasang sesuai lockfile sebelum uji agar kegagalan peluncuran tidak dianggap regresi aplikasi.
-4. **Low • Peringatan**. Rollup mengabaikan dua anotasi PURE Zod di util.js dan regexes.js. Pantau ukuran bundel saat meninjau dependensi. NO_COLOR diabaikan karena FORCE_COLOR aktif saat E2E. Pilih satu pengaturan warna jika log sulit dibaca. Instalasi frozen tidak memberi peringatan.
-5. **Low • README.md** masih menyebut P02 dan persiapan remote. Tautkan panduan P04-01 untuk menghindari kekeliruan saat menyiapkan lingkungan.
