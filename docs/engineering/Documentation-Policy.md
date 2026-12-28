@@ -46,7 +46,11 @@ Hubungkan ID dokumen ke ID dokumen lain. ID keputusan, uji dan milestone tetap b
 
 ## Validasi dan penutupan
 
-Setelah berkas baru terdaftar di Git, jalankan dari root. Validator membaca working files untuk path yang terdaftar di index Git. Periksa juga git status untuk berkas untracked.
+Batas register memakai tepat satu pasangan `<!-- GOTALK:REGISTRY:START -->` dan `<!-- GOTALK:REGISTRY:END -->` pada baris tersendiri di indeks utama. Apit hanya tabel kategori dan judul antarbagian. Nama heading boleh berubah. Setiap tabel memakai kolom ID, Dokumen dan Status dokumen. ID, judul, path relatif dan status harus cocok dengan register JSON. Marker hilang, ganda atau terbalik, tabel rusak, kosong, baris tambahan, duplikat atau hilang menggagalkan pemeriksaan. Bila menyediakan tautan navigasi di luar tabel, sertakan pintasan langsung ke Document-Registry.json agar mode ketat lulus.
+
+1. Sebelum staging jalankan `node scripts/validate-docs.mjs --strict --include-untracked`. Opsi ini menambah path baru sesuai cakupan yang tidak diabaikan Git. Laporan privat dan berkas sensitif tetap dikecualikan. Pertahankan dokumen historis dan catat ketidakpastian sesuai sumber.
+2. Setelah staging selektif jalankan `node scripts/validate-docs.mjs --strict`. Secara default inventaris berasal dari indeks Git. Kedua mode membaca isi berkas kerja sehingga perubahan yang belum masuk staging dapat memengaruhi hasil.
+3. Sebelum commit tinjau diff staged, jalankan tes di bawah dan ulangi validasi pada salinan terisolasi dari indeks Git untuk membuktikan isi yang akan diterbitkan.
 
 | Perintah | Fungsi |
 |---|---|

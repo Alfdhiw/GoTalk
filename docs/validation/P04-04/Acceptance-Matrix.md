@@ -26,11 +26,28 @@
 | DI-T20 | Tidak terdapat referensi privat yang tidak diizinkan. | Pindai tujuan tautan | Tidak ada tautan privat terlarang | Validator dan tinjauan diff | PASS | Tinjauan statis |
 | DI-T21 | Tidak ditemukan informasi sensitif pada register publik berdasarkan pemeriksaan yang dilakukan. | Tinjau nilai metadata | Tidak ditemukan rahasia | Register publik dan pemeriksaan pola | PASS | Tinjauan statis |
 | DI-T22 | JSON registry valid. | Parse JSON | Skema 1.0.0 terbaca | Document-Registry.json | PASS | Kasus uji lokal |
-| DI-T23 | Registry dan indeks konsisten. | Bandingkan tabel | 63 baris cocok | ID, judul, path dan status | PASS | Kasus uji lokal |
+| DI-T23 | Registry dan indeks konsisten. | Bandingkan tabel dalam marker dan ubah heading | 63 baris cocok, selisih tetap ditolak | DI-I11, DI-AT01 hingga DI-AT07 | PASS | Kasus uji lokal |
 | DI-T24 | Validator mendeteksi fixture broken link. | Uji tautan hilang | Ditolak dengan kode broken | Fixture broken | PASS | Kasus uji lokal |
 | DI-T25 | Validator mendeteksi fixture duplicate ID. | Uji ID sama | Ditolak dengan kode duplicate-id | Fixture duplicate-id | PASS | Kasus uji lokal |
 | DI-T26 | Validator mendeteksi fixture unregistered document. | Uji dokumen tambahan | Ditolak dengan kode unregistered | Fixture unregistered | PASS | Kasus uji lokal |
 | DI-T27 | Validator berjalan tanpa dependency baru. | Jalankan Node.js tanpa instalasi | Empat mode berhasil | Modul bawaan dan Git | PASS | Kasus uji lokal |
-| DI-T28 | Clean checkout validation berhasil. | Uji salinan indeks Git | Validator dan 35 tes lulus | Tree terisolasi sebelum instalasi | PASS | Lingkungan lokal |
-| DI-T29 | Source code aplikasi dan dependency tidak berubah serta regression testing berhasil. | Bandingkan diff dan uji regresi | Instalasi terkunci, check dan E2E lulus | Sembilan berkas dalam cakupan | PASS | Lingkungan lokal |
+| DI-T28 | Clean checkout validation berhasil. | Uji salinan indeks Git | Validator dan 50 tes lulus | Tree terisolasi sebelum instalasi | PASS | Lingkungan lokal |
+| DI-T29 | Source code aplikasi dan dependency tidak berubah serta regression testing berhasil. | Bandingkan diff dan uji regresi | Instalasi terkunci, check dan E2E lulus | Sembilan berkas sejak main, tujuh pada koreksi | PASS | Lingkungan lokal |
 | DI-T30 | Ringkasan publik, acceptance matrix dan decision traceability tersedia. | Periksa bukti | Dua laporan publik dan 91 baris lokal | DI-D01 sampai DI-D90 dan FU-07 | PASS | Penerimaan pemilik tertunda |
+
+## Pengujian tambahan setelah tinjauan independen
+
+Baseline af52405122b4d15389129ab0736c267bbb65f1e4. Setiap fixture dijalankan dalam repositori Git terisolasi. Tes memeriksa kode keluar, JSON, isi berkas dan indeks Git. Penolakan yang sesuai harapan berarti tes lulus.
+
+| ID | Skenario | Harapan validator | Hasil validator | Sesuai | Tes |
+|---|---|---|---|---|---|
+| DI-AT01 | Heading berubah | PASS | PASS (0) | Ya | PASS |
+| DI-AT02 | Heading dan judul tabel berbeda dari register | FAIL | FAIL (1) index-mismatch | Ya | PASS |
+| DI-AT03 | START hilang | FAIL | FAIL (1) registry-start-missing | Ya | PASS |
+| DI-AT04 | END hilang | FAIL | FAIL (1) registry-end-missing | Ya | PASS |
+| DI-AT05 | END ganda | FAIL | FAIL (1) registry-marker-duplicate | Ya | PASS |
+| DI-AT06 | Urutan terbalik | FAIL | FAIL (1) registry-marker-order | Ya | PASS |
+| DI-AT07 | Tabel kosong | FAIL | FAIL (1) registry-table-empty | Ya | PASS |
+| DI-AT08 | Dokumen baru tanpa entri | FAIL | FAIL (1) unregistered | Ya | PASS |
+| DI-AT09 | Laporan privat diabaikan | PASS | PASS (0) | Ya | PASS |
+| DI-AT10 | Dokumen baru terdaftar dan tertaut | PASS | PASS (0) | Ya | PASS |

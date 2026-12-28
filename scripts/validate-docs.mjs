@@ -98,9 +98,79 @@ function parse(source){
   }
   return {anchors,links:links.map(l=>typeof l==='string'?l:definitions.get(l.key))}
 }
+// Hanya komentar tersendiri di luar contoh kode yang membatasi register.
+function validateTables(source, ids) {
+  const lines = source.split(/\r?\n/)
+  const markers = []
+  let fence = ''
+  for (const [n, line] of lines.entries()) {
+    const token = line.match(/^ {0,3}(\x60{3,}|~{3,})/)?.[1]
+    if (fence) {
+      if (token?.startsWith(fence) && line.trim() === token) fence = ''
+      continue
+    }
+    if (token) { fence = token; continue }
+    const match = line.match(/^ {0,3}<!-- GOTALK:REGISTRY:(START|END) -->\s*$/)
+    if (match) markers.push({n, type: match[1]})
+  }
+  const fail = code => issue(code, index)
+  for (const type of ['START','END']) {
+    const count = markers.filter(m => m.type === type).length
+    if (!count) return fail('registry-'+type.toLowerCase()+'-missing')
+    if (count > 1) return fail('registry-marker-duplicate')
+  }
+  if (markers[0].type !== 'START') return fail('registry-marker-order')
+  const [first,last] = markers.map(m => m.n)
+  const shortcut = parse([...lines.slice(0,first), ...lines.slice(last+1)].join('\n'))
+  if (shortcut.links.length && !shortcut.links.some(h => h === 'Document-Registry.json' || h === './Document-Registry.json'))
+    issue('index-gap',index,true)
+
+  const seen = new Set()
+  let state = 'header'
+  for (const raw of lines.slice(first+1,last)) {
+    const line = raw.trim()
+    if (!line || /^#{1,6}\s+\S/.test(line)) {
+      if (state === 'separator') return fail('registry-table-invalid')
+      if (state === 'first') return fail('registry-table-empty')
+      state = 'header'
+      continue
+    }
+    if (!/^ {0,3}\|/.test(raw) || !line.endsWith('|')) return fail('registry-table-invalid')
+    const cells = line.slice(1,-1).split('|').map(x => x.trim())
+    if (cells.length !== 3) return fail('registry-table-invalid')
+    if (state === 'header') {
+      if (cells.join('|') !== 'ID|Dokumen|Status dokumen') return fail('registry-table-invalid')
+      state = 'separator'
+    } else if (state === 'separator') {
+      if (!cells.every(x => /^:?-{3,}:?$/.test(x))) return fail('registry-table-invalid')
+      state = 'first'
+    } else {
+      const [id,link,status] = cells
+      if (seen.has(id)) return fail('registry-row-duplicate')
+      seen.add(id)
+      const doc = ids.get(id)
+      const target = doc && path.posix.relative('docs',doc.path).replaceAll(' ','%20')
+      if (!doc || status !== doc.documentStatus || link !== '['+doc.title+']('+target+')')
+        return fail('index-mismatch')
+      state = 'rows'
+    }
+  }
+  if (state === 'separator') return fail('registry-table-invalid')
+  if (state === 'first' || !seen.size) return fail('registry-table-empty')
+  if (seen.size !== ids.size) return fail('index-mismatch')
+  result.checks.registryConsistency = true
+}
+
 function audit(){
-  const all=new Set(execFileSync('git',['ls-files','-z'],{cwd:root,encoding:'utf8'}).split('\0').filter(Boolean))
+  const list = (...options) => execFileSync('git',['ls-files',...options,'-z'],
+    {cwd:root,encoding:'utf8'}).split('\0').filter(Boolean)
+  const tracked = new Set(list())
+  result.includeUntracked = args.includes('--include-untracked')
+  const extra = result.includeUntracked ? list('--others','--exclude-standard') : []
+  const all = new Set([...tracked,...extra].sort())
   const files=new Set([...all].filter(p=>!blocked.test(p)&&(/^[^/]+\.md$/i.test(p)||p.startsWith('docs/'))))
+  result.trackedDocuments = [...files].filter(f => tracked.has(f)).length
+  result.untrackedDocuments = files.size - result.trackedDocuments
   result.totalDocuments=files.size
   result.excludedDocuments=all.size-files.size
   if(!files.has(registry)||!safe(registry))throw Error()
@@ -137,24 +207,26 @@ function audit(){
       }catch{issue('encoding',p)}
     }
   }
-  const navigation=readFileSync(path.join(root,index),'utf8').split(/^## Navigasi\s*$/m)[1]
-  if(navigation!==undefined){
-    const rows=navigation.split(/\r?\n/).filter(row=>/^\| [^|]+ \| \[/.test(row))
-    const expected=new Set([...ids.values()].map(d=>'| '+d.id+' | ['+d.title+']('+path.posix.relative('docs',d.path)+') | '+d.documentStatus+' |'))
-    if(rows.length!==expected.size||rows.some(row=>!expected.delete(row)))issue('index-mismatch',index)
-  }
+  result.checks.registryConsistency = false
+  if (parsed.has(index)) validateTables(read(index),ids)
   const reached=new Set([index])
   for(const p of reached)for(const t of graph.get(p)||[])reached.add(t)
   for(const p of files)if(!reached.has(p))issue('orphan',p)
   if(!parsed.has(index))issue('index',index)
   for(const d of ids.values())if(d.path!==index&&!graph.get(index)?.has(d.path))issue('index-gap',index,true)
-  result.checks={metadata:true,links:true,reachability:true,anchors:true}
+  result.checks={...result.checks,metadata:true,links:true,reachability:true,anchors:true}
 }
 let code=0
-if(args.includes('--help'))console.log('node scripts/validate-docs.mjs [--json] [--strict] | Git inventory, registry, links and anchors. Strict rejects indirect index entries. Exit 0 OK, 1 violations, 2 input/runtime.')
+if(args.length===1 && args.includes('--help'))console.log([
+  'node scripts/validate-docs.mjs [--strict] [--json] [--include-untracked]',
+  'Default: berkas kerja Markdown root dan docs/ yang dilacak Git. Periksa register, tautan dan anchor.',
+  '--include-untracked menambah berkas baru dalam cakupan yang tidak diabaikan Git.',
+  '--strict menggagalkan peringatan navigasi. --json menghasilkan JSON. Ketiga opsi dapat digabung.',
+  'Exit 0 lulus, 1 pelanggaran, 2 opsi atau eksekusi gagal.'
+].join('\n'))
 else{
   try{
-    if(args.some(x=>!['--strict','--json'].includes(x)))throw Error()
+    if(args.some(x=>!['--strict','--json','--include-untracked'].includes(x)))throw Error()
     audit()
     if(result.errors.length||args.includes('--strict')&&result.warnings.length)code=1
   }catch{issue('input-or-execution');code=2}

@@ -24,7 +24,7 @@ Gunakan indeks ini untuk menemukan keputusan produk, rancangan teknis, panduan k
 | P04-01A · Runtime dan format | 37/37 lulus setelah perbaikan. | [Ringkasan](validation/P04-01A/Summary.md) · [Matriks](validation/P04-01A/Acceptance-Matrix.md) |
 | P04-02 · README | 16/16 lulus setelah pemeriksaan tampilan GitHub. | [Ringkasan](validation/P04-02/Summary.md) · [Matriks](validation/P04-02/Acceptance-Matrix.md) |
 | P04-03 · Tata kelola Codex | 30/30 lulus pada validasi lokal. | [Ringkasan](validation/P04-03/Summary.md) · [Matriks](validation/P04-03/Acceptance-Matrix.md) |
-| P04-04 · Navigasi | 30/30 PASS teknis, menunggu pemilik | [Ringkasan](validation/P04-04/Summary.md) · [Matriks](validation/P04-04/Acceptance-Matrix.md) |
+| P04-04 · Navigasi | 30/30 awal, koreksi DI-I11 dan DI-I13, 40/40 PASS, 50 tes validator lulus | [Ringkasan](validation/P04-04/Summary.md) · [Matriks](validation/P04-04/Acceptance-Matrix.md) |
 
 ## Peta fase dan otoritas
 
@@ -36,7 +36,7 @@ Untuk menelusuri fitur, buka PRD Master, pilih PRD-M01 hingga M12 dan cocokkan k
 
 ## Pemeliharaan dan validasi otomatis
 
-Cocokkan tabel kategori dengan [register](Document-Registry.json). Status dokumen tidak menyatakan kesiapan fitur. Dari root, jalankan `node scripts/validate-docs.mjs` lalu `node --test scripts/tests/validate-docs.test.mjs`. Lihat [prosedur revisi dan penutupan](engineering/Documentation-Policy.md#validasi-dan-penutupan).
+Cocokkan tabel kategori dengan [register](Document-Registry.json). Status dokumen tidak menyatakan kesiapan fitur. Sebelum staging jalankan `node scripts/validate-docs.mjs --strict --include-untracked`, setelah staging jalankan `node scripts/validate-docs.mjs --strict` lalu `node --test scripts/tests/validate-docs.test.mjs`. Lihat [prosedur revisi dan penutupan](engineering/Documentation-Policy.md#validasi-dan-penutupan).
 
 ## Riwayat perencanaan
 
@@ -87,6 +87,8 @@ Cocokkan tabel kategori dengan [register](Document-Registry.json). Status dokume
 [Validasi akhir dan matriks 200 skenario M0](milestones/P03-Validation-M0.md) memuat tautan 12 PRD dan wireframe. Pengujian teknis menunggu M0.
 
 ## Navigasi
+
+<!-- GOTALK:REGISTRY:START -->
 
 | ID | Dokumen | Status dokumen |
 |---|---|---|
@@ -203,3 +205,5 @@ Cocokkan tabel kategori dengan [register](Document-Registry.json). Status dokume
 | VAL-P04-02 | [P04-02 — Ringkasan validasi](validation/P04-02/Summary.md) | Unverified |
 | VAL-P04-03 | [P04-03 — AGENTS.md dan tata kelola engineering Codex](validation/P04-03/Summary.md) | Unverified |
 | VAL-P04-04 | [P04-04 — Ringkasan validasi](validation/P04-04/Summary.md) | Unverified |
+
+<!-- GOTALK:REGISTRY:END -->
