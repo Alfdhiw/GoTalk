@@ -73,3 +73,6 @@ Periksa Git akhir dan kecocokan perubahan dengan mandat. Laporkan dampak, uji, r
 [Produk](docs/product/P01-Approval.md) · [ADR](docs/architecture/) · [PRD](docs/modules/) · [Panduan lokal](README.md) · [Alur Codex](docs/engineering/Codex-Workflow.md) · [Siklus teknologi](docs/engineering/Technology-Lifecycle-Policy.md)
 
 Untuk perubahan dokumentasi dalam scope, ikuti [kebijakan dokumentasi](docs/engineering/Documentation-Policy.md), perbarui [indeks](docs/INDEX.md), [register](docs/Document-Registry.json) dan [indeks validasi](docs/validation/INDEX.md) terkait. Jalankan `node scripts/validate-docs.mjs`.
+
+
+Ikuti [panduan kontribusi](CONTRIBUTING.md) dan [alur kontribusi](docs/engineering/Contribution-Workflow.md). Tetapkan mode per tugas. Mode A membatasi kerja pada lingkungan lokal. Mode B memungkinkan publikasi branch dan PR sesuai mandat tanpa merge, auto-merge atau deployment. Mode C memerlukan izin integrasi eksplisit dan seluruh prasyarat terpenuhi.

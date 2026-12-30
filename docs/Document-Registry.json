@@ -1350,6 +1350,101 @@
       "supersedes": [],
       "supersededBy": [],
       "lastReviewed": null
+    },
+    {
+      "id": "GOTALK-CONTRIBUTING",
+      "title": "Berkontribusi pada GoTalk",
+      "category": "Navigasi",
+      "phase": "P04-05",
+      "path": "CONTRIBUTING.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "CONTRIBUTION-WORKFLOW",
+        "AGENTS"
+      ],
+      "validationReferences": [
+        "VAL-P04-05"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "CONTRIBUTION-WORKFLOW",
+      "title": "Alur kontribusi GoTalk",
+      "category": "Engineering",
+      "phase": "P04-05",
+      "path": "docs/engineering/Contribution-Workflow.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "CODEX-WORKFLOW",
+        "REPORTING-POLICY",
+        "DOCUMENTATION-POLICY"
+      ],
+      "validationReferences": [
+        "VAL-P04-05"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "VAL-P04-05",
+      "title": "P04-05 — Ringkasan validasi",
+      "category": "Validasi",
+      "phase": "P04-05",
+      "path": "docs/validation/P04-05/Summary.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "CONTRIBUTION-WORKFLOW"
+      ],
+      "validationReferences": [
+        "AM-P04-05"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "AM-P04-05",
+      "title": "P04-05 — Matriks penerimaan",
+      "category": "Validasi",
+      "phase": "P04-05",
+      "path": "docs/validation/P04-05/Acceptance-Matrix.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "VAL-P04-05"
+      ],
+      "validationReferences": [
+        "VAL-P04-05"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
     }
   ]
 }

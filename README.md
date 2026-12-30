@@ -259,4 +259,4 @@ Lihat [indeks dokumentasi](docs/INDEX.md) dan [roadmap resmi](https://app.notion
 
 ## Kontribusi dan lisensi
 
-Panduan kontribusi lengkap dijadwalkan pada P04-05. Tinjau README setiap kali milestone mengubah instalasi, runtime, konfigurasi atau penggunaan aplikasi. Belum ada lisensi yang ditetapkan di repository ini.
+Baca [panduan kontribusi](CONTRIBUTING.md) sebelum memulai perubahan. Tinjau README setiap kali milestone mengubah instalasi, runtime, konfigurasi atau penggunaan aplikasi. Belum ada lisensi yang ditetapkan di repository ini.
