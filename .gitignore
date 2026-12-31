@@ -1,12 +1,7 @@
 # Berkas lingkungan, kredensial, dan kunci
 .env
 .env.*
-!.env.example
 .envrc
-*.key
-*.pem
-*.p12
-*.pfx
 credentials.*
 secrets.*
 
@@ -41,3 +36,54 @@ test-results/
 
 # Bukti pengujian mentah hanya disimpan lokal
 /reports/
+
+# P04-06: hanya dua contoh konfigurasi ini yang publik
+.env.example
+!/apps/server/.env.example
+!/apps/web/.env.example
+?*.env
+?*.env.*
+*.envrc
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+*.ppk
+id_rsa*
+id_ed25519*
+.ssh/
+.azure/
+.gcloud/
+*service-account*.json
+*service_account*.json
+*credentials*.json
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.mp4
+*.m4a
+*.ogg
+*.flac
+*.aac
+*.mov
+*.avi
+*.mkv
+*.opus
+*.har
+*.pcap*
+*.log.*
+private/
+candidate-data/
+interview-data/
+transcripts/
+cvs/
+debug-network/
+*serviceaccount*.json

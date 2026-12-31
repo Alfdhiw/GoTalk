@@ -16,7 +16,7 @@
 | CT-T10 | Contoh commit valid dan konsisten. | Tinjau isi dan acuan | Sesuai keputusan | Contoh benar dan salah dibedakan | W · fix(web): handle denied microphone access | PASS | Tinjauan statis |
 | CT-T11 | Pull request workflow tersedia. | Tinjau isi dan acuan | Sesuai keputusan | Draft dan PR aktif dibahas | W · PR adalah jalur standar | PASS | Tinjauan statis |
 | CT-T12 | Template PR tersedia pada lokasi yang tepat. | Tinjau isi dan acuan | Sesuai keputusan | Satu template, checklist kosong | P · Definition of Done | PASS | Tinjauan statis |
-| CT-T13 | Template PR dapat digunakan otomatis pada GitHub setelah integrasi ke default branch. | Bandingkan main | Formulir terisi otomatis | Belum tersedia di main | P · Bukti pengujian | BLOCKED | Uji pascamerge |
+| CT-T13 | Template PR dapat digunakan otomatis pada GitHub setelah integrasi ke default branch. | Observasi pemilik | Formulir terisi otomatis | Terisi otomatis pada 31 Desember 2026 | PR #3 | PASS | Pramerge BLOCKED, belum ada di main |
 | CT-T14 | Persyaratan review sesuai kondisi solo developer. | Tinjau isi dan acuan | Sesuai keputusan | Review mandiri dan aturan GitHub | W · review mandiri | PASS | Tinjauan statis |
 | CT-T15 | Empat tingkat risiko terdokumentasi. | Tinjau isi dan acuan | Sesuai keputusan | R1–R4 menurut dampak tertinggi | W · R4 Critical | PASS | Tinjauan statis |
 | CT-T16 | Matriks pengujian berbasis risiko tersedia. | Tinjau isi dan acuan | Sesuai keputusan | Matriks mencakup 11 kasus | W · matriks pengujian | PASS | Tinjauan statis |
@@ -44,3 +44,8 @@
 | CT-T38 | Tidak ada perubahan aplikasi dan dependency. | Periksa inventaris | Tanpa selisih | Kode dan lockfile tetap | Diff baseline dan SHA-256 | PASS | Lingkungan lokal |
 | CT-T39 | Clean checkout dan regression testing berhasil. | Regresi mock | Tanpa selisih | Instalasi terkunci, check dan E2E lulus | Snapshot Git dan pnpm | PASS | Lingkungan lokal |
 | CT-T40 | Summary publik dan acceptance matrix tersedia. | Periksa inventaris | Tanpa selisih | Dua laporan terdaftar | Indeks validasi | PASS | Lingkungan lokal |
+
+
+## Hasil pascamerge P04-05
+
+Pada 31 Desember 2026 pemilik mengonfirmasi bahwa template terisi otomatis sebelum pengisian manual. Observasi pemilik dicatat dalam [PR #3](https://github.com/Alfdhiw/GoTalk/pull/3). CT-T13 PASS pascamerge membawa hasil P04-05 dari 39 PASS dan 1 BLOCKED menjadi 40/40 PASS. EC-T13 menguji duplikasi variabel secara terpisah.

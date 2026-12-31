@@ -23,7 +23,7 @@ const additional = [
   ['DI-AT04','registry-end-missing'], ['DI-AT05','registry-marker-duplicate'],
   ['DI-AT06','registry-marker-order'], ['DI-AT07','registry-table-empty'],
   ['DI-AT08','unregistered'], ['DI-AT09'], ['DI-AT10'],
-  ['examples'], ['duplicate-row','registry-row-duplicate'], ['bad-header','registry-table-invalid'],
+  ['examples'], ['credential-policy'], ['duplicate-row','registry-row-duplicate'], ['bad-header','registry-table-invalid'],
   ['missing-row','index-mismatch'], ['untracked-default']
 ]
 cases.push(...additional.map(([name]) => [name]))
@@ -71,6 +71,15 @@ for(const [name,change] of cases)test(name,t=>{
     'docs/Document-Registry.json':name==='invalid-json'?'{':JSON.stringify({schemaVersion:name==='schema'?'2':'1.0.0',documents})
   }
   if (name === 'DI-AT09') source['.gitignore'] = '/reports/\n'
+  if(name==='credential-policy'){
+    mkdirSync(join(cwd,'docs','engineering'))
+    const path='engineering/Credential-Management.md'
+    documents[2].path='docs/'+path
+    source['docs/Document-Registry.json']=JSON.stringify({schemaVersion:'1.0.0',documents})
+    source['docs/INDEX.md']=source['docs/INDEX.md'].replaceAll('A%20B.md',path)
+    source['docs/'+path]=source['docs/A B.md']
+    delete source['docs/A B.md']
+  }
   for(const [p,s] of Object.entries(source))writeFileSync(join(cwd,p),s)
   git('add','--',...Object.keys(source))
   const before = readFileSync(join(cwd,'.git','index'))
@@ -92,6 +101,14 @@ for(const [name,change] of cases)test(name,t=>{
     assert.equal(data.status,ok.has(name)?'PASS':'FAIL')
     assert.equal(data.untrackedDocuments,['DI-AT08','DI-AT10'].includes(name)?1:0)
     if (ok.has(name)) assert.equal(data.checks.registryConsistency,true)
+  }
+  if(name==='credential-policy'){
+    const index=join(cwd,'docs/INDEX.md')
+    writeFileSync(index,source['docs/INDEX.md']+'\n\n[privat](engineering/credentials.json)')
+    const negative=run()
+    assert.equal(negative.status,1)
+    assert(JSON.parse(negative.stdout).errors.some(e=>e.code==='private'))
+    writeFileSync(index,source['docs/INDEX.md'])
   }
   assert.deepEqual(readFileSync(join(cwd,'.git','index')),before)
   if(name==='exit')assert.equal(run('--bad').status,2)

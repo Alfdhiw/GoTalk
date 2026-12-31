@@ -12,8 +12,10 @@ function issue(code,file=registry,warn=false){
   result[warn?'warnings':'errors'].push({code,file})
 }
 const blocked=/(^|\/)(reports|\.git|node_modules|\.venv|dist|test-results|playwright-report|backups?|\.env[^/]*|credentials?[^/]*|secrets?[^/]*)(\/|$)|\.(bak|tmp|pem|key|old)$|~$/i
+// Hanya dokumen kebijakan publik ini yang dikecualikan dari filter nama.
+const isBlocked = path => path !== 'docs/engineering/Credential-Management.md' && blocked.test(path)
 function safe(p){
-  if(blocked.test(p)||/[\\:\0]/.test(p))return false
+  if(isBlocked(p)||/[\\:\0]/.test(p))return false
   let dir=root
   for(const part of p.split('/')){
     if(!part||/[. ]$/.test(part))return false
@@ -168,7 +170,7 @@ function audit(){
   result.includeUntracked = args.includes('--include-untracked')
   const extra = result.includeUntracked ? list('--others','--exclude-standard') : []
   const all = new Set([...tracked,...extra].sort())
-  const files=new Set([...all].filter(p=>!blocked.test(p)&&(/^[^/]+\.md$/i.test(p)||p.startsWith('docs/'))))
+  const files=new Set([...all].filter(p=>!isBlocked(p)&&(/^[^/]+\.md$/i.test(p)||p.startsWith('docs/'))))
   result.trackedDocuments = [...files].filter(f => tracked.has(f)).length
   result.untrackedDocuments = files.size - result.trackedDocuments
   result.totalDocuments=files.size
@@ -198,7 +200,7 @@ function audit(){
         if(/^(\/|[a-z]+:)|\\|\0/i.test(local)){issue('absolute',p);continue}
         const dest=local?path.posix.join(path.posix.dirname(p),local).replace(/\/$/,'')||'.':p
         if(dest==='..'||dest.startsWith('../')){issue('escape',p);continue}
-        if(blocked.test(dest)){issue('private',p);continue}
+        if(isBlocked(dest)){issue('private',p);continue}
         if(!all.has(dest)&&!dirs.has(dest)){issue(names.has(dest.toLowerCase())?'case':'broken',p);continue}
         if(all.has(dest)&&!safe(dest)){issue('unsafe-target',p);continue}
         targets.add(dest)
