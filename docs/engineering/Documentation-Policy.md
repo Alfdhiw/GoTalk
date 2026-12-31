@@ -63,3 +63,8 @@ Batas register memakai tepat satu pasangan `<!-- GOTALK:REGISTRY:START -->` dan 
 Exit 0 berarti tidak ada pelanggaran fatal, 1 pelanggaran, 2 input atau eksekusi gagal. Parser memeriksa heading ATX, anchor eksplisit, tautan inline, referensi eksplisit dan direktori Git. Contoh fenced dan inline code dilewati. Tidak memeriksa jaringan, rendering, syntax GFM lengkap, HTML kompleks, heading Setext atau nesting arbitrer. Tinjau manual contoh kompleks dan makna persetujuan. Validator tidak menulis file.
 
 Saat menutup milestone, periksa kembali indeks, register, bukti publik, matriks, riwayat kegagalan dan perbaikan, risiko tersisa, baseline dan hasil checkout bersih. Pisahkan acceptance teknis, publikasi, merge dan penerimaan pemilik. P04-05 sampai P04-10 tetap terpisah, termasuk integrasi CI P04-07.
+
+
+## Template pull request
+
+Sesuai cakupan P04-05, `.github/pull_request_template.md` merupakan formulir operasional GitHub di luar Markdown root dan docs/. Periksa langsung lokasi tunggal, struktur, tabel, checklist kosong, status pengujian dan privasi pada setiap perubahan. Uji pemuatan otomatis setelah integrasi ke default branch. Pendekatan ini menjaga batas inventaris tanpa membuka seluruh .github kepada validator.
