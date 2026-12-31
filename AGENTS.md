@@ -76,3 +76,6 @@ Untuk perubahan dokumentasi dalam scope, ikuti [kebijakan dokumentasi](docs/engi
 
 
 Ikuti [panduan kontribusi](CONTRIBUTING.md) dan [alur kontribusi](docs/engineering/Contribution-Workflow.md). Tetapkan mode per tugas. Mode A membatasi kerja pada lingkungan lokal. Mode B memungkinkan publikasi branch dan PR sesuai mandat tanpa merge, auto-merge atau deployment. Mode C memerlukan izin integrasi eksplisit dan seluruh prasyarat terpenuhi.
+
+
+Untuk [konfigurasi lingkungan](docs/engineering/Environment-Configuration.md), ikuti [aturan kredensial](docs/engineering/Credential-Management.md). Jalankan `node scripts/validate-environment.mjs --include-untracked` sebelum staging dan `node scripts/validate-environment.mjs --staged` setelahnya. Tahan publikasi bila ada dugaan kebocoran.

@@ -25,11 +25,12 @@ Gunakan indeks ini untuk menemukan keputusan produk, rancangan teknis, panduan k
 | P04-02 · README | 16/16 lulus setelah pemeriksaan tampilan GitHub. | [Ringkasan](validation/P04-02/Summary.md) · [Matriks](validation/P04-02/Acceptance-Matrix.md) |
 | P04-03 · Tata kelola Codex | 30/30 lulus pada validasi lokal. | [Ringkasan](validation/P04-03/Summary.md) · [Matriks](validation/P04-03/Acceptance-Matrix.md) |
 | P04-04 · Navigasi | 30/30 awal, koreksi DI-I11 dan DI-I13, 40/40 PASS, 50 tes validator lulus | [Ringkasan](validation/P04-04/Summary.md) · [Matriks](validation/P04-04/Acceptance-Matrix.md) |
-| P04-05 · Kontribusi | Dalam peninjauan | [Ringkasan](validation/P04-05/Summary.md) · [Matriks](validation/P04-05/Acceptance-Matrix.md) |
+| P04-05 · Kontribusi | PR #2 terintegrasi, CT-T13 tertunda | [Ringkasan](validation/P04-05/Summary.md) · [Matriks](validation/P04-05/Acceptance-Matrix.md) |
+| P04-06 · Lingkungan | Mode B · R3 | [Ringkasan](validation/P04-06/Summary.md) · [Matriks](validation/P04-06/Acceptance-Matrix.md) |
 
 ## Peta fase dan otoritas
 
-P01 produk, P02 arsitektur dan P03 UX serta PRD sudah ditutup. P04-01 hingga P04-04 selesai. P04-05 menunggu review. Mulai dari [kebijakan dokumentasi](engineering/Documentation-Policy.md) untuk revisi dan [indeks validasi](validation/INDEX.md) untuk riwayat.
+P01 produk, P02 arsitektur dan P03 UX serta PRD sudah ditutup. P04-01 hingga P04-04 selesai. P04-05 terintegrasi, CT-T13 menunggu observasi. P04-06 dalam peninjauan. Mulai dari [kebijakan dokumentasi](engineering/Documentation-Policy.md) untuk revisi dan [indeks validasi](validation/INDEX.md) untuk riwayat.
 
 Ikuti mandat pemilik, keputusan produk, ADR, PRD, kebijakan engineering, hasil aktual, lalu ringkasan. [Register JSON](Document-Registry.json) menyimpan identitas dan relasi. Gunakan Git jika versi tidak tersedia. Unverified menandai bukti status yang belum lengkap. Infrastruktur cloud ADR-008 tetap Proposed.
 
@@ -134,6 +135,8 @@ Cocokkan tabel kategori dengan [register](Document-Registry.json). Status dokume
 
 | ID | Dokumen | Status dokumen |
 |---|---|---|
+| CREDENTIAL-MGMT | [Pengelolaan kredensial GoTalk](engineering/Credential-Management.md) | In Review |
+| ENV-CONFIG | [Konfigurasi lingkungan GoTalk](engineering/Environment-Configuration.md) | In Review |
 | CONTRIBUTION-WORKFLOW | [Alur kontribusi GoTalk](engineering/Contribution-Workflow.md) | In Review |
 | CODEX-WORKFLOW | [Alur kerja Codex untuk GoTalk](engineering/Codex-Workflow.md) | Unverified |
 | DOCUMENTATION-POLICY | [Kebijakan dokumentasi GoTalk](engineering/Documentation-Policy.md) | Unverified |
@@ -197,6 +200,8 @@ Cocokkan tabel kategori dengan [register](Document-Registry.json). Status dokume
 
 | ID | Dokumen | Status dokumen |
 |---|---|---|
+| AM-P04-06 | [P04-06 — Matriks penerimaan](validation/P04-06/Acceptance-Matrix.md) | In Review |
+| VAL-P04-06 | [P04-06 — Ringkasan validasi](validation/P04-06/Summary.md) | In Review |
 | AM-P04-05 | [P04-05 — Matriks penerimaan](validation/P04-05/Acceptance-Matrix.md) | In Review |
 | VAL-P04-05 | [P04-05 — Ringkasan validasi](validation/P04-05/Summary.md) | In Review |
 | AM-P04-01 | [P04-01 — Matriks penerimaan](validation/P04-01/Acceptance-Matrix.md) | Unverified |

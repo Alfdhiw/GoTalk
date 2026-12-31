@@ -32,3 +32,6 @@ Gunakan B bila publikasi branch diizinkan tanpa merge. Izin berlaku per tugas. D
 ## Definition of Done
 
 Pastikan kriteria terpenuhi, tes relevan lulus, diff bersih dari perubahan asing dan rahasia, dokumentasi serta bukti tersedia, dan risiko tersisa dicatat. Verifikasi setiap tahap publikasi yang diizinkan. Squash Merge menjadi standar PR rutin setelah izin integrasi. Jika terjadi regresi, identifikasi commit, tinjau dampak data, usulkan revert melalui PR dan uji ulang. Pemilik menentukan penerimaan akhir dan mandat berikutnya.
+
+
+Untuk [konfigurasi lingkungan](docs/engineering/Environment-Configuration.md), ikuti [aturan kredensial](docs/engineering/Credential-Management.md). Jalankan `node scripts/validate-environment.mjs --include-untracked` sebelum staging dan `node scripts/validate-environment.mjs --staged` setelahnya. Tahan publikasi bila ada dugaan kebocoran.

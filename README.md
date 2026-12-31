@@ -81,6 +81,8 @@ Dari root repository, jalankan kedua server dalam satu terminal.
 pnpm dev
 ```
 
+Simulasi tidak memerlukan kunci atau file lokal. Untuk mengganti port, tetapkan GOTALK_SERVER_PORT dan GOTALK_WEB_PORT di proses bersama sebelum menjalankan `pnpm dev`. Gunakan [panduan konfigurasi](docs/engineering/Environment-Configuration.md) dan [pengelolaan kredensial](docs/engineering/Credential-Management.md). Jangan letakkan rahasia di web atau root.
+
 Untuk melihat log terpisah, gunakan `pnpm dev:server` di satu terminal dan `pnpm dev:web` di terminal kedua sebagai pengganti `pnpm dev`.
 
 1. Buka [frontend](http://127.0.0.1:5173) di Chrome. Halaman **Periksa kesiapan sesi** menampilkan **Belum diperiksa**.

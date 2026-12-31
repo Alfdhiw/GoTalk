@@ -1445,6 +1445,100 @@
       "supersedes": [],
       "supersededBy": [],
       "lastReviewed": null
+    },
+    {
+      "id": "ENV-CONFIG",
+      "title": "Konfigurasi lingkungan GoTalk",
+      "category": "Engineering",
+      "phase": "P04-06",
+      "path": "docs/engineering/Environment-Configuration.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "CREDENTIAL-MGMT"
+      ],
+      "validationReferences": [
+        "VAL-P04-06"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "CREDENTIAL-MGMT",
+      "title": "Pengelolaan kredensial GoTalk",
+      "category": "Engineering",
+      "phase": "P04-06",
+      "path": "docs/engineering/Credential-Management.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "ENV-CONFIG",
+        "REPORTING-POLICY"
+      ],
+      "validationReferences": [
+        "VAL-P04-06"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "VAL-P04-06",
+      "title": "P04-06 — Ringkasan validasi",
+      "category": "Validasi",
+      "phase": "P04-06",
+      "path": "docs/validation/P04-06/Summary.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "ENV-CONFIG",
+        "CREDENTIAL-MGMT"
+      ],
+      "validationReferences": [
+        "AM-P04-06"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "AM-P04-06",
+      "title": "P04-06 — Matriks penerimaan",
+      "category": "Validasi",
+      "phase": "P04-06",
+      "path": "docs/validation/P04-06/Acceptance-Matrix.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "ENV-CONFIG"
+      ],
+      "validationReferences": [
+        "VAL-P04-06"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
     }
   ]
 }

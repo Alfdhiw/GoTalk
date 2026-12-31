@@ -12,5 +12,6 @@ Baca ringkasan untuk konteks dan matriks untuk hasil per kasus. SHA singkat meru
 | P04-03 · Governance | 2026-12-27 | 30/30 PASS teknis lokal, publikasi 47f31008c4c936a35c6517eb1ca3618bb226d7ca | d988c86 → 47f3100 | [Ringkasan](P04-03/Summary.md) · [Matriks](P04-03/Acceptance-Matrix.md) |
 | P04-04 · Navigasi | 2026-12-28 | 30/30 awal, koreksi DI-I11 dan DI-I13, 40/40 PASS, 50 tes validator lulus | 483650b2eb96d5b5a8a4b5f0351492c489d63f9c → af52405122b4d15389129ab0736c267bbb65f1e4 ? lihat riwayat Git | [Ringkasan](P04-04/Summary.md) · [Matriks](P04-04/Acceptance-Matrix.md) |
 | P04-05 · Kontribusi | 2026-12-30 | Review Mode B, CT-T13 setelah integrasi | a54fd2a055d27634e8ab2db0e2d26f6d8a1183df | [Ringkasan](P04-05/Summary.md) · [Matriks](P04-05/Acceptance-Matrix.md) |
+| P04-06 · Lingkungan | 2026-12-31 | Mode B · R3 | 51422fcbe1f12352c2bfe5656a196c4a15587f7f | [Ringkasan](P04-06/Summary.md) · [Matriks](P04-06/Acceptance-Matrix.md) |
 
-P04-01 hingga P04-04 ditutup pemilik. P04-05 menunggu review. M0 masih menunggu pengujian.
+P04-01 hingga P04-04 ditutup pemilik. PR #2 terintegrasi, CT-T13 masih menunggu observasi pemilik. M0 masih menunggu pengujian.
