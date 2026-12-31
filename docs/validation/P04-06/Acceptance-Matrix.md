@@ -46,14 +46,14 @@
 | EC-T40 | Fixture Node · validate-environment.test.mjs | Staged sesuai index meski working tree berbeda | Kedua arah selisih indeks dan salinan kerja terdeteksi | Tes Node dan kode keluar | PASS | Indeks saat ini dan fixture sintetis |
 | EC-T41 | Fixture Node · validate-environment.test.mjs | Untracked publik berisiko terdeteksi | Dokumen baru dengan spasi dan pola sintetis ditolak | Tes Node dan kode keluar | PASS | Indeks saat ini dan fixture sintetis |
 | EC-T42 | Fixture Node · validate-environment.test.mjs | stdout dan stderr validator bebas nilai sensitif | Penanda tidak muncul di stdout atau stderr | Tes Node dan kode keluar | PASS | Indeks saat ini dan fixture sintetis |
-| EC-T43 | Fixture Node · validate-environment.test.mjs dan CLI lingkungan | Semua tes validator environment lulus | 13 kasus validator dan 2 runtime lulus | Tes Node dan kode keluar | PASS | Mock sintetis |
+| EC-T43 | Fixture Node · validate-environment.test.mjs dan CLI lingkungan | Semua tes validator environment lulus | 20 kasus validator dan 2 runtime lulus | Tes Node dan kode keluar | PASS | Mock sintetis |
 | EC-T44 | CLI validate-docs --strict | Validator docs strict lulus | Kedua pemeriksaan ketat lulus | Hasil runner | PASS | Windows lokal |
 | EC-T45 | Node · validate-docs.test.mjs | Semua tes validator docs lulus | 51 kasus unik lulus | Hasil runner | PASS | Windows lokal |
 | EC-T46 | pnpm check | pnpm check lulus | Lint, format, typecheck, unit, integrasi dan build lulus | Hasil runner | PASS | Windows lokal |
 | EC-T47 | Playwright · session.spec.ts | pnpm test:e2e lulus | Browser menampilkan status siap | Hasil runner | PASS | Windows lokal |
 | EC-T48 | Integrasi api.test.ts dan Playwright | Health dan mock API berfungsi sesuai kontrak | Health dan kontrak perintah valid, payload salah ditolak | Hasil runner | PASS | Windows lokal |
 | EC-T49 | Git dan pnpm install --frozen-lockfile | Checkout bersih dengan frozen install berhasil tanpa credential | Instalasi terkunci pada snapshot Git lulus | Snapshot dan register | PASS | Windows lokal |
-| EC-T50 | Inventaris Git dan pemeriksaan ID | Ringkasan, register dan matriks lengkap serta konsisten | 71 dokumen, 135 keputusan dan 50 baris unik | Snapshot dan register | PASS | Windows lokal |
+| EC-T50 | Inventaris Git dan pemeriksaan ID | Ringkasan, register dan matriks lengkap serta konsisten | 71 dokumen, 135 keputusan awal, 50 kasus utama dan 10 tambahan unik | Snapshot dan register | PASS | Windows lokal |
 
 ## Ketertelusuran keputusan
 
@@ -194,3 +194,40 @@
 | EC-D133 | Tanpa deploy atau API berbayar | Ringkasan · Batas publikasi dan serah terima |
 | EC-D134 | Tanpa perubahan GitHub Secrets atau pengaturan repo | Ringkasan · Batas publikasi dan serah terima |
 | EC-D135 | Rollback terdokumentasi dan clean checkout | Ringkasan · Batas publikasi dan serah terima |
+
+
+## Penerimaan tambahan pada PR #3
+
+| ID | Metode | Harapan | Aktual | Bukti aman | Status | Batasan |
+|---|---|---|---|---|---|---|
+| EC-AT01 | Kontrol dan negasi web | Tolak pengecualian privat | Kontrol 0, negasi 1 | effective-ignore apps/web/.env.local | PASS | Fixture sintetis |
+| EC-AT02 | Kontrol dan negasi server | Tolak pengecualian privat | Kontrol 0, negasi 1 | effective-ignore apps/server/.env.local | PASS | Fixture sintetis |
+| EC-AT03 | Stage aturan anak, pulihkan salinan kerja | Indeks tetap ditolak | Normal 0, staged 1 | Fixture kedua aplikasi | PASS | Fixture sintetis |
+| EC-AT04 | Hapus aturan sqlite3 hanya di indeks | Normal lulus, staged menolak | 0 dan 1 | Probe sample.sqlite3 | PASS | Fixture sintetis |
+| EC-AT05 | Hapus aturan sqlite3 hanya di salinan kerja | Staged lulus, normal menolak | 0 dan 1 | Probe sample.sqlite3 | PASS | Fixture sintetis |
+| EC-AT06 | Uji db, sqlite, sqlite3, wal, shm dan journal | Semua terlindungi, pelemahan ditolak | Git mengabaikan 12 sampel, negasi ditolak | Fixture database dan sidecar | PASS | Fixture sintetis |
+| EC-AT07 | Bandingkan direktori privat dan berkas publik | Lindungi cloud dan kandidat, izinkan dokumen | Negasi privat dan blokir ekstensi publik ditolak | Git dan validator pada fixture | PASS | Fixture sintetis |
+| EC-AT08 | Samakan snapshot untuk kontrol dan pelanggaran | Hasil sama per pasangan | Kontrol 0/0, negasi 1/1 | Fixture bertingkat web dan server | PASS | Fixture sintetis |
+| EC-AT09 | Bandingkan status, isi, bytes dan entri indeks | Tidak berubah pada 0, 1 atau 2 | Identik termasuk konflik indeks | Assertion sebelum dan sesudah | PASS | Fixture sintetis |
+| EC-AT10 | Checkout terisolasi dari commit kandidat | Instalasi terkunci dan seluruh suite lulus | Semua perintah keluar 0 | Git tree, pnpm, Node dan Playwright | PASS | Windows lokal |
+
+## Bukti koreksi
+
+- EC-FA01 — Probe Git efektif pada root dan direktori aturan
+- EC-FA02 — Kontrol web, server dan dua contoh publik
+- EC-FA03 — Aturan baru, spasi serta negasi aman dan berbahaya
+- EC-FA04 — Inventaris mode, stage dan blob dari satu ls-files, konflik ditolak
+- EC-FA05 — verifyIgnore dipakai semua mode dan isi staged tetap diaudit
+- EC-FA06 — privateSamples, sidecar, dokumen dan data kandidat
+- EC-FA07 — Repositori sementara, lingkungan terisolasi, NUL dan cleanup finally
+- EC-FA08 — Tujuh tes tambahan di validate-environment.test.mjs
+- EC-FA09 — Perbandingan status, isi dan indeks sebelum dan sesudah
+- EC-FA10 — Filter privat sebelum baca, uji junction dan penanda keluaran
+- EC-FA11 — Uji ulang 50 kasus utama dengan fixture, runtime dan browser
+- EC-FA12 — Instalasi terkunci dan suite pada tree kandidat
+- EC-FA13 — Reproduksi dan batasan di ringkasan
+- EC-FA14 — Observasi pemilik dan riwayat di kedua milestone
+- EC-FA15 — Indeks, register, matriks dan ringkasan tersinkronisasi
+- EC-FA16 — Gerbang publikasi branch yang sama, bukti SHA eksternal di serah terima
+
+Pada 31 Desember 2026 pemilik mengonfirmasi bahwa template terisi otomatis sebelum pengisian manual. Observasi pemilik dicatat dalam [PR #3](https://github.com/Alfdhiw/GoTalk/pull/3). CT-T13 PASS pascamerge membawa hasil P04-05 dari 39 PASS dan 1 BLOCKED menjadi 40/40 PASS. EC-T13 menguji duplikasi variabel secara terpisah.

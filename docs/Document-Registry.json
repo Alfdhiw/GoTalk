@@ -1410,7 +1410,7 @@
       "sourceStatus": null,
       "documentStatus": "In Review",
       "implementationStatus": null,
-      "validationStatus": null,
+      "validationStatus": "PASS",
       "owner": null,
       "approvalReferences": [],
       "relatedDocuments": [
@@ -1433,7 +1433,7 @@
       "sourceStatus": null,
       "documentStatus": "In Review",
       "implementationStatus": null,
-      "validationStatus": null,
+      "validationStatus": "PASS",
       "owner": null,
       "approvalReferences": [],
       "relatedDocuments": [
@@ -1503,7 +1503,7 @@
       "sourceStatus": null,
       "documentStatus": "In Review",
       "implementationStatus": null,
-      "validationStatus": null,
+      "validationStatus": "PASS",
       "owner": null,
       "approvalReferences": [],
       "relatedDocuments": [
@@ -1527,7 +1527,7 @@
       "sourceStatus": null,
       "documentStatus": "In Review",
       "implementationStatus": null,
-      "validationStatus": null,
+      "validationStatus": "PASS",
       "owner": null,
       "approvalReferences": [],
       "relatedDocuments": [

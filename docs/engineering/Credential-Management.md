@@ -36,3 +36,10 @@ Simpan CV, transkrip, audio dan data wawancara dalam direktori privat seperti `.
 Exit 0 lulus, 1 pelanggaran, 2 kesalahan opsi atau eksekusi. Pemeriksaan read-only menilai nama privat, struktur contoh, aturan ignore dan pola berisiko. Symlink ditolak. Berkas privat ignored tidak dibuka. Verifikasi juga aturan Git efektif karena urutan, negasi dan aturan lokal dapat memengaruhi hasil. Jangan unggah bukti mentah. Gunakan [kebijakan pelaporan](Reporting-Policy.md).
 
 Pola dapat menandai contoh sintetis atau melewatkan nilai terpotong, format baru dan konten terenkripsi. Periksa temuan secara privat sebelum keputusan. Pemeriksaan ini tidak mengaudit riwayat penuh, tidak menguji validitas kunci dan tidak memasang workflow CI. Lihat [konfigurasi lokal](Environment-Configuration.md).
+
+
+## Pemeriksaan efektivitas ignore
+
+Semua mode menggunakan probe privat dan publik yang sama. Validator membuat repositori sementara kosong dan hanya menyalin isi aturan .gitignore sesuai struktur relatif. Git menentukan efek urutan dan negasi melalui check-ignore --no-index --stdin -z. Aturan global dan info/exclude pengguna tidak ikut menentukan kelulusan. Direktori sementara dibersihkan setelah pemeriksaan.
+
+Mode standar memeriksa isi kerja untuk path tracked. Gunakan --include-untracked untuk menyertakan aturan baru yang terlihat oleh Git. Mode --staged memakai mode dan ID blob dari satu inventaris indeks, termasuk aturan bertingkat. Konflik atau kegagalan Git menghentikan pemeriksaan. Jalur privat yang sudah terlacak ditolak sebelum pembacaan isi. Cakupan berupa sampel pada root, kedua aplikasi dan direktori pemilik aturan. Pengecualian untuk nama khusus di luar sampel tetap perlu review diff.

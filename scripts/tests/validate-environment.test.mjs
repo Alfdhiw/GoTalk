@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync, symlinkSync} from 'node:fs'
+import {readdirSync, lstatSync, mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync, symlinkSync} from 'node:fs'
 import {join, dirname} from 'node:path'
 import {tmpdir} from 'node:os'
 import {spawnSync,execFileSync} from 'node:child_process'
@@ -105,4 +105,103 @@ test('isolasi Git, contoh, sumber Vite dan sensor keluaran',t=>{
  symlinkSync(outside,join(cwd,'link'),process.platform==='win32'?'junction':'dir')
  git('update-index','--add','--cacheinfo','100644',git('rev-parse',':'+risk).toString().trim(),'link/safe.md')
  run(1,'unsafe-or-missing')
+})
+
+function isolation(t) {
+  const dir=mkdtempSync(join(tmpdir(),'gotalk ignore '))
+  t.after(()=>rmSync(dir,{recursive:true,force:true,maxRetries:3}))
+  const env=Object.fromEntries(Object.entries(process.env).filter(([k])=>!/^(GIT_|HOME$|XDG_CONFIG_HOME$)/i.test(k)))
+  Object.assign(env,{GIT_CONFIG_GLOBAL:'/dev/null',GIT_CONFIG_NOSYSTEM:'1',HOME:dir,GIT_OPTIONAL_LOCKS:'0'})
+  const git=(...args)=>execFileSync('git',args,{cwd:dir,env,stdio:'pipe'})
+  const write=(path,text)=>{
+    mkdirSync(dirname(join(dir,path)),{recursive:true})
+    writeFileSync(join(dir,path),text)
+  }
+  const script='scripts/validate-environment.mjs'
+  const paths=[script,backend,web,'.gitignore']
+  git('init','-q','--template=')
+  for(const path of paths)write(path,readFileSync(new URL('../../'+path,import.meta.url)))
+  git('add','--',...paths)
+  const original=readFileSync(join(dir,'.gitignore'),'utf8')
+  const state=()=>[
+    git('status','--porcelain=v1','-z','--untracked-files=all'),
+    git('ls-files','--stage','-z'),readFileSync(join(dir,'.git/index')),
+    ...readdirSync(dir,{recursive:true}).filter(f=>f.split(/[\\/]/)[0]!=='.git').sort()
+      .flatMap(f=>lstatSync(join(dir,f)).isFile()?[f,readFileSync(join(dir,f))]:[f])
+  ]
+  function audit(mode,status,reason,overrides={}){
+    const before=state()
+    const result=spawnSync(process.execPath,[script,...(mode?[mode]:[])],{cwd:dir,env:{...env,...overrides},encoding:'utf8'})
+    assert.equal(result.status,status)
+    const text=result.stdout+result.stderr
+    assert.ok(!text.includes(marker))
+    assert.ok(text.includes(reason),reason)
+    assert.deepEqual(state(),before)
+  }
+  return {dir,git,write,original,audit}
+}
+
+for (const app of ['web','server']) test('aturan bertingkat '+app,t=>{
+  const {write,git,audit}=isolation(t)
+  const file='apps/'+app+'/.gitignore'
+  const target='apps/'+app+'/.env.local'
+  git('check-ignore','--no-index',target)
+  write(file,'!README.md\n!.env.local\n.env.local\n')
+  git('add','--',file)
+  for(const mode of ['','--staged'])audit(mode,0,'PASS')
+  write(file,'!.env.local\n')
+  git('add','--',file)
+  assert.throws(()=>git('check-ignore','--no-index',target),{status:1})
+  for(const mode of ['','--staged'])audit(mode,1,'effective-ignore '+target)
+  write(file,'!README.md\n')
+  audit('',0,'PASS')
+  audit('--staged',1,'effective-ignore '+target)
+})
+
+for(const unsafe of ['index','working'])test('sqlite3 hanya lemah di '+unsafe,t=>{
+  const {write,git,audit,original}=isolation(t)
+  const target='sample.sqlite3'
+  git('check-ignore','--no-index',target)
+  write('.gitignore',original.replace(/^\*\.sqlite3\r?$/m,''))
+  assert.throws(()=>git('check-ignore','--no-index',target),{status:1})
+  if(unsafe==='index'){
+    git('add','--','.gitignore')
+    write('.gitignore',original)
+  }
+  audit(unsafe==='index'?'':'--staged',0,'PASS')
+  audit(unsafe==='index'?'--staged':'',1,'effective-ignore '+target)
+})
+
+test('aturan baru, spasi dan isolasi exclude pengguna',t=>{
+  const {write,audit,git,dir}=isolation(t)
+  write('folder kerja/.gitignore','!.env.production\n')
+  audit('',0,'PASS')
+  audit('--include-untracked',1,'effective-ignore folder kerja/.env.production')
+  write('.git/info/exclude','*.md\n*.sqlite3\n')
+  write('global.cfg','[core]\n excludesFile = missing\n')
+  audit('',0,'PASS',{GIT_DIR:join(dir,'missing'),GIT_INDEX_FILE:join(dir,'missing'),
+    GIT_CONFIG_GLOBAL:join(dir,'global.cfg'),GIT_CONFIG_COUNT:'1',GIT_CONFIG_KEY_0:'core.excludesfile',GIT_CONFIG_VALUE_0:join(dir,'.git/info/exclude')})
+  git('add','--','folder kerja/.gitignore')
+  audit('--staged',1,'effective-ignore folder kerja/.env.production')
+})
+
+test('database, sidecar, cloud, data kandidat dan dokumen publik',t=>{
+  const {write,git,audit,original}=isolation(t)
+  const db=['db','sqlite','sqlite3'].flatMap(ext=>['','-wal','-shm','-journal'].map(s=>'sample.'+ext+s))
+  const privateFiles=[...db,'.aws/credentials','candidate-data/cv.pdf','transcripts/interview.txt']
+  for(const path of privateFiles)git('check-ignore','--no-index',path)
+  for(const path of [backend,web,'public.pdf','notes.txt','docs/Document-Registry.json','README.md'])
+    assert.throws(()=>git('check-ignore','--no-index',path),{status:1})
+  for(const rule of ['!*.db-wal','!*.sqlite-shm','!*.sqlite3-journal','!.aws/','!candidate-data/','*.pdf','*.json','*.txt','*.md']){
+    write('.gitignore',original+'\n'+rule+'\n')
+    audit('',1,'effective-ignore')
+  }
+})
+
+test('indeks konflik ditolak tanpa mutasi dan tanpa nilai',t=>{
+  const {git,dir,audit,write}=isolation(t)
+  write('reports/private.txt',marker)
+  const blob=git('rev-parse',':.gitignore').toString().trim()
+  execFileSync('git',['update-index','--index-info'],{cwd:dir,input:'100644 '+blob+' 2\tunmerged.txt\n'})
+  audit('--staged',2,'Pemeriksaan gagal')
 })

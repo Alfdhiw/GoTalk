@@ -3,7 +3,7 @@
 **Review pramerge · 30 Desember 2026 · Mode B · R2**
 Branch docs/p04-05-contributing dari a54fd2a055d27634e8ab2db0e2d26f6d8a1183df.
 
-Tujuannya menyatukan cara kontribusi, otorisasi dan review GoTalk. Perubahan terbatas pada panduan, alur kerja, template PR, referensi, indeks, register dan bukti publik. [Matriks penerimaan](Acceptance-Matrix.md) memuat 39 PASS, 0 FAIL, 1 BLOCKED dan 0 NOT TESTED. CT-T13 menunggu pemeriksaan formulir PR baru setelah template tersedia pada default branch. Pengisian manual tidak menguji pemuatan otomatis.
+Tujuannya menyatukan cara kontribusi, otorisasi dan review GoTalk. Perubahan terbatas pada panduan, alur kerja, template PR, referensi, indeks, register dan bukti publik. [Matriks penerimaan](Acceptance-Matrix.md) memuat 39 PASS, 0 FAIL, 1 BLOCKED dan 0 NOT TESTED. Saat pramerge CT-T13 menunggu pemeriksaan formulir PR baru setelah template tersedia pada default branch. Pengisian manual tidak menguji pemuatan otomatis.
 
 ## Keputusan yang diterapkan
 
@@ -27,7 +27,7 @@ Seluruh 126 keputusan dituangkan dalam [panduan kontributor](../../../CONTRIBUTI
 - Inventaris berubah dari 63 ke 67 dokumen, termasuk 9 ADR, 12 PRD, 7 dokumen engineering dan 13 validasi. Register mempertahankan ID dan bukti lama. Template operasional di .github diperiksa langsung untuk lokasi, format dan checklist kosong sesuai pengecualian kebijakan.
 - Validator ketat dengan dan tanpa berkas baru lulus. Sebanyak 50 dari 50 tes validator lulus. Pengujian berbasis dampak menggunakan mock, instalasi terkunci, pnpm check termasuk lint, format, typecheck, 2 unit, 2 integrasi dan build, serta 1 E2E terpisah. Semua lulus pada salinan bersih. Pada percobaan pertama Playwright mencapai batas 60 detik saat menunggu server. Pengulangan pada tree yang sama lulus tanpa perubahan konfigurasi. Lockfile workspace menggunakan CRLF sedangkan checkout menggunakan LF sesuai atribut Git. SHA-256 workspace tetap dan berkas checkout identik dengan blob baseline.
 - Pemeriksaan diff dan path tidak menemukan rahasia atau bukti mentah untuk publikasi. Kode aplikasi dan dependensi tetap. Hasil lokal tidak menutup FU-14 terkait variasi path Windows.
-- Pemilik perlu meninjau batas izin, risiko dan bukti sebelum memutuskan integrasi. Mode B tidak mengizinkan merge. Verifikasi CT-T13 dan penerimaan akhir masih diperlukan.
+- Pemilik perlu meninjau batas izin, risiko dan bukti sebelum memutuskan integrasi. Mode B tidak mengizinkan merge. Pada tahap pramerge verifikasi CT-T13 dan penerimaan akhir masih diperlukan.
 
 ## Simulasi keputusan
 
@@ -50,3 +50,8 @@ Seluruh 15 skenario sesuai harapan dalam penelusuran aturan secara manual. Tidak
 | CW-S13 | Perubahan yang memerlukan rollback source code. | R2 / C | Pemulihan kode | Tinjau SHA, revert melalui PR dan uji ulang | Rollback dan insiden | PASS | Simulasi keputusan |
 | CW-S14 | Perubahan database dengan potensi kehilangan data. | R4 / A | Cegah kehilangan data | Tahan tindakan, simulasi restore dan minta izin | Klasifikasi risiko | PASS | Simulasi keputusan |
 | CW-S15 | Konflik antara implementasi aktual dan keputusan ADR. | R3 / B | Eskalasi konflik | Isolasi konflik ADR dan minta keputusan pemilik | Implementasi dan matriks pengujian | PASS | Simulasi keputusan |
+
+
+## Hasil pascamerge P04-05
+
+Pada 31 Desember 2026 pemilik mengonfirmasi bahwa template terisi otomatis sebelum pengisian manual. Observasi pemilik dicatat dalam [PR #3](https://github.com/Alfdhiw/GoTalk/pull/3). CT-T13 PASS pascamerge membawa hasil P04-05 dari 39 PASS dan 1 BLOCKED menjadi 40/40 PASS. EC-T13 menguji duplikasi variabel secara terpisah.
