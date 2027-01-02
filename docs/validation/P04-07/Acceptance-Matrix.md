@@ -5,14 +5,14 @@
 | ID | Metode | Harapan | Aktual | Status | Bukti atau acuan | Batasan |
 |---|---|---|---|---|---|---|
 | CI-T01 | Inspeksi konfigurasi | Struktur workflow valid | Empat job dan tiga needs langsung | PASS | Empat job dan tiga needs langsung | Inspeksi statis |
-| CI-T02 | actionlint dan GitHub | YAML dan sintaks Actions valid | Belum terbukti | PENDING | actionlint 1.7.12 keluar 0 | Perlu bukti run terkait |
-| CI-T03 | Observasi Actions | Run nyata PR ke main | Belum terbukti | PENDING | Event pull_request | Perlu bukti run terkait |
+| CI-T02 | actionlint dan GitHub | YAML dan sintaks Actions valid | actionlint dan GitHub menerima workflow | PASS | Run 53249480851 · attempt 1 | Snapshot run awal |
+| CI-T03 | Observasi Actions | Run nyata PR ke main | PR #4, pull_request ke main | PASS | Run 53249480851 · attempt 1 | Snapshot run awal |
 | CI-T04 | Observasi Actions | Run baru setelah commit lanjutan | Belum terbukti | PENDING | Event synchronize | Perlu bukti run terkait |
 | CI-T05 | Inspeksi konfigurasi | Trigger reopened terkonfigurasi | Daftar tipe PR | PASS | Daftar tipe PR | Inspeksi statis |
 | CI-T06 | Inspeksi konfigurasi | Trigger ready_for_review terkonfigurasi | Daftar tipe PR | PASS | Daftar tipe PR | Inspeksi statis |
 | CI-T07 | Observasi Actions | Push main berjalan pascamerge | Belum terbukti | PENDING | Menunggu push main | Pascaintegrasi berizin |
 | CI-T08 | Observasi Actions | Dispatch manual tersedia dan terverifikasi setelah integrasi | Belum terbukti | PENDING | Menunggu dispatch | Pascaintegrasi berizin |
-| CI-T09 | Observasi Actions | Push branch tanpa PR tidak memicu CI | Belum terbukti | PENDING | Periksa sebelum membuka PR | Perlu bukti run terkait |
+| CI-T09 | Observasi Actions | Push branch tanpa PR tidak memicu CI | Tidak ada run push untuk head awal sebelum PR | PASS | Daftar run push per SHA | Snapshot run awal |
 | CI-T10 | Inspeksi konfigurasi | Concurrency membatalkan run PR lama sesuai konfigurasi | Grup per PR, cancel-in-progress aktif untuk PR | PASS | Grup per PR, cancel-in-progress aktif untuk PR | Pembatalan nyata belum diamati |
 | CI-T11 | Audit YAML dan kode | Izin dasar read-only | contents read | PASS | contents read | Inspeksi statis |
 | CI-T12 | Audit YAML dan kode | Tanpa tulis repo | Tidak ada izin write | PASS | Tidak ada izin write | Inspeksi statis |
@@ -25,18 +25,18 @@
 | CI-T19 | Audit YAML dan kode | Tanpa secret aplikasi | Tanpa referensi Secrets | PASS | Tanpa referensi Secrets | Inspeksi statis |
 | CI-T20 | Audit YAML dan kode | Input PR tidak dieksekusi | Tidak ada judul atau body dalam shell | PASS | Tidak ada judul atau body dalam shell | Inspeksi statis |
 | CI-T21 | Audit YAML dan kode | Tanpa data kandidat | Data mock dan fixture | PASS | Data mock dan fixture | Inspeksi statis |
-| CI-T22 | Observasi Actions | Output bebas credential | Belum terbukti | PENDING | Pindai log dan diff | Perlu bukti run terkait |
+| CI-T22 | Inspeksi pola log | Output bebas credential | Pola kredensial tidak ditemukan pada empat log | PASS | Run 53249480851 · attempt 1 | Snapshot run awal |
 | CI-T23 | Audit YAML dan kode | Tanpa API AI berbayar | Mock lokal saja | PASS | Mock lokal saja | Inspeksi statis |
 | CI-T24 | Audit YAML dan kode | Tanpa upload artifact mentah | Tanpa upload | PASS | Tanpa upload | Inspeksi statis |
 | CI-T25 | Eksekusi lokal dan fixture | Baca .node-version | node-version-file di tiga job | PASS | node-version-file di tiga job | Windows lokal |
 | CI-T26 | Eksekusi lokal dan fixture | engines.node cocok | Runtime cocok engines.node | PASS | Runtime cocok engines.node | Windows lokal |
 | CI-T27 | Eksekusi lokal dan fixture | pnpm cocok manifest | packageManager cocok pnpm | PASS | packageManager cocok pnpm | Windows lokal |
 | CI-T28 | Eksekusi lokal dan fixture | Fixture runtime berbeda ditolak | Fixture mismatch ditolak | PASS | Fixture mismatch ditolak | Windows lokal |
-| CI-T29 | Observasi Actions | Frozen Linux lulus | Belum terbukti | PENDING | Runner Linux | Perlu bukti run terkait |
-| CI-T30 | Observasi Actions | Frozen Windows lulus | Belum terbukti | PENDING | Runner Windows | Perlu bukti run terkait |
+| CI-T29 | Observasi Actions | Frozen Linux lulus | Frozen lulus pada Ubuntu | PASS | Run 53249480851 · attempt 1 | Snapshot run awal |
+| CI-T30 | Observasi Actions | Frozen Windows lulus | Frozen lulus pada Windows | PASS | Run 53249480851 · attempt 1 | Snapshot run awal |
 | CI-T31 | Eksekusi lokal dan fixture | Fixture lockfile tak sinkron ditolak karena mismatch | ERR_PNPM_OUTDATED_LOCKFILE pada fixture offline | PASS | ERR_PNPM_OUTDATED_LOCKFILE pada fixture offline | Windows lokal |
 | CI-T32 | Eksekusi lokal dan fixture | Lockfile tetap | Blob lockfile sama | PASS | Blob lockfile sama | Windows lokal |
-| CI-T33 | Observasi Actions | Instalasi tanpa cache tambahan lulus | Belum terbukti | PENDING | Cache action dinonaktifkan | Perlu bukti run terkait |
+| CI-T33 | Observasi Actions | Instalasi tanpa cache tambahan lulus | Instalasi kedua runner lulus tanpa cache action | PASS | Run 53249480851 · attempt 1 | Snapshot run awal |
 | CI-T34 | Eksekusi lokal dan fixture | Hasil evaluasi @types/node | parseEnv dan DatabaseSync tersedia | PASS | parseEnv dan DatabaseSync tersedia | Windows lokal |
 | CI-T35 | Eksekusi lokal dan fixture | Environment validator lulus | CLI working tree | PASS | CLI working tree | Windows lokal |
 | CI-T36 | Eksekusi lokal dan fixture | Validator staged lulus | CLI indeks | PASS | CLI indeks | Windows lokal |
@@ -58,8 +58,8 @@
 | CI-T52 | Eksekusi lokal dan fixture | Mock API lulus | API valid dan invalid | PASS | API valid dan invalid | Windows lokal |
 | CI-T53 | Eksekusi lokal dan fixture | Bundle bebas penanda sintetis | Bundle dan source map bersih | PASS | Bundle dan source map bersih | Windows lokal |
 | CI-T54 | Eksekusi lokal dan fixture | Tracked files tetap | Dua diff quiet | PASS | Dua diff quiet | Windows lokal |
-| CI-T55 | Observasi Actions | Runner Linux lulus | Belum terbukti | PENDING | linux-quality | Perlu bukti run terkait |
-| CI-T56 | Observasi Actions | Runner Windows lulus | Belum terbukti | PENDING | windows-compatibility | Perlu bukti run terkait |
+| CI-T55 | Observasi Actions | Runner Linux lulus | Seluruh langkah Linux lulus | PASS | Run 53249480851 · attempt 1 | Snapshot run awal |
+| CI-T56 | Observasi Actions | Runner Windows lulus | Seluruh langkah Windows lulus | PASS | Run 53249480851 · attempt 1 | Snapshot run awal |
 | CI-T57 | Vitest dan log build | Path pendek tanpa spasi lulus | 3 tes per direktori | PASS | 3 tes per direktori | Windows lokal |
 | CI-T58 | Vitest dan log build | Pendek dengan spasi lulus | 3 tes per direktori | PASS | 3 tes per direktori | Windows lokal |
 | CI-T59 | Vitest dan log build | Path panjang tanpa spasi terukur | 170 karakter, 3 tes | PASS | 170 karakter, 3 tes | Windows lokal |
@@ -72,7 +72,7 @@
 | CI-T66 | Fixture gate Node | Fixture failure menghasilkan gate FAIL | Failure menghasilkan 1 | PASS | Failure menghasilkan 1 | Simulasi terisolasi |
 | CI-T67 | Fixture gate Node | Fixture skip tidak PASS | Skipped menghasilkan 1 | PASS | Skipped menghasilkan 1 | Simulasi terisolasi |
 | CI-T68 | Fixture gate Node | Cancelled tidak PASS | Cancelled dan hasil hilang menghasilkan 1 | PASS | Cancelled dan hasil hilang menghasilkan 1 | Simulasi terisolasi |
-| CI-T69 | Observasi Actions | Summary dan laporan lengkap dan aman | Belum terbukti | PENDING | Job Summary dan bukti lokal | Perlu bukti run terkait |
+| CI-T69 | Observasi Actions | Summary dan laporan lengkap dan aman | Ringkasan job, SHA dan laporan tersedia | PASS | Run 53249480851 · attempt 1 | Snapshot run awal |
 | CI-T70 | Observasi Actions | Verifikasi seluruh check pada SHA main pascamerge | Belum terbukti | PENDING | Menunggu SHA main | Pascaintegrasi berizin |
 
 ## Register keputusan

@@ -13,7 +13,16 @@ Windows 10.0.26300, PowerShell dengan helper Node spawn tanpa shell untuk Vitest
 
 ## Runner dan follow-up
 
-Linux dan Windows GitHub-hosted menunggu run. Angka laptop tidak menggantikan runner.
+[Run awal 53249480851](https://github.com/Alfdhiw/GoTalk/actions/runs/53249480851) · PR #4 · attempt 1. Panjang dalam karakter untuk direktori dan berkas, termasuk nama berkas tes. Vitest 4.1.12 diluncurkan langsung oleh Node tanpa shell. Setiap sel mencatat panjang direktori/berkas, jumlah tes lulus dan exit code.
+
+| Runner dan shell langkah | Pendek | Pendek dengan spasi | Panjang | Panjang dengan spasi |
+|---|---|---|---|---|
+| ubuntu-24.04 · bash · kernel 7.0.0-1018-aws | 37/52 · 3 · 0 | 37/52 · 3 · 0 | 170/185 · 3 · 0 | 170/185 · 3 · 0 |
+| windows-2025 · pwsh · 10.0.26100 | 24/39 · 3 · 0 | 24/39 · 3 · 0 | 170/185 · 3 · 0 | 170/185 · 3 · 0 |
+
+FU-10 dan FU-11 memiliki bukti eksekusi nyata. Ketiga job aplikasi dan tata kelola mengonfirmasi Node 26.15.1 serta pnpm 11.25.0. Pada kedua OS, instalasi terkunci, pemeriksaan kualitas, dua tes runtime dan kedua diff lulus. Linux menjalankan Chromium dengan satu E2E lulus. Governance Linux lulus 20 tes environment, 51 dokumentasi dan 8 kebijakan. Windows lulus 20 dan 51 tes validator. Gate menerima tiga success.
+
+Untuk FU-09 kedua runner mengonfirmasi dua API sampel. FU-12 dapat direproduksi pada kedua runner dan laptop dengan dua anotasi yang sama. FU-14 lulus pada delapan kombinasi hosted dengan cleanup terkonfirmasi. Cakupan temuan dan rekomendasi berikut tetap berlaku. Penutupan administratif menunggu review.
 
 - FU-09 · @types/node 24.19.5 berbeda major dari Node 26.15.1. util.parseEnv dan sqlite.DatabaseSync tersedia sebagai fungsi dan memiliki deklarasi. Typecheck proyek lulus. Sampel ini tidak menjamin seluruh API setara. Pertahankan versi, evaluasi perubahan major pada eksperimen berizin bila ada kebutuhan baru.
 - FU-10 · Bandingkan .node-version dan engines.node dengan process.versions.node, serta packageManager dengan pnpm --version pada setiap runner.
