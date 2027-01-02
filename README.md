@@ -183,6 +183,8 @@ Semua perintah berikut dijalankan dari root. Kolom terakhir menunjukkan perubaha
 
 ## Pengujian
 
+Lihat [integrasi berkelanjutan](docs/engineering/Continuous-Integration.md) dan [diagnosis CI](docs/engineering/CI-Troubleshooting.md) untuk pemeriksaan PR pada Linux dan Windows.
+
 **`pnpm check` belum mencakup `pnpm test:e2e`.** Sebelum commit, hentikan server lokal dan jalankan ketiganya berurutan. Periksa kesalahan sebelum melanjutkan ke perintah berikutnya.
 
 ```powershell

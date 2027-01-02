@@ -1,0 +1,164 @@
+name: GoTalk CI
+"on":
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gotalk-ci-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  GOTALK_PROVIDER_MODE: mock
+  GOTALK_ENV: test
+
+jobs:
+  governance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: package.json
+          run_install: false
+          cache: false
+      - id: runtime
+        run: node scripts/ci/runtime.mjs
+      - id: environment
+        run: node scripts/validate-environment.mjs
+      - id: index
+        run: node scripts/validate-environment.mjs --staged
+      - id: docs
+        run: node scripts/validate-docs.mjs --strict
+      - id: environment_tests
+        run: node --test scripts/tests/validate-environment.test.mjs
+      - id: docs_tests
+        run: node --test scripts/tests/validate-docs.test.mjs
+      - id: policy
+        run: node --test scripts/tests/ci.test.mjs
+      - id: working
+        run: git diff --quiet --exit-code
+      - id: staging
+        run: git diff --cached --quiet --exit-code
+      - name: Ringkasan
+        if: always()
+        env:
+          OUTCOMES: "runtime=${{ steps.runtime.outcome }} environment=${{ steps.environment.outcome }} index=${{ steps.index.outcome }} docs=${{ steps.docs.outcome }} environment_tests=${{ steps.environment_tests.outcome }} docs_tests=${{ steps.docs_tests.outcome }} policy=${{ steps.policy.outcome }} working=${{ steps.working.outcome }} staging=${{ steps.staging.outcome }}"
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: node scripts/ci/summary.mjs
+
+  linux-quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: package.json
+          run_install: false
+          cache: false
+      - id: runtime
+        run: node scripts/ci/runtime.mjs
+      - id: install
+        run: pnpm install --frozen-lockfile
+      - id: quality
+        run: pnpm check
+      - id: runtime_tests
+        run: node --test scripts/tests/environment-runtime.test.mjs
+      - id: compatibility
+        run: node scripts/ci/compatibility.mjs
+      - id: chromium
+        run: pnpm exec playwright install --with-deps chromium
+      - id: browser
+        run: pnpm test:e2e
+      - id: working
+        run: git diff --quiet --exit-code
+      - id: staging
+        run: git diff --cached --quiet --exit-code
+      - name: Ringkasan
+        if: always()
+        env:
+          OUTCOMES: "runtime=${{ steps.runtime.outcome }} install=${{ steps.install.outcome }} quality=${{ steps.quality.outcome }} runtime_tests=${{ steps.runtime_tests.outcome }} compatibility=${{ steps.compatibility.outcome }} chromium=${{ steps.chromium.outcome }} browser=${{ steps.browser.outcome }} working=${{ steps.working.outcome }} staging=${{ steps.staging.outcome }}"
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: node scripts/ci/summary.mjs
+
+  windows-compatibility:
+    runs-on: windows-2025
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: package.json
+          run_install: false
+          cache: false
+      - id: runtime
+        run: node scripts/ci/runtime.mjs
+      - id: install
+        run: pnpm install --frozen-lockfile
+      - id: environment
+        run: node scripts/validate-environment.mjs
+      - id: index
+        run: node scripts/validate-environment.mjs --staged
+      - id: docs
+        run: node scripts/validate-docs.mjs --strict
+      - id: environment_tests
+        run: node --test scripts/tests/validate-environment.test.mjs
+      - id: docs_tests
+        run: node --test scripts/tests/validate-docs.test.mjs
+      - id: quality
+        run: pnpm check
+      - id: runtime_tests
+        run: node --test scripts/tests/environment-runtime.test.mjs
+      - id: compatibility
+        run: node scripts/ci/compatibility.mjs
+      - id: working
+        run: git diff --quiet --exit-code
+      - id: staging
+        run: git diff --cached --quiet --exit-code
+      - name: Ringkasan
+        if: always()
+        env:
+          OUTCOMES: "runtime=${{ steps.runtime.outcome }} install=${{ steps.install.outcome }} environment=${{ steps.environment.outcome }} index=${{ steps.index.outcome }} docs=${{ steps.docs.outcome }} environment_tests=${{ steps.environment_tests.outcome }} docs_tests=${{ steps.docs_tests.outcome }} quality=${{ steps.quality.outcome }} runtime_tests=${{ steps.runtime_tests.outcome }} compatibility=${{ steps.compatibility.outcome }} working=${{ steps.working.outcome }} staging=${{ steps.staging.outcome }}"
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: node scripts/ci/summary.mjs
+
+  ci-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    needs: [governance, linux-quality, windows-compatibility]
+    if: always()
+    steps:
+      - name: Require all three successes
+        env:
+          GOV: ${{ needs.governance.result }}
+          LINUX: ${{ needs.linux-quality.result }}
+          WINDOWS: ${{ needs.windows-compatibility.result }}
+        run: |
+          printf "### ci-gate · %s\n\nGovernance %s, Linux %s, Windows %s\n" "$GITHUB_SHA" "$GOV" "$LINUX" "$WINDOWS" >> "$GITHUB_STEP_SUMMARY"
+          node -e "const {GOV,LINUX,WINDOWS}=process.env; const ok=[GOV,LINUX,WINDOWS].every(x=>x==='success'); console.log('ci-gate',GOV,LINUX,WINDOWS); process.exitCode=ok?0:1"
