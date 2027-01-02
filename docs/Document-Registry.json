@@ -1539,6 +1539,123 @@
       "supersedes": [],
       "supersededBy": [],
       "lastReviewed": null
+    },
+    {
+      "id": "CONTINUOUS-INTEGRATION",
+      "title": "Integrasi berkelanjutan GoTalk",
+      "category": "Engineering",
+      "phase": "P04-07",
+      "path": "docs/engineering/Continuous-Integration.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "CI-TROUBLESHOOTING",
+        "CONTRIBUTION-WORKFLOW"
+      ],
+      "validationReferences": [
+        "VAL-P04-07"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "CI-TROUBLESHOOTING",
+      "title": "Diagnosis CI GoTalk",
+      "category": "Engineering",
+      "phase": "P04-07",
+      "path": "docs/engineering/CI-Troubleshooting.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "CONTINUOUS-INTEGRATION"
+      ],
+      "validationReferences": [
+        "VAL-P04-07"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "VAL-P04-07",
+      "title": "P04-07 — Ringkasan validasi",
+      "category": "Validasi",
+      "phase": "P04-07",
+      "path": "docs/validation/P04-07/Summary.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "CONTINUOUS-INTEGRATION"
+      ],
+      "validationReferences": [
+        "AM-P04-07",
+        "CM-P04-07"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "AM-P04-07",
+      "title": "P04-07 — Matriks penerimaan",
+      "category": "Validasi",
+      "phase": "P04-07",
+      "path": "docs/validation/P04-07/Acceptance-Matrix.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "CONTINUOUS-INTEGRATION"
+      ],
+      "validationReferences": [
+        "VAL-P04-07"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
+    },
+    {
+      "id": "CM-P04-07",
+      "title": "P04-07 — Matriks kompatibilitas",
+      "category": "Validasi",
+      "phase": "P04-07",
+      "path": "docs/validation/P04-07/Compatibility-Matrix.md",
+      "version": null,
+      "sourceStatus": null,
+      "documentStatus": "In Review",
+      "implementationStatus": null,
+      "validationStatus": null,
+      "owner": null,
+      "approvalReferences": [],
+      "relatedDocuments": [
+        "CONTINUOUS-INTEGRATION"
+      ],
+      "validationReferences": [
+        "VAL-P04-07"
+      ],
+      "supersedes": [],
+      "supersededBy": [],
+      "lastReviewed": null
     }
   ]
 }

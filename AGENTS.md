@@ -79,3 +79,6 @@ Ikuti [panduan kontribusi](CONTRIBUTING.md) dan [alur kontribusi](docs/engineeri
 
 
 Untuk [konfigurasi lingkungan](docs/engineering/Environment-Configuration.md), ikuti [aturan kredensial](docs/engineering/Credential-Management.md). Jalankan `node scripts/validate-environment.mjs --include-untracked` sebelum staging dan `node scripts/validate-environment.mjs --staged` setelahnya. Tahan publikasi bila ada dugaan kebocoran.
+
+
+Ikuti [panduan CI](docs/engineering/Continuous-Integration.md). Pertahankan pemeriksaan lokal, cocokkan head PR dan SHA checkout, serta periksa ketiga job wajib dan ci-gate pada run terbaru. Keberhasilan CI tidak memberikan izin merge.
